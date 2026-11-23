@@ -1,0 +1,178 @@
+{
+  "author": "claude",
+  "animal_key": "io_volcanoes",
+  "display": "Io",
+  "single": "Io",
+  "category": "moon",
+  "angle": "extreme_conditions",
+  "format": "top_records",
+  "hook_line": "On Jupiter's moon Io, the solid ground rises and falls by as much as 100 meters, like a tide.",
+  "hook": "IO'S GROUND MOVES UP TO 100 METERS",
+  "intro": "On Jupiter's moon Io, the solid ground rises and falls by as much as 100 meters, like a tide.",
+  "facts": [
+    "Io is a bit larger than our Moon, and it's caught in a tug-of-war between Jupiter's powerful gravity and precisely timed pulls from the moons Europa and Ganymede.",
+    "On Earth, the biggest ocean tides rise and fall about 18 meters, but on Io it's the rock itself flexing, and all that squeezing generates enormous heat.",
+    "That heat makes Io the most volcanically active world in the solar system, with hundreds of volcanoes, some blasting plumes of gas and dust more than 300 kilometers high.",
+    "In 2024, NASA's Juno spacecraft studied Loki Patera, a lava lake about 200 kilometers long, and found parts of its surface may be as smooth as glass."
+  ],
+  "outro": "And lava keeps burying impact craters, so Io's surface is constantly being renewed.",
+  "title_en": "Jupiter's Moon Io Has Hundreds of Volcanoes 🌋",
+  "title_ko": "목성의 위성 이오엔 화산이 수백 개 🌋",
+  "description_en": "On Jupiter's moon Io, tides make the solid surface rise and fall by as much as 100 meters, compared with about 18 meters for Earth's highest ocean tides. That flexing, driven by Jupiter's gravity and timed pulls from Europa and Ganymede, heats Io's interior and makes it the most volcanically active world in the solar system. NASA's Juno studied the roughly 200-kilometer lava lake Loki Patera, parts of whose surface may be as smooth as glass. #io #jupiter #space #volcano #astronomy",
+  "description_ko": "목성의 위성 이오에서는 조석 때문에 단단한 땅이 최대 100미터까지 오르내립니다. 지구에서 가장 큰 바다 조석은 약 18미터입니다. 목성의 중력과 유로파·가니메데의 규칙적인 인력이 만드는 이 휘어짐이 이오 내부를 달궈, 이오를 태양계에서 화산 활동이 가장 활발한 천체로 만듭니다. NASA의 주노는 길이 약 200킬로미터의 용암 호수 로키 파테라를 관측했는데, 표면 일부가 유리처럼 매끄러울 수 있습니다. #이오 #목성 #우주 #화산 #천문학",
+  "comment": "Io's ground moves more than Earth's biggest ocean tides. 🌋",
+  "tags": [
+    "shorts",
+    "space",
+    "io",
+    "jupiter",
+    "volcano",
+    "juno",
+    "moons",
+    "astronomy",
+    "did you know",
+    "science"
+  ],
+  "pexels_keywords": [
+    "volcano eruption",
+    "lava fountain",
+    "lava lake",
+    "ocean tide",
+    "high tide waves",
+    "lava flow",
+    "obsidian",
+    "volcano night"
+  ],
+  "fact_keywords": [
+    "volcano eruption night",
+    "ocean tide waves rocks",
+    "lava fountain eruption",
+    "lava lake"
+  ],
+  "clips": [
+    [
+      30744363
+    ],
+    [
+      36896833,
+      29566639
+    ],
+    [
+      33378632,
+      39707334,
+      29171249
+    ],
+    [
+      19777570,
+      35770871
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/032_io_jupiter.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 1,
+      "path": "queue/assets/032_io_plume.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/032_loki_patera.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "목성의 위성 이오엔 화산이 수백 개 🌋",
+      "description": "목성의 위성 이오에서는 조석 때문에 단단한 땅이 최대 100미터까지 오르내립니다. 지구에서 가장 큰 바다 조석은 약 18미터입니다. 목성의 중력과 유로파·가니메데의 규칙적인 인력이 만드는 이 휘어짐이 이오 내부를 달궈, 이오를 태양계에서 화산 활동이 가장 활발한 천체로 만듭니다. NASA의 주노는 길이 약 200킬로미터의 용암 호수 로키 파테라를 관측했는데, 표면 일부가 유리처럼 매끄러울 수 있습니다. #이오 #목성 #우주 #화산 #천문학"
+    },
+    "ja": {
+      "title": "木星の衛星イオには数百もの火山 🌋",
+      "description": "木星の衛星イオでは、潮汐によって固い地面が最大100メートルも上下します。地球で最大の海の潮位差は約18メートルです。木星の重力と、エウロパ・ガニメデの規則的な引力が生むこのたわみがイオの内部を熱し、イオを太陽系で最も火山活動が活発な天体にしています。NASAのジュノーが観測した長さ約200キロの溶岩湖ロキ・パテラは、表面の一部がガラスのように滑らかかもしれません。 #イオ #木星 #宇宙 #火山 #天文学"
+    },
+    "es": {
+      "title": "Ío, la luna de Júpiter, tiene cientos de volcanes 🌋",
+      "description": "En Ío, luna de Júpiter, las mareas hacen que el suelo sólido suba y baje hasta 100 metros, frente a unos 18 metros de las mareas oceánicas más altas de la Tierra. Esa flexión, causada por la gravedad de Júpiter y los tirones sincronizados de Europa y Ganímedes, calienta el interior de Ío y lo convierte en el mundo con más actividad volcánica del sistema solar. Juno, de la NASA, estudió el lago de lava Loki Patera, de unos 200 kilómetros, y partes de su superficie podrían ser lisas como el vidrio. #io #jupiter #espacio #volcan #astronomia"
+    },
+    "pt": {
+      "title": "Io, a lua de Júpiter, tem centenas de vulcões 🌋",
+      "description": "Em Io, lua de Júpiter, as marés fazem o chão sólido subir e descer até 100 metros, contra cerca de 18 metros das maiores marés oceânicas da Terra. Essa flexão, causada pela gravidade de Júpiter e pelos puxões sincronizados de Europa e Ganimedes, aquece o interior de Io e o torna o mundo vulcanicamente mais ativo do sistema solar. A Juno, da NASA, estudou o lago de lava Loki Patera, com cerca de 200 quilômetros, e partes da sua superfície podem ser lisas como vidro. #io #jupiter #espaco #vulcao #astronomia"
+    },
+    "de": {
+      "title": "Jupitermond Io hat Hunderte Vulkane 🌋",
+      "description": "Auf dem Jupitermond Io heben und senken Gezeiten den festen Boden um bis zu 100 Meter, verglichen mit etwa 18 Metern bei den höchsten Meeresgezeiten der Erde. Diese Verformung, angetrieben von Jupiters Schwerkraft und dem genau getakteten Zug von Europa und Ganymed, heizt Ios Inneres auf und macht ihn zur vulkanisch aktivsten Welt im Sonnensystem. NASAs Juno untersuchte den etwa 200 Kilometer langen Lavasee Loki Patera, dessen Oberfläche stellenweise glatt wie Glas sein könnte. #io #jupiter #weltraum #vulkan #astronomie"
+    },
+    "fr": {
+      "title": "Io, la lune de Jupiter, compte des centaines de volcans 🌋",
+      "description": "Sur Io, lune de Jupiter, les marées font monter et descendre le sol solide jusqu'à 100 mètres, contre environ 18 mètres pour les plus fortes marées océaniques sur Terre. Cette déformation, due à la gravité de Jupiter et aux attractions parfaitement rythmées d'Europe et de Ganymède, chauffe l'intérieur d'Io et en fait le monde le plus volcanique du système solaire. La sonde Juno de la NASA a étudié Loki Patera, un lac de lave d'environ 200 kilomètres dont certaines parties de la surface pourraient être lisses comme du verre. #io #jupiter #espace #volcan #astronomie"
+    },
+    "hi": {
+      "title": "बृहस्पति के चांद आयो पर सैकड़ों ज्वालामुखी हैं 🌋",
+      "description": "बृहस्पति के चांद आयो पर ज्वार की वजह से ठोस ज़मीन 100 मीटर तक ऊपर-नीचे होती है, जबकि धरती के सबसे ऊंचे समुद्री ज्वार करीब 18 मीटर के होते हैं। बृहस्पति के गुरुत्व और यूरोपा व गैनीमीड के सधे हुए खिंचाव से होने वाला यह मुड़ना आयो के भीतर गर्मी पैदा करता है और उसे सौरमंडल की सबसे ज़्यादा ज्वालामुखीय सक्रियता वाली दुनिया बनाता है। NASA के जूनो ने करीब 200 किलोमीटर लंबी लावा झील लोकी पटेरा का अध्ययन किया, जिसकी सतह के कुछ हिस्से कांच जितने चिकने हो सकते हैं। #आयो #बृहस्पति #अंतरिक्ष #ज्वालामुखी #खगोलविज्ञान"
+    }
+  },
+  "captions": {
+    "ko": [
+      "목성의 위성 이오에서는 단단한 땅이 조석처럼 최대 100미터까지 오르내립니다.",
+      "이오는 우리 달보다 조금 큰데, 목성의 강한 중력과 위성 유로파·가니메데가 정확한 주기로 가하는 인력에 줄다리기하듯 이리저리 끌려다닙니다.",
+      "지구에서 가장 큰 바다 조석은 약 18미터 오르내리지만, 이오에서는 암석 자체가 휘어지고, 그렇게 쥐어짜이면서 엄청난 열이 생깁니다.",
+      "그 열 덕분에 이오는 태양계에서 화산 활동이 가장 활발한 천체로, 화산이 수백 개나 되고, 일부는 가스와 먼지 기둥을 300킬로미터 넘게 뿜어 올립니다.",
+      "2024년 NASA의 주노 탐사선은 길이 약 200킬로미터의 용암 호수 로키 파테라를 관측했는데, 표면 일부가 유리처럼 매끄러울 수 있다는 걸 알아냈습니다.",
+      "게다가 용암이 충돌 구덩이를 계속 덮어 버려서, 이오의 표면은 끊임없이 새로워지고 있습니다."
+    ],
+    "ja": [
+      "木星の衛星イオでは、固い地面が潮の満ち引きのように最大100メートルも上下します。",
+      "イオは月より少し大きく、木星の強い重力と、衛星エウロパとガニメデの正確なタイミングの引力との綱引きに巻き込まれています。",
+      "地球で最大の海の潮位差は約18メートルですが、イオでは岩そのものがたわみ、その締めつけで莫大な熱が生まれます。",
+      "その熱によってイオは太陽系で最も火山活動が活発な天体となり、火山は数百もあり、高さ300キロを超えるガスとちりの噴煙を噴き上げるものもあります。",
+      "2024年、NASAの探査機ジュノーが長さ約200キロの溶岩湖ロキ・パテラを調べ、表面の一部がガラスのように滑らかかもしれないとわかりました。",
+      "しかも溶岩が衝突クレーターを埋め続けるので、イオの表面は絶えず新しくなっています。"
+    ],
+    "es": [
+      "En Ío, una luna de Júpiter, el suelo sólido sube y baja hasta 100 metros, como una marea.",
+      "Ío es un poco más grande que nuestra Luna y está atrapada en un tira y afloja entre la enorme gravedad de Júpiter y los tirones sincronizados de las lunas Europa y Ganímedes.",
+      "En la Tierra, las mareas oceánicas más grandes suben y bajan unos 18 metros, pero en Ío es la propia roca la que se flexiona, y todo ese apretón genera un calor enorme.",
+      "Ese calor convierte a Ío en el mundo con más actividad volcánica del sistema solar, con cientos de volcanes, algunos lanzando penachos de gas y polvo de más de 300 kilómetros de altura.",
+      "En 2024, la nave Juno de la NASA estudió Loki Patera, un lago de lava de unos 200 kilómetros de largo, y descubrió que partes de su superficie podrían ser lisas como el vidrio.",
+      "Y como la lava sigue cubriendo los cráteres de impacto, la superficie de Ío se renueva sin parar."
+    ],
+    "pt": [
+      "Em Io, uma lua de Júpiter, o chão sólido sobe e desce até 100 metros, como uma maré.",
+      "Io é um pouco maior que a nossa Lua e vive num cabo de guerra entre a enorme gravidade de Júpiter e os puxões sincronizados das luas Europa e Ganimedes.",
+      "Na Terra, as maiores marés oceânicas sobem e descem cerca de 18 metros, mas em Io é a própria rocha que se flexiona, e todo esse aperto gera um calor enorme.",
+      "Esse calor faz de Io o mundo vulcanicamente mais ativo do sistema solar, com centenas de vulcões, alguns lançando plumas de gás e poeira com mais de 300 quilômetros de altura.",
+      "Em 2024, a sonda Juno da NASA estudou Loki Patera, um lago de lava com cerca de 200 quilômetros de comprimento, e descobriu que partes da sua superfície podem ser lisas como vidro.",
+      "E como a lava continua cobrindo as crateras de impacto, a superfície de Io se renova sem parar."
+    ],
+    "de": [
+      "Auf dem Jupitermond Io hebt und senkt sich der feste Boden um bis zu 100 Meter, wie bei Ebbe und Flut.",
+      "Io ist etwas größer als unser Mond und steckt in einem Tauziehen zwischen Jupiters gewaltiger Schwerkraft und dem genau getakteten Zug der Monde Europa und Ganymed.",
+      "Auf der Erde heben und senken sich die höchsten Meeresgezeiten um etwa 18 Meter, doch auf Io verbiegt sich das Gestein selbst, und dieses ständige Kneten erzeugt enorme Hitze.",
+      "Diese Hitze macht Io zur vulkanisch aktivsten Welt im Sonnensystem, mit Hunderten Vulkanen, von denen manche Fontänen aus Gas und Staub mehr als 300 Kilometer hoch schleudern.",
+      "2024 untersuchte NASAs Raumsonde Juno Loki Patera, einen etwa 200 Kilometer langen Lavasee, und fand heraus, dass Teile seiner Oberfläche glatt wie Glas sein könnten.",
+      "Und weil Lava ständig Einschlagkrater begräbt, erneuert sich Ios Oberfläche unaufhörlich."
+    ],
+    "fr": [
+      "Sur Io, une lune de Jupiter, le sol solide monte et descend jusqu'à 100 mètres, comme une marée.",
+      "Io est une lune un peu plus grande que la nôtre, prise dans un bras de fer entre la gravité colossale de Jupiter et les attractions parfaitement rythmées des lunes Europe et Ganymède.",
+      "Sur Terre, les plus grandes marées océaniques montent et descendent d'environ 18 mètres, mais sur Io, c'est la roche elle-même qui se déforme, et tout ce malaxage produit une chaleur énorme.",
+      "Cette chaleur fait d'Io le monde le plus volcanique du système solaire, avec des centaines de volcans, dont certains crachent des panaches de gaz et de poussière hauts de plus de 300 kilomètres.",
+      "En 2024, la sonde Juno de la NASA a étudié Loki Patera, un lac de lave d'environ 200 kilomètres de long, et a découvert que certaines parties de sa surface pourraient être lisses comme du verre.",
+      "Et comme la lave recouvre sans cesse les cratères d'impact, la surface d'Io se renouvelle constamment."
+    ],
+    "hi": [
+      "बृहस्पति के चांद आयो पर ठोस ज़मीन ज्वार की तरह 100 मीटर तक ऊपर-नीचे होती है।",
+      "आयो हमारे चांद से थोड़ा बड़ा है, और वह बृहस्पति के ज़बरदस्त गुरुत्व और यूरोपा व गैनीमीड चांदों के सधे हुए खिंचाव के बीच रस्साकशी में फंसा है।",
+      "धरती पर सबसे बड़े समुद्री ज्वार करीब 18 मीटर ऊपर-नीचे होते हैं, लेकिन आयो पर खुद चट्टान मुड़ती है, और इस लगातार दबाव से भारी गर्मी पैदा होती है।",
+      "उसी गर्मी से आयो सौरमंडल की सबसे ज़्यादा ज्वालामुखीय सक्रियता वाली दुनिया है, जहां सैकड़ों ज्वालामुखी हैं, और कुछ से गैस और धूल के गुबार 300 किलोमीटर से भी ज़्यादा ऊंचे उठते हैं।",
+      "2024 में NASA के जूनो यान ने करीब 200 किलोमीटर लंबी लावा झील लोकी पटेरा का अध्ययन किया और पाया कि उसकी सतह के कुछ हिस्से कांच जितने चिकने हो सकते हैं।",
+      "और लावा टक्कर से बने गड्ढों को लगातार ढकता रहता है, इसलिए आयो की सतह हमेशा नई होती रहती है।"
+    ]
+  }
+}

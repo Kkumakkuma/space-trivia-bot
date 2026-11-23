@@ -1,0 +1,178 @@
+{
+  "author": "claude",
+  "animal_key": "europa_ocean",
+  "display": "Europa",
+  "single": "Europa",
+  "category": "moon",
+  "angle": "exploration_missions",
+  "format": "how_it_works",
+  "hook_line": "A moon slightly smaller than ours may hold more than twice as much liquid water as all of Earth's oceans combined.",
+  "hook": "THIS MOON MAY HOLD 2X OUR OCEANS",
+  "intro": "A moon slightly smaller than ours may hold more than twice as much liquid water as all of Earth's oceans combined.",
+  "facts": [
+    "That moon is Europa, circling Jupiter every three and a half days, and beneath its icy crust there is strong evidence of a salty ocean, possibly 60 to 150 kilometers deep.",
+    "Jupiter's gravity pulls harder on Europa's near side than its far side, so tides flex the moon, likely crack its ice and may help keep that ocean liquid.",
+    "In 2019, astronomers reported directly detecting water vapor above the surface, a hint that plumes of water may sometimes escape through the ice.",
+    "NASA's Europa Clipper launched in 2024 and is set to reach Jupiter in April 2030, then make 49 close flybys of Europa."
+  ],
+  "outro": "Its main goal is to find out whether places beneath that ice could support life.",
+  "title_en": "This Moon May Hold Twice Earth's Ocean Water 🌊",
+  "title_ko": "이 위성엔 지구 바다의 두 배 물이 있을지도 🌊",
+  "description_en": "Jupiter's moon Europa is about 90% as wide as our Moon, yet its hidden saltwater ocean may contain more than twice as much liquid water as all of Earth's oceans combined. Tides from Jupiter flex the moon and may help keep the ocean liquid, a direct detection of water vapor above its surface was reported in 2019, and NASA's Europa Clipper is set to reach Jupiter in April 2030 for 49 close flybys. #europa #jupiter #space #astronomy #ocean",
+  "description_ko": "목성의 위성 유로파는 지름이 달의 약 90%이지만, 얼음 아래 숨은 바다에는 지구의 모든 바다를 합친 것보다 두 배 넘는 액체 물이 있을 수 있습니다. 목성의 조석이 위성을 휘게 해 바다가 얼지 않도록 도울 수 있고, 2019년에는 표면 위 수증기를 직접 검출했다는 연구가 발표됐습니다. NASA의 유로파 클리퍼는 2030년 4월 목성에 도착해 유로파 곁을 49번 가까이 지나갈 예정입니다. #유로파 #목성 #우주 #천문학 #바다",
+  "comment": "Would you send a submarine to Europa's ocean? 🌊",
+  "tags": [
+    "shorts",
+    "space",
+    "europa",
+    "jupiter",
+    "europa clipper",
+    "ocean world",
+    "astronomy",
+    "did you know",
+    "science",
+    "nasa"
+  ],
+  "pexels_keywords": [
+    "frozen lake ice",
+    "ice cracks",
+    "under ice water",
+    "glacier ice",
+    "geyser steam",
+    "rocket launch",
+    "ocean underwater",
+    "ice texture"
+  ],
+  "fact_keywords": [
+    "frozen lake ice cracks",
+    "ice cracking close up",
+    "geyser steam eruption",
+    "rocket launch night"
+  ],
+  "clips": [
+    [
+      36453319,
+      35740664
+    ],
+    [
+      36453231,
+      36434287
+    ],
+    [
+      32608305,
+      27893537,
+      31661627
+    ],
+    [
+      36256933
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/029_europa_jupiter.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 1,
+      "path": "queue/assets/029_europa_cutaway.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/029_europa_clipper.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "이 위성엔 지구 바다의 두 배 물이 있을지도 🌊",
+      "description": "목성의 위성 유로파는 지름이 달의 약 90%이지만, 얼음 아래 숨은 바다에는 지구의 모든 바다를 합친 것보다 두 배 넘는 액체 물이 있을 수 있습니다. 목성의 조석이 위성을 휘게 해 바다가 얼지 않도록 도울 수 있고, 2019년에는 표면 위 수증기를 직접 검출했다는 연구가 발표됐습니다. NASA의 유로파 클리퍼는 2030년 4월 목성에 도착해 유로파 곁을 49번 가까이 지나갈 예정입니다. #유로파 #목성 #우주 #천문학 #바다"
+    },
+    "ja": {
+      "title": "この衛星には地球の海の2倍の水があるかも 🌊",
+      "description": "木星の衛星エウロパは直径が月の約90%ですが、氷の下に隠れた海には、地球のすべての海を合わせた量の2倍を超える液体の水があるかもしれません。木星の潮汐が衛星をたわませ、海が凍らないよう助けている可能性があり、2019年には表面の上で水蒸気を直接検出したという研究が発表されました。NASAのエウロパ・クリッパーは2030年4月に木星に到着し、エウロパに49回接近する予定です。 #エウロパ #木星 #宇宙 #天文学 #海"
+    },
+    "es": {
+      "title": "Esta luna podría tener el doble de agua que los océanos de la Tierra 🌊",
+      "description": "Europa, luna de Júpiter, tiene cerca del 90 % del diámetro de nuestra Luna, pero su océano oculto de agua salada podría contener más del doble de agua líquida que todos los océanos de la Tierra juntos. Las mareas de Júpiter flexionan la luna y podrían ayudar a mantener el océano líquido; en 2019 se informó de la detección directa de vapor de agua sobre su superficie, y la Europa Clipper de la NASA debe llegar a Júpiter en abril de 2030 para hacer 49 sobrevuelos cercanos. #europa #jupiter #espacio #astronomia #oceano"
+    },
+    "pt": {
+      "title": "Esta lua pode ter o dobro da água dos oceanos da Terra 🌊",
+      "description": "Europa, lua de Júpiter, tem cerca de 90% do diâmetro da nossa Lua, mas seu oceano escondido de água salgada pode conter mais que o dobro de água líquida de todos os oceanos da Terra juntos. As marés de Júpiter flexionam a lua e podem ajudar a manter o oceano líquido; em 2019, foi relatada a detecção direta de vapor d'água acima da superfície, e a Europa Clipper da NASA deve chegar a Júpiter em abril de 2030 para fazer 49 sobrevoos próximos. #europa #jupiter #espaco #astronomia #oceano"
+    },
+    "de": {
+      "title": "Dieser Mond hat vielleicht doppelt so viel Wasser wie unsere Ozeane 🌊",
+      "description": "Jupitermond Europa hat etwa 90 % des Durchmessers unseres Mondes, doch sein verborgener Salzwasserozean könnte mehr als doppelt so viel flüssiges Wasser enthalten wie alle Ozeane der Erde zusammen. Jupiters Gezeiten verbiegen den Mond und könnten helfen, den Ozean flüssig zu halten; 2019 wurde ein direkter Nachweis von Wasserdampf über der Oberfläche gemeldet, und NASAs Europa Clipper soll im April 2030 Jupiter erreichen und 49 nahe Vorbeiflüge an Europa machen. #europa #jupiter #weltraum #astronomie #ozean"
+    },
+    "fr": {
+      "title": "Cette lune pourrait contenir deux fois l'eau des océans terrestres 🌊",
+      "description": "Europe, lune de Jupiter, fait environ 90 % du diamètre de notre Lune, mais son océan d'eau salée caché pourrait contenir plus de deux fois plus d'eau liquide que tous les océans de la Terre réunis. Les marées de Jupiter déforment la lune et pourraient aider à garder l'océan liquide ; en 2019, une détection directe de vapeur d'eau au-dessus de sa surface a été annoncée, et la sonde Europa Clipper de la NASA doit atteindre Jupiter en avril 2030 pour 49 survols rapprochés. #europe #jupiter #espace #astronomie #ocean"
+    },
+    "hi": {
+      "title": "इस चांद पर धरती के समुद्रों से दोगुना पानी हो सकता है 🌊",
+      "description": "बृहस्पति के चांद यूरोपा का व्यास हमारे चांद के व्यास का करीब 90% है, फिर भी बर्फ के नीचे छिपे उसके खारे समुद्र में धरती के सारे समुद्रों को मिलाकर जितना पानी है, उससे दोगुने से ज़्यादा तरल पानी हो सकता है। बृहस्पति के ज्वार इस चांद को मोड़ते हैं और समुद्र को जमने से बचाने में मदद कर सकते हैं; 2019 में उसकी सतह के ऊपर जलवाष्प सीधे पकड़े जाने की जानकारी दी गई, और NASA के यूरोपा क्लिपर की योजना अप्रैल 2030 में बृहस्पति पहुंचकर यूरोपा के पास से 49 बार गुज़रने की है। #यूरोपा #बृहस्पति #अंतरिक्ष #खगोलविज्ञान #समुद्र"
+    }
+  },
+  "captions": {
+    "ko": [
+      "우리 달보다 조금 작은 위성에, 지구의 모든 바다를 합친 것보다 두 배 넘는 액체 물이 있을지도 모릅니다.",
+      "그 위성은 3.5일마다 목성을 도는 유로파로, 얼음 지각 아래에 깊이 60에서 150킬로미터쯤 될 수 있는 짠 바다가 있다는 강력한 증거가 있습니다.",
+      "목성의 중력은 유로파의 가까운 쪽을 먼 쪽보다 더 세게 당겨서, 조석이 위성을 휘게 하고, 얼음을 깨뜨렸을 가능성이 높으며, 그 바다가 얼지 않도록 도울 수 있습니다.",
+      "2019년 천문학자들은 표면 위에서 수증기를 직접 검출했다고 발표했는데, 물기둥이 가끔 얼음을 뚫고 빠져나올 수 있다는 단서입니다.",
+      "NASA의 유로파 클리퍼는 2024년에 발사돼 2030년 4월 목성에 도착할 예정이고, 그 뒤 유로파 곁을 49번 가까이 지나갑니다.",
+      "가장 큰 목표는 그 얼음 아래에 생명이 살 수 있는 곳이 있는지 알아내는 것입니다."
+    ],
+    "ja": [
+      "月より少し小さな衛星に、地球のすべての海を合わせた量の2倍を超える液体の水があるかもしれません。",
+      "その衛星は、3.5日ごとに木星を回るエウロパ。氷の地殻の下には塩辛い海がある強い証拠があり、その深さは60から150キロほどかもしれません。",
+      "木星の重力はエウロパの近い側を遠い側より強く引くため、潮汐が衛星をたわませ、おそらく氷を割り、その海が凍らないよう助けているのかもしれません。",
+      "2019年、天文学者たちは表面の上で水蒸気を直接検出したと発表しました。水の噴出が時々氷を抜けて出てくるのかもしれないという手がかりです。",
+      "NASAのエウロパ・クリッパーは2024年に打ち上げられ、2030年4月に木星に到着した後、エウロパに49回接近する予定です。",
+      "最大の目的は、その氷の下に生命を支えられる場所があるかどうかを確かめることです。"
+    ],
+    "es": [
+      "Una luna un poco más pequeña que la nuestra podría tener más del doble de agua líquida que todos los océanos de la Tierra juntos.",
+      "Esa luna es Europa, que gira alrededor de Júpiter cada tres días y medio, y bajo su corteza helada hay fuertes indicios de un océano salado, quizá de 60 a 150 kilómetros de profundidad.",
+      "La gravedad de Júpiter tira más fuerte del lado cercano de Europa que del lejano, así que las mareas flexionan la luna, probablemente agrietan el hielo y podrían ayudar a mantener ese océano líquido.",
+      "En 2019 se informó de la detección directa de vapor de agua sobre la superficie, una pista de que a veces podrían escapar chorros de agua a través del hielo.",
+      "La Europa Clipper de la NASA despegó en 2024 y debe llegar a Júpiter en abril de 2030; después pasará 49 veces muy cerca de Europa.",
+      "Su objetivo principal es averiguar si hay lugares bajo ese hielo que podrían albergar vida."
+    ],
+    "pt": [
+      "Uma lua um pouco menor que a nossa pode ter mais que o dobro de água líquida de todos os oceanos da Terra juntos.",
+      "Essa lua é Europa, que gira em torno de Júpiter a cada três dias e meio, e sob sua crosta de gelo há fortes indícios de um oceano salgado, talvez com 60 a 150 quilômetros de profundidade.",
+      "A gravidade de Júpiter puxa o lado próximo de Europa com mais força que o lado distante, então as marés flexionam a lua, provavelmente racham o gelo e podem ajudar a manter esse oceano líquido.",
+      "Em 2019, foi relatada a detecção direta de vapor d'água acima da superfície, um sinal de que jatos de água podem às vezes escapar pelo gelo.",
+      "A Europa Clipper da NASA foi lançada em 2024 e deve chegar a Júpiter em abril de 2030; depois fará 49 sobrevoos próximos de Europa.",
+      "Seu principal objetivo é descobrir se há lugares sob esse gelo que poderiam abrigar vida."
+    ],
+    "de": [
+      "Ein Mond, etwas kleiner als unserer, könnte mehr als doppelt so viel flüssiges Wasser enthalten wie alle Ozeane der Erde zusammen.",
+      "Dieser Mond ist Europa, der Jupiter alle dreieinhalb Tage umkreist, und unter seiner Eiskruste gibt es starke Hinweise auf einen salzigen Ozean, vielleicht 60 bis 150 Kilometer tief.",
+      "Jupiters Schwerkraft zieht stärker an der nahen Seite Europas als an der fernen, also verbiegen Gezeiten den Mond, lassen das Eis wahrscheinlich reißen und helfen vielleicht, diesen Ozean flüssig zu halten.",
+      "2019 wurde der direkte Nachweis von Wasserdampf über der Oberfläche gemeldet, ein Hinweis darauf, dass Wasserfontänen manchmal durch das Eis entweichen könnten.",
+      "NASAs Europa Clipper startete 2024 und soll im April 2030 Jupiter erreichen, um dann 49-mal dicht an Europa vorbeizufliegen.",
+      "Das Hauptziel der Sonde ist herauszufinden, ob es unter diesem Eis Orte gibt, an denen Leben möglich wäre."
+    ],
+    "fr": [
+      "Une lune un peu plus petite que la nôtre pourrait contenir plus de deux fois plus d'eau liquide que tous les océans de la Terre réunis.",
+      "Cette lune, c'est Europe, qui tourne autour de Jupiter en trois jours et demi, et sous sa croûte de glace, de solides indices pointent vers un océan salé, peut-être profond de 60 à 150 kilomètres.",
+      "La gravité de Jupiter tire plus fort sur la face proche d'Europe que sur la face lointaine : les marées déforment la lune, fissurent probablement la glace et pourraient aider à garder cet océan liquide.",
+      "En 2019, une détection directe de vapeur d'eau au-dessus de la surface a été annoncée, signe que des panaches d'eau pourraient parfois s'échapper à travers la glace.",
+      "La sonde Europa Clipper de la NASA a décollé en 2024 et doit atteindre Jupiter en avril 2030, puis survoler Europe de près 49 fois.",
+      "Son but principal : découvrir si des endroits sous cette glace pourraient abriter la vie."
+    ],
+    "hi": [
+      "हमारे चांद से थोड़े छोटे एक चांद में, धरती के सारे समुद्रों को मिलाकर जितना पानी है, उससे दोगुने से ज़्यादा तरल पानी हो सकता है।",
+      "वह चांद है यूरोपा, जो हर साढ़े तीन दिन में बृहस्पति का चक्कर लगाता है, और उसकी बर्फीली परत के नीचे खारे समुद्र के पक्के संकेत हैं, जो शायद 60 से 150 किलोमीटर गहरा है।",
+      "बृहस्पति का गुरुत्व यूरोपा के पास वाले हिस्से को दूर वाले हिस्से से ज़्यादा खींचता है, इसलिए ज्वार इस चांद को मोड़ते हैं, शायद बर्फ में दरारें डालते हैं, और उस समुद्र को तरल बनाए रखने में मदद कर सकते हैं।",
+      "2019 में खगोलविदों ने बताया कि उन्होंने सतह के ऊपर जलवाष्प सीधे पकड़ी है, जो इस बात का संकेत है कि पानी की धाराएं कभी-कभी बर्फ को चीरकर बाहर निकल सकती हैं।",
+      "NASA का यूरोपा क्लिपर 2024 में लॉन्च हुआ, और योजना के मुताबिक वह अप्रैल 2030 में बृहस्पति पहुंचेगा, फिर यूरोपा के पास से 49 बार गुज़रेगा।",
+      "उसका मुख्य मकसद यह पता लगाना है कि क्या उस बर्फ के नीचे कोई ऐसी जगह है जहां जीवन पनप सके।"
+    ]
+  }
+}

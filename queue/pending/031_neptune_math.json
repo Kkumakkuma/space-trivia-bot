@@ -1,0 +1,185 @@
+{
+  "author": "claude",
+  "animal_key": "neptune_math",
+  "display": "Neptune",
+  "single": "Neptune",
+  "category": "planet",
+  "angle": "discovery_story",
+  "format": "classic_trivia",
+  "hook_line": "Neptune was found with math, but Galileo had already seen it more than two centuries earlier.",
+  "hook": "NEPTUNE WAS FOUND WITH MATH",
+  "intro": "Neptune was found with math, but Galileo had already seen it more than two centuries earlier.",
+  "facts": [
+    "By the 1840s, Uranus kept drifting off its predicted path, as if the gravity of some unseen planet were tugging on it.",
+    "French mathematician Urbain Le Verrier calculated where that planet should be, and in 1846 Johann Galle found Neptune on his very first night of searching.",
+    "That made Neptune the first planet located by mathematical prediction, which helped, because it's too faint to see with the naked eye.",
+    "But in 1980, researchers reported that Galileo's notes show him observing Neptune in 1612 and 1613, and taking it for a star."
+  ],
+  "outro": "He was watching Jupiter's moons, and Neptune happened to be passing close to Jupiter in the sky.",
+  "title_en": "Neptune Was Found With Math 🤯",
+  "title_ko": "해왕성은 수학으로 찾아냈다 🤯",
+  "description_en": "By the 1840s, Uranus was drifting off its predicted path. Urbain Le Verrier calculated where an unseen planet should be, and in 1846 Johann Galle found Neptune on his first night of searching, making it the first planet located by mathematical prediction. But Galileo's notes show he had observed Neptune in 1612 and 1613 while watching Jupiter's moons, taking it for a star. #neptune #space #astronomy #galileo #planets",
+  "description_ko": "1840년대에 천왕성은 예측된 궤도에서 자꾸 벗어나고 있었습니다. 위르뱅 르베리에가 보이지 않는 행성의 위치를 계산했고, 1846년 요한 갈레가 찾기 시작한 첫날 밤에 해왕성을 발견해, 수학적 예측으로 찾은 첫 행성이 되었습니다. 그런데 갈릴레오의 기록을 보면, 그는 이미 1612년과 1613년 목성의 위성을 관찰하다가 해왕성을 보고 별로 여겼습니다. #해왕성 #우주 #천문학 #갈릴레오 #행성",
+  "comment": "Galileo saw Neptune more than 200 years early and never knew. 🤯",
+  "tags": [
+    "shorts",
+    "space",
+    "neptune",
+    "galileo",
+    "le verrier",
+    "uranus",
+    "planets",
+    "astronomy",
+    "did you know",
+    "history of science"
+  ],
+  "pexels_keywords": [
+    "night sky stars",
+    "old telescope",
+    "handwritten math",
+    "chalkboard equations",
+    "astronomer telescope",
+    "old notebook",
+    "ink pen writing",
+    "stars time lapse"
+  ],
+  "fact_keywords": [
+    "night sky stars time lapse",
+    "handwritten math equations",
+    "old telescope",
+    "old notebook sketch ink"
+  ],
+  "clips": [
+    [
+      39054455,
+      11630917,
+      38957094
+    ],
+    [
+      6272048,
+      5184347,
+      6245719
+    ],
+    [
+      38693611
+    ],
+    [
+      8179795,
+      7140117
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/031_neptune_globe.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/031_telescope_dot.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 1,
+      "path": "queue/assets/031_galileo_sketch.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 3,
+      "path": "queue/assets/031_jupiter_neptune.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "해왕성은 수학으로 찾아냈다 🤯",
+      "description": "1840년대에 천왕성은 예측된 궤도에서 자꾸 벗어나고 있었습니다. 위르뱅 르베리에가 보이지 않는 행성의 위치를 계산했고, 1846년 요한 갈레가 찾기 시작한 첫날 밤에 해왕성을 발견해, 수학적 예측으로 찾은 첫 행성이 되었습니다. 그런데 갈릴레오의 기록을 보면, 그는 이미 1612년과 1613년 목성의 위성을 관찰하다가 해왕성을 보고 별로 여겼습니다. #해왕성 #우주 #천문학 #갈릴레오 #행성"
+    },
+    "ja": {
+      "title": "海王星は数学で見つかった 🤯",
+      "description": "1840年代、天王星は予測された軌道から外れ続けていました。ユルバン・ルヴェリエが見えない惑星の位置を計算し、1846年、ヨハン・ガレが探し始めた最初の夜に海王星を発見。数学的予測で見つかった最初の惑星になりました。ところがガリレオの記録によると、彼は1612年と1613年に木星の衛星を観測していて、海王星を恒星だと思っていました。 #海王星 #宇宙 #天文学 #ガリレオ #惑星"
+    },
+    "es": {
+      "title": "Neptuno se descubrió con matemáticas 🤯",
+      "description": "En la década de 1840, Urano se desviaba de su trayectoria prevista. Urbain Le Verrier calculó dónde debía estar un planeta invisible, y en 1846 Johann Galle encontró Neptuno en su primera noche de búsqueda: fue el primer planeta localizado por predicción matemática. Pero las notas de Galileo muestran que ya había observado Neptuno en 1612 y 1613 mientras seguía las lunas de Júpiter, y lo tomó por una estrella. #neptuno #espacio #astronomia #galileo #planetas"
+    },
+    "pt": {
+      "title": "Netuno foi descoberto com matemática 🤯",
+      "description": "Na década de 1840, Urano se desviava da trajetória prevista. Urbain Le Verrier calculou onde deveria estar um planeta invisível, e em 1846 Johann Galle encontrou Netuno na primeira noite de busca: foi o primeiro planeta localizado por previsão matemática. Mas as anotações de Galileu mostram que ele já tinha observado Netuno em 1612 e 1613, enquanto acompanhava as luas de Júpiter, e o tomou por uma estrela. #netuno #espaco #astronomia #galileu #planetas"
+    },
+    "de": {
+      "title": "Neptun wurde mit Mathematik gefunden 🤯",
+      "description": "In den 1840er-Jahren wich Uranus immer wieder von seiner vorhergesagten Bahn ab. Urbain Le Verrier berechnete, wo ein unsichtbarer Planet stehen müsste, und 1846 fand Johann Galle Neptun in der ersten Nacht seiner Suche: der erste Planet, der durch mathematische Vorhersage gefunden wurde. Doch Galileis Notizen zeigen, dass er Neptun schon 1612 und 1613 beobachtet hatte, während er die Jupitermonde verfolgte, und ihn für einen Stern hielt. #neptun #weltraum #astronomie #galilei #planeten"
+    },
+    "fr": {
+      "title": "Neptune a été découvert grâce aux maths 🤯",
+      "description": "Dans les années 1840, Uranus s'écartait sans cesse de sa trajectoire prévue. Urbain Le Verrier a calculé où devait se trouver une planète invisible, et en 1846 Johann Galle a trouvé Neptune dès sa première nuit de recherche : la première planète localisée par une prédiction mathématique. Mais les notes de Galilée montrent qu'il avait déjà observé Neptune en 1612 et 1613, en suivant les lunes de Jupiter, et l'avait pris pour une étoile. #neptune #espace #astronomie #galilee #planetes"
+    },
+    "hi": {
+      "title": "नेपच्यून गणित से खोजा गया था 🤯",
+      "description": "1840 के दशक में यूरेनस अपने अनुमानित रास्ते से बार-बार भटक रहा था। उर्बें ले वेरियर ने हिसाब लगाया कि एक अनदेखा ग्रह कहां होना चाहिए, और 1846 में योहान गाले ने खोज की पहली ही रात नेपच्यून को ढूंढ लिया: गणितीय अनुमान से खोजा गया पहला ग्रह। लेकिन गैलीलियो के नोट्स दिखाते हैं कि उन्होंने 1612 और 1613 में बृहस्पति के चांदों को देखते हुए नेपच्यून को देखा था और उसे तारा समझ लिया था। #नेपच्यून #अंतरिक्ष #खगोलविज्ञान #गैलीलियो #ग्रह"
+    }
+  },
+  "captions": {
+    "ko": [
+      "해왕성은 수학으로 찾아냈지만, 갈릴레오는 그보다 2세기도 더 전에 이미 해왕성을 봤습니다.",
+      "1840년대에 천왕성은 예측된 길에서 자꾸 벗어났습니다. 마치 보이지 않는 어떤 행성의 중력이 끌어당기는 것처럼요.",
+      "프랑스 수학자 위르뱅 르베리에가 그 행성이 있어야 할 자리를 계산했고, 1846년 요한 갈레가 찾기 시작한 바로 첫날 밤에 해왕성을 발견했습니다.",
+      "그렇게 해왕성은 수학적 예측으로 위치를 찾은 첫 행성이 됐습니다. 맨눈으로는 보이지 않을 만큼 어두우니, 계산이 큰 도움이 된 셈이죠.",
+      "그런데 1980년, 연구자들은 갈릴레오의 기록을 보면 그가 1612년과 1613년에 해왕성을 관측하고는 별로 여겼다고 발표했습니다.",
+      "그는 목성의 위성들을 지켜보고 있었는데, 마침 해왕성이 하늘에서 목성 가까이를 지나고 있었던 겁니다."
+    ],
+    "ja": [
+      "海王星は数学で見つかりましたが、ガリレオはその2世紀以上前に、すでに海王星を見ていました。",
+      "1840年代、天王星は予測された道筋から外れ続けていました。まるで見えない惑星の重力に引っぱられているかのように。",
+      "フランスの数学者ユルバン・ルヴェリエがその惑星があるべき場所を計算し、1846年、ヨハン・ガレが探し始めたまさに最初の夜に海王星を見つけました。",
+      "こうして海王星は、数学的な予測で位置が突き止められた最初の惑星になりました。肉眼では見えないほど暗いので、計算が大きな助けになったのです。",
+      "ところが1980年、研究者たちは、ガリレオの記録から、彼が1612年と1613年に海王星を観測し、恒星だと思っていたことを報告しました。",
+      "彼は木星の衛星を見ていて、ちょうど海王星が空で木星の近くを通っていたのです。"
+    ],
+    "es": [
+      "Neptuno se descubrió con matemáticas, pero Galileo ya lo había visto más de dos siglos antes.",
+      "En la década de 1840, Urano se desviaba una y otra vez de su trayectoria prevista, como si la gravedad de algún planeta invisible tirara de él.",
+      "El matemático francés Urbain Le Verrier calculó dónde debía estar ese planeta, y en 1846 Johann Galle encontró Neptuno en su primerísima noche de búsqueda.",
+      "Así, Neptuno fue el primer planeta localizado por predicción matemática, algo muy útil, porque es demasiado tenue para verlo a simple vista.",
+      "Pero en 1980, un estudio mostró que las notas de Galileo lo registran observando Neptuno en 1612 y 1613, y tomándolo por una estrella.",
+      "Galileo observaba las lunas de Júpiter, y Neptuno justo pasaba cerca de Júpiter en el cielo."
+    ],
+    "pt": [
+      "Netuno foi descoberto com matemática, mas Galileu já o tinha visto mais de dois séculos antes.",
+      "Na década de 1840, Urano vivia se desviando da trajetória prevista, como se a gravidade de algum planeta invisível o puxasse.",
+      "O matemático francês Urbain Le Verrier calculou onde esse planeta deveria estar, e em 1846 Johann Galle encontrou Netuno logo na primeira noite de busca.",
+      "Assim, Netuno se tornou o primeiro planeta localizado por previsão matemática, o que ajudou muito, porque ele é fraco demais para ser visto a olho nu.",
+      "Mas em 1980, um estudo mostrou que as anotações de Galileu registram Netuno em 1612 e 1613, tomado por uma estrela.",
+      "Galileu observava as luas de Júpiter, e Netuno por acaso passava perto de Júpiter no céu."
+    ],
+    "de": [
+      "Neptun wurde mit Mathematik gefunden, doch Galilei hatte ihn schon mehr als zwei Jahrhunderte früher gesehen.",
+      "In den 1840er-Jahren wich Uranus immer wieder von seiner vorhergesagten Bahn ab, als würde die Schwerkraft eines unsichtbaren Planeten an ihm ziehen.",
+      "Der französische Mathematiker Urbain Le Verrier berechnete, wo dieser Planet stehen müsste, und 1846 fand Johann Galle Neptun gleich in der ersten Nacht seiner Suche.",
+      "Damit war Neptun der erste Planet, der durch mathematische Vorhersage gefunden wurde, und das half, denn er ist zu lichtschwach, um ihn mit bloßem Auge zu sehen.",
+      "Doch 1980 berichteten Forschende, dass Galileis Notizen zeigen, wie er Neptun 1612 und 1613 beobachtete und für einen Stern hielt.",
+      "Er beobachtete die Jupitermonde, und Neptun zog gerade nahe an Jupiter am Himmel vorbei."
+    ],
+    "fr": [
+      "Neptune a été découvert grâce aux maths, mais Galilée l'avait déjà vu plus de deux siècles plus tôt.",
+      "Dans les années 1840, Uranus s'écartait sans cesse de sa trajectoire prévue, comme si la gravité d'une planète invisible le tirait.",
+      "Le mathématicien français Urbain Le Verrier a calculé où cette planète devait se trouver, et en 1846, Johann Galle a trouvé Neptune dès sa toute première nuit de recherche.",
+      "Neptune est ainsi devenu la première planète localisée par une prédiction mathématique, ce qui a bien aidé, car il est trop faible pour être vu à l'œil nu.",
+      "Mais en 1980, une étude a révélé que, d'après ses notes, Galilée avait observé Neptune en 1612 et 1613 en le prenant pour une étoile.",
+      "Il observait les lunes de Jupiter, et Neptune passait justement près de Jupiter dans le ciel."
+    ],
+    "hi": [
+      "नेपच्यून गणित से खोजा गया था, लेकिन गैलीलियो उसे दो सदी से भी पहले देख चुके थे।",
+      "1840 के दशक में यूरेनस अपने अनुमानित रास्ते से बार-बार भटक रहा था, मानो किसी अनदेखे ग्रह का गुरुत्व उसे खींच रहा हो।",
+      "फ़्रांसीसी गणितज्ञ उर्बें ले वेरियर ने हिसाब लगाया कि वह ग्रह कहां होना चाहिए, और 1846 में योहान गाले ने खोज की पहली ही रात नेपच्यून को ढूंढ लिया।",
+      "इस तरह नेपच्यून गणितीय अनुमान से खोजा गया पहला ग्रह बना, और इससे बड़ी मदद मिली, क्योंकि वह इतना धुंधला है कि नंगी आंखों से नहीं दिखता।",
+      "लेकिन 1980 में शोधकर्ताओं ने बताया कि गैलीलियो के नोट्स के मुताबिक उन्होंने 1612 और 1613 में नेपच्यून को देखा था और उसे तारा समझ लिया था।",
+      "वह बृहस्पति के चांदों को देख रहे थे, और उसी समय आसमान में नेपच्यून बृहस्पति के पास से गुज़र रहा था।"
+    ]
+  }
+}

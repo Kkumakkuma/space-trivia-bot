@@ -1,0 +1,185 @@
+{
+  "author": "claude",
+  "animal_key": "titan_rain",
+  "display": "Titan",
+  "single": "Titan",
+  "category": "moon",
+  "angle": "extreme_conditions",
+  "format": "how_it_works",
+  "hook_line": "Only one world besides Earth is known to have liquid rivers, lakes and seas on its surface, and none of it is water.",
+  "hook": "IT RAINS ON TITAN, BUT NOT WATER",
+  "intro": "Only one world besides Earth is known to have liquid rivers, lakes and seas on its surface, and none of it is water.",
+  "facts": [
+    "That world is Titan, Saturn's largest moon, bigger than Mercury, with surface air pressure about 60 percent higher than Earth's.",
+    "At around minus 179 degrees Celsius, water there is frozen solid, so methane and ethane take its place, falling as rain and filling lakes and seas.",
+    "In 2005, ESA's Huygens probe spent nearly two and a half hours parachuting down, becoming the most distant human-made object ever to land on another world.",
+    "It came down in a dry riverbed, in an Earth-like landscape of hills, valleys and drainage channels that probably carry methane rain."
+  ],
+  "outro": "NASA's Dragonfly rotorcraft is set to launch in 2028, reach Titan in late 2034 and fly between sites there.",
+  "title_en": "It Rains on Titan, but Not Water 🌧️",
+  "title_ko": "타이탄엔 비가 내린다, 물은 아니지만 🌧️",
+  "description_en": "Saturn's largest moon, Titan, is bigger than Mercury and is the only world besides Earth known to have rivers, lakes and seas of liquid on its surface. At about minus 179°C, water is frozen solid, so methane and ethane fall as rain and fill lakes and seas. In 2005 ESA's Huygens probe parachuted for nearly two and a half hours and landed in a dry riverbed, the most distant landing ever, and NASA's Dragonfly rotorcraft is set to launch in 2028 and arrive in late 2034. #titan #saturn #space #astronomy #huygens",
+  "description_ko": "토성의 가장 큰 위성 타이탄은 수성보다 크고, 지구 말고는 표면에 액체 강과 호수, 바다가 있다고 알려진 유일한 세계입니다. 영하 179°C 안팎에서는 물이 꽁꽁 얼어 있어, 메탄과 에탄이 비로 내리고 호수와 바다를 채웁니다. 2005년 ESA의 하위헌스 탐사선은 두 시간 반 가까이 낙하산으로 내려가 마른 강바닥에 착륙했고, 이는 지금까지 가장 먼 곳의 착륙입니다. NASA의 회전익기 드래건플라이는 2028년에 발사돼 2034년 말 도착할 예정입니다. #타이탄 #토성 #우주 #천문학 #하위헌스",
+  "comment": "Methane rain, methane rivers, methane seas. Would you visit Titan? 🌧️",
+  "tags": [
+    "shorts",
+    "space",
+    "titan",
+    "saturn",
+    "huygens",
+    "dragonfly",
+    "moons",
+    "astronomy",
+    "did you know",
+    "science"
+  ],
+  "pexels_keywords": [
+    "orange haze sky",
+    "rain on lake",
+    "frozen ice",
+    "parachute",
+    "dry riverbed aerial",
+    "river delta aerial",
+    "foggy hills",
+    "rain drops"
+  ],
+  "fact_keywords": [
+    "orange hazy sky",
+    "rain falling on lake",
+    "parachute descending sky",
+    "dry riverbed aerial"
+  ],
+  "clips": [
+    [
+      8953693,
+      40983418
+    ],
+    [
+      13342361,
+      33867271,
+      7681539
+    ],
+    [
+      32187305
+    ],
+    [
+      40422486,
+      15340967,
+      34946480
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/034_titan_saturn.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 2,
+      "path": "queue/assets/034_titan_lake.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/034_huygens_descent.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 2,
+      "path": "queue/assets/034_dragonfly.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "타이탄엔 비가 내린다, 물은 아니지만 🌧️",
+      "description": "토성의 가장 큰 위성 타이탄은 수성보다 크고, 지구 말고는 표면에 액체 강과 호수, 바다가 있다고 알려진 유일한 세계입니다. 영하 179°C 안팎에서는 물이 꽁꽁 얼어 있어, 메탄과 에탄이 비로 내리고 호수와 바다를 채웁니다. 2005년 ESA의 하위헌스 탐사선은 두 시간 반 가까이 낙하산으로 내려가 마른 강바닥에 착륙했고, 이는 지금까지 가장 먼 곳의 착륙입니다. NASA의 회전익기 드래건플라이는 2028년에 발사돼 2034년 말 도착할 예정입니다. #타이탄 #토성 #우주 #천문학 #하위헌스"
+    },
+    "ja": {
+      "title": "タイタンには雨が降る、ただし水ではない 🌧️",
+      "description": "土星最大の衛星タイタンは水星より大きく、地球以外で表面に液体の川や湖、海があると知られている唯一の世界です。マイナス179°Cほどでは水がかちかちに凍っているため、メタンとエタンが雨となって降り、湖や海を満たします。2005年、ESAの探査機ホイヘンスは2時間半近くパラシュートで降下して干上がった川床に着陸し、史上最も遠い着陸となりました。NASAの回転翼機ドラゴンフライは2028年に打ち上げ、2034年末に到着する予定です。 #タイタン #土星 #宇宙 #天文学 #ホイヘンス"
+    },
+    "es": {
+      "title": "En Titán llueve, pero no agua 🌧️",
+      "description": "Titán, la luna más grande de Saturno, es mayor que Mercurio y el único mundo, además de la Tierra, con ríos, lagos y mares líquidos conocidos en su superficie. A unos −179 °C, el agua está congelada, así que el metano y el etano caen como lluvia y llenan lagos y mares. En 2005, la sonda Huygens de la ESA descendió en paracaídas casi dos horas y media y se posó en un cauce seco: el aterrizaje más lejano jamás logrado. El helicóptero Dragonfly de la NASA debe despegar en 2028 y llegar a finales de 2034. #titan #saturno #espacio #astronomia #huygens"
+    },
+    "pt": {
+      "title": "Em Titã chove, mas não é água 🌧️",
+      "description": "Titã, a maior lua de Saturno, é maior que Mercúrio e o único mundo além da Terra com rios, lagos e mares líquidos conhecidos na superfície. A cerca de −179 °C, a água fica congelada, então metano e etano caem como chuva e enchem lagos e mares. Em 2005, a sonda Huygens da ESA desceu de paraquedas por quase duas horas e meia e pousou num leito de rio seco, o pouso mais distante já feito. O helicóptero Dragonfly da NASA deve ser lançado em 2028 e chegar no fim de 2034. #tita #saturno #espaco #astronomia #huygens"
+    },
+    "de": {
+      "title": "Auf Titan regnet es, aber kein Wasser 🌧️",
+      "description": "Saturns größter Mond Titan ist größer als Merkur und neben der Erde die einzige bekannte Welt mit Flüssen, Seen und Meeren aus Flüssigkeit an der Oberfläche. Bei etwa minus 179 °C ist Wasser steinhart gefroren, also fallen Methan und Ethan als Regen und füllen Seen und Meere. 2005 schwebte die ESA-Sonde Huygens fast zweieinhalb Stunden am Fallschirm hinab und landete in einem trockenen Flussbett, die bislang fernste Landung. NASAs Drehflügler Dragonfly soll 2028 starten und Ende 2034 ankommen. #titan #saturn #weltraum #astronomie #huygens"
+    },
+    "fr": {
+      "title": "Sur Titan, il pleut, mais pas de l'eau 🌧️",
+      "description": "Titan, la plus grande lune de Saturne, dépasse Mercure en taille et c'est le seul monde connu, en dehors de la Terre, à avoir des rivières, des lacs et des mers liquides en surface. Vers moins 179 °C, l'eau est entièrement gelée, alors le méthane et l'éthane tombent en pluie et remplissent lacs et mers. En 2005, la sonde Huygens de l'ESA est descendue en parachute pendant près de deux heures et demie et s'est posée dans un lit de rivière asséché : l'atterrissage le plus lointain jamais réalisé. Le giravion Dragonfly de la NASA doit décoller en 2028 et arriver fin 2034. #titan #saturne #espace #astronomie #huygens"
+    },
+    "hi": {
+      "title": "टाइटन पर बारिश होती है, पर पानी की नहीं 🌧️",
+      "description": "शनि का सबसे बड़ा चांद टाइटन बुध से बड़ा है, और धरती के अलावा अकेली ऐसी दुनिया है जिसकी सतह पर तरल की नदियां, झीलें और समुद्र होने की जानकारी है। करीब माइनस 179°C पर पानी पत्थर की तरह जमा रहता है, इसलिए मीथेन और ईथेन बारिश बनकर गिरती हैं और झीलें व समुद्र भरती हैं। 2005 में ESA का ह्यूजेंस यान लगभग ढाई घंटे पैराशूट से उतरकर एक सूखी नदी की तलहटी में उतरा, जो अब तक की सबसे दूर की लैंडिंग है। NASA के ड्रैगनफ़्लाई रोटरक्राफ़्ट को 2028 में लॉन्च करके 2034 के आखिर में वहां पहुंचाने की योजना है। #टाइटन #शनि #अंतरिक्ष #खगोलविज्ञान #ह्यूजेंस"
+    }
+  },
+  "captions": {
+    "ko": [
+      "지구 말고 표면에 액체 강과 호수, 바다가 있다고 알려진 세계는 단 하나뿐인데, 그중 어느 것도 물이 아닙니다.",
+      "그 세계는 토성의 가장 큰 위성 타이탄입니다. 수성보다 크고, 표면 기압이 지구보다 약 60퍼센트 높은 대기에 싸여 있습니다.",
+      "영하 179도 안팎에서는 물이 꽁꽁 얼어 버리기 때문에, 메탄과 에탄이 그 자리를 대신해 비로 내리고 호수와 바다를 채웁니다.",
+      "2005년 ESA의 하위헌스 탐사선은 두 시간 반 가까이 낙하산을 타고 내려가, 지구에서 가장 먼 곳에 착륙한 탐사선이 됐습니다.",
+      "탐사선이 내려앉은 곳은 마른 강바닥이었고, 언덕과 골짜기, 그리고 메탄 비가 흘러가는 길로 보이는 물길이 있는 지구와 닮은 풍경이었습니다.",
+      "NASA의 회전익기 드래건플라이는 2028년에 발사돼 2034년 말 타이탄에 도착한 뒤, 여러 장소를 날아다닐 예정입니다."
+    ],
+    "ja": [
+      "地球以外で、表面に液体の川や湖、海があると知られている世界は一つだけ。そしてそのどれも水ではありません。",
+      "その世界は土星最大の衛星タイタン。水星より大きく、地表の気圧が地球より約60%高い大気に包まれています。",
+      "マイナス179度ほどでは水はかちかちに凍ってしまうので、メタンとエタンがその代わりとなり、雨となって降り、湖や海を満たします。",
+      "2005年、ESAの探査機ホイヘンスは2時間半近くパラシュートで降下し、史上最も遠い場所への着陸を果たしました。",
+      "着地したのは干上がった川床で、丘や谷、そしてメタンの雨を運んでいるとみられる水路のある、地球に似た風景でした。",
+      "NASAの回転翼機ドラゴンフライは2028年に打ち上げられ、2034年末にタイタンに到着して、あちこちを飛び回る予定です。"
+    ],
+    "es": [
+      "Solo un mundo, además de la Tierra, tiene ríos, lagos y mares líquidos conocidos en su superficie, y ninguno es de agua.",
+      "Ese mundo es Titán, la luna más grande de Saturno, mayor que el planeta Mercurio y envuelta en una atmósfera con una presión en superficie alrededor de un 60 % mayor que la de la Tierra.",
+      "A unos 179 grados Celsius bajo cero, el agua allí está congelada, así que el metano y el etano ocupan su lugar: caen como lluvia y llenan lagos y mares.",
+      "En 2005, la sonda Huygens de la ESA pasó casi dos horas y media bajando en paracaídas y se convirtió en el objeto fabricado por humanos más lejano en posarse sobre otro mundo.",
+      "Aterrizó en un cauce seco, en un paisaje parecido al de la Tierra, con colinas, valles y canales que probablemente conducen la lluvia de metano.",
+      "Dragonfly, el helicóptero de la NASA, debe despegar en 2028, llegar a Titán a finales de 2034 y volar entre distintos lugares."
+    ],
+    "pt": [
+      "Só um mundo além da Terra tem rios, lagos e mares líquidos conhecidos na superfície, e nenhum deles é de água.",
+      "Esse mundo é Titã, a maior lua de Saturno, maior que o planeta Mercúrio e envolta numa atmosfera com pressão na superfície cerca de 60% maior que a da Terra.",
+      "A cerca de 179 graus Celsius abaixo de zero, a água lá fica congelada, então metano e etano tomam o seu lugar, caindo como chuva e enchendo lagos e mares.",
+      "Em 2005, a sonda Huygens da ESA passou quase duas horas e meia descendo de paraquedas e se tornou o objeto feito por humanos mais distante a pousar em outro mundo.",
+      "Ela pousou num leito de rio seco, numa paisagem parecida com a da Terra, com colinas, vales e canais que provavelmente escoam a chuva de metano.",
+      "O helicóptero Dragonfly da NASA deve ser lançado em 2028, chegar a Titã no fim de 2034 e voar entre vários pontos."
+    ],
+    "de": [
+      "Nur eine Welt außer der Erde hat bekanntermaßen flüssige Flüsse, Seen und Meere an ihrer Oberfläche, und nichts davon ist Wasser.",
+      "Diese Welt ist Titan, Saturns größter Mond, größer als der Planet Merkur und eingehüllt in eine Atmosphäre, deren Bodendruck etwa 60 Prozent höher ist als auf der Erde.",
+      "Bei rund minus 179 Grad Celsius ist Wasser dort steinhart gefroren, also nehmen Methan und Ethan seinen Platz ein, fallen als Regen und füllen Seen und Meere.",
+      "2005 schwebte die ESA-Sonde Huygens fast zweieinhalb Stunden am Fallschirm hinab und wurde zum fernsten von Menschen gebauten Objekt, das je auf einer anderen Welt gelandet ist.",
+      "Sie landete in einem trockenen Flussbett, in einer erdähnlichen Landschaft aus Hügeln, Tälern und Abflussrinnen, die vermutlich Methanregen ableiten.",
+      "NASAs Drehflügler Dragonfly soll 2028 starten, Ende 2034 Titan erreichen und dann zwischen verschiedenen Orten fliegen."
+    ],
+    "fr": [
+      "Un seul monde, en dehors de la Terre, est connu pour avoir des rivières, des lacs et des mers liquides à sa surface, et rien de tout cela n'est de l'eau.",
+      "Ce monde, c'est Titan, la plus grande lune de Saturne, plus grande que la planète Mercure et enveloppée d'une atmosphère dont la pression au sol dépasse d'environ 60 % celle de la Terre.",
+      "Vers moins 179 degrés Celsius, l'eau y est entièrement gelée, alors le méthane et l'éthane prennent sa place : ils tombent en pluie et remplissent lacs et mers.",
+      "En 2005, la sonde Huygens de l'ESA a passé près de deux heures et demie à descendre en parachute, devenant l'objet fabriqué par l'humanité le plus lointain à s'être posé sur un autre monde.",
+      "Elle s'est posée dans un lit de rivière asséché, dans un paysage semblable à la Terre, fait de collines, de vallées et de chenaux qui évacuent sans doute la pluie de méthane.",
+      "Le giravion Dragonfly de la NASA doit décoller en 2028, atteindre Titan fin 2034, puis voler d'un site à l'autre."
+    ],
+    "hi": [
+      "धरती के अलावा सिर्फ़ एक दुनिया की सतह पर तरल नदियां, झीलें और समुद्र होने की जानकारी है, और उनमें से कुछ भी पानी नहीं है।",
+      "वह दुनिया है टाइटन, शनि का सबसे बड़ा चांद, जो बुध ग्रह से भी बड़ा है और ऐसे वायुमंडल में लिपटा है जिसका सतही दबाव धरती से करीब 60 प्रतिशत ज़्यादा है।",
+      "करीब माइनस 179 डिग्री सेल्सियस पर वहां पानी पत्थर की तरह जमा रहता है, इसलिए उसकी जगह मीथेन और ईथेन लेती हैं, जो बारिश बनकर गिरती हैं और झीलें व समुद्र भरती हैं।",
+      "2005 में ESA का ह्यूजेंस यान लगभग ढाई घंटे पैराशूट से नीचे उतरा, और किसी दूसरी दुनिया पर उतरने वाली इंसान की बनाई सबसे दूर की चीज़ बन गया।",
+      "वह एक सूखी नदी की तलहटी में उतरा, धरती जैसे नज़ारे के बीच, जहां पहाड़ियां, घाटियां और ऐसी नालियां थीं जो शायद मीथेन की बारिश को बहा ले जाती हैं।",
+      "NASA के ड्रैगनफ़्लाई रोटरक्राफ़्ट को 2028 में लॉन्च करने की योजना है; वह 2034 के आखिर में टाइटन पहुंचेगा और वहां एक जगह से दूसरी जगह उड़ेगा।"
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "author": "claude",
+  "animal_key": "pluto_orbit",
+  "display": "Pluto",
+  "single": "Pluto",
+  "category": "planet",
+  "angle": "discovery_story",
+  "format": "classic_trivia",
+  "hook_line": "Pluto was discovered in 1930, and it still hasn't made one full trip around the Sun since.",
+  "hook": "PLUTO: NO FULL ORBIT SINCE 1930",
+  "intro": "Pluto was discovered in 1930, and it still hasn't made one full trip around the Sun since.",
+  "facts": [
+    "Clyde Tombaugh spotted it from Lowell Observatory in Arizona, but one Pluto year lasts about 248 Earth years, so its first full lap since then ends around 2178.",
+    "It's also small, about two-thirds the width of our Moon, and in 2006 astronomers reclassified it as a dwarf planet because it hasn't cleared its orbit of other objects.",
+    "In 2015, NASA's New Horizons flew past and revealed a bright heart-shaped region, partly a vast plain of frozen nitrogen that slowly churns like a lava lamp.",
+    "Tucked aboard that spacecraft was a small canister holding some of the ashes of Clyde Tombaugh, who died in 1997."
+  ],
+  "outro": "So, 85 years after he discovered Pluto, Tombaugh finally got there.",
+  "title_en": "Pluto Hasn't Finished One Orbit Since We Found It 🤯",
+  "title_ko": "명왕성은 발견 후 아직 한 바퀴도 못 돌았다 🤯",
+  "description_en": "Pluto was discovered in 1930 by Clyde Tombaugh at Lowell Observatory, but a year on Pluto lasts about 248 Earth years, so it won't complete its first full orbit since then until around 2178. It is about two-thirds the width of our Moon and was reclassified as a dwarf planet in 2006. In 2015 NASA's New Horizons revealed its heart-shaped region, and the spacecraft carries some of Tombaugh's ashes. #pluto #space #astronomy #newhorizons #dwarfplanet",
+  "description_ko": "명왕성은 1930년 로웰 천문대의 클라이드 톰보가 발견했지만, 명왕성의 1년은 지구 시간으로 약 248년이라 발견 이후 첫 공전은 2178년 무렵에야 끝납니다. 크기는 달 폭의 약 3분의 2이고, 2006년 왜소행성으로 다시 분류됐습니다. 2015년 NASA의 뉴호라이즌스가 하트 모양 지역을 드러냈고, 이 탐사선에는 톰보의 유해 일부가 실려 있습니다. #명왕성 #우주 #천문학 #뉴호라이즌스 #왜소행성",
+  "comment": "Pluto's discoverer finally reached it, 85 years later. 🥹",
+  "tags": [
+    "shorts",
+    "space",
+    "pluto",
+    "dwarf planet",
+    "new horizons",
+    "clyde tombaugh",
+    "astronomy",
+    "did you know",
+    "science",
+    "solar system"
+  ],
+  "pexels_keywords": [
+    "night sky stars",
+    "telescope observatory",
+    "full moon",
+    "frozen ice",
+    "lava lamp",
+    "candle",
+    "stars time lapse",
+    "deep space stars"
+  ],
+  "fact_keywords": [
+    "observatory telescope night",
+    "full moon night sky",
+    "lava lamp close up",
+    "candle flame dark"
+  ],
+  "clips": [
+    [
+      28353233,
+      27893808
+    ],
+    [
+      18194373,
+      18202296
+    ],
+    [
+      9112662,
+      9113173
+    ],
+    [
+      19997487,
+      35133765
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/028_pluto_globe.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 2,
+      "path": "queue/assets/028_pluto_moon_scale.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/028_pluto_heart.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 1,
+      "path": "queue/assets/028_new_horizons.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "명왕성은 발견 후 아직 한 바퀴도 못 돌았다 🤯",
+      "description": "명왕성은 1930년 로웰 천문대의 클라이드 톰보가 발견했지만, 명왕성의 1년은 지구 시간으로 약 248년이라 발견 이후 첫 공전은 2178년 무렵에야 끝납니다. 크기는 달 폭의 약 3분의 2이고, 2006년 왜소행성으로 다시 분류됐습니다. 2015년 NASA의 뉴호라이즌스가 하트 모양 지역을 드러냈고, 이 탐사선에는 톰보의 유해 일부가 실려 있습니다. #명왕성 #우주 #천문학 #뉴호라이즌스 #왜소행성"
+    },
+    "ja": {
+      "title": "冥王星は発見以来まだ1周もしていない 🤯",
+      "description": "冥王星は1930年、ローウェル天文台のクライド・トンボーによって発見されましたが、冥王星の1年は地球の約248年。発見から最初の1周が終わるのは2178年ごろです。直径は月の約3分の2で、2006年に準惑星へ分類し直されました。2015年にNASAのニュー・ホライズンズがハート形の地域を明らかにし、この探査機にはトンボーの遺灰の一部が積まれています。 #冥王星 #宇宙 #天文学 #ニューホライズンズ #準惑星"
+    },
+    "es": {
+      "title": "Plutón no ha completado ni una órbita desde que lo descubrimos 🤯",
+      "description": "Plutón fue descubierto en 1930 por Clyde Tombaugh en el Observatorio Lowell, pero un año en Plutón dura unos 248 años terrestres, así que no completará su primera órbita desde entonces hasta alrededor de 2178. Mide unos dos tercios del ancho de nuestra Luna y fue reclasificado como planeta enano en 2006. En 2015, la New Horizons de la NASA reveló su región en forma de corazón, y la nave lleva parte de las cenizas de Tombaugh. #pluton #espacio #astronomia #newhorizons #planetaenano"
+    },
+    "pt": {
+      "title": "Plutão não completou uma órbita desde que o descobrimos 🤯",
+      "description": "Plutão foi descoberto em 1930 por Clyde Tombaugh no Observatório Lowell, mas um ano em Plutão dura cerca de 248 anos terrestres, então ele só completará sua primeira órbita desde então por volta de 2178. Ele tem cerca de dois terços da largura da nossa Lua e foi reclassificado como planeta anão em 2006. Em 2015, a New Horizons da NASA revelou sua região em forma de coração, e a sonda leva parte das cinzas de Tombaugh. #plutao #espaco #astronomia #newhorizons #planetaanao"
+    },
+    "de": {
+      "title": "Pluto hat seit seiner Entdeckung keinen Umlauf geschafft 🤯",
+      "description": "Pluto wurde 1930 von Clyde Tombaugh am Lowell-Observatorium entdeckt, doch ein Plutojahr dauert etwa 248 Erdjahre, also wird er seinen ersten vollen Umlauf seitdem erst um 2178 vollenden. Er ist etwa zwei Drittel so breit wie unser Mond und wurde 2006 zum Zwergplaneten umgestuft. 2015 enthüllte die NASA-Sonde New Horizons seine herzförmige Region, und die Sonde trägt einen Teil von Tombaughs Asche. #pluto #weltraum #astronomie #newhorizons #zwergplanet"
+    },
+    "fr": {
+      "title": "Pluton n'a pas fini une seule orbite depuis sa découverte 🤯",
+      "description": "Pluton a été découvert en 1930 par Clyde Tombaugh à l'observatoire Lowell, mais une année sur Pluton dure environ 248 années terrestres : il ne bouclera sa première orbite depuis sa découverte que vers 2178. Il mesure environ deux tiers de la largeur de notre Lune et a été reclassé planète naine en 2006. En 2015, la sonde New Horizons de la NASA a révélé sa région en forme de cœur, et la sonde transporte une partie des cendres de Tombaugh. #pluton #espace #astronomie #newhorizons #planetenaine"
+    },
+    "hi": {
+      "title": "खोज के बाद से प्लूटो ने एक भी चक्कर पूरा नहीं किया 🤯",
+      "description": "प्लूटो की खोज 1930 में लोवेल वेधशाला में क्लाइड टॉमबॉ ने की थी, लेकिन प्लूटो का एक साल धरती के करीब 248 साल के बराबर है, इसलिए खोज के बाद उसका पहला पूरा चक्कर 2178 के आसपास ही पूरा होगा। उसकी चौड़ाई हमारे चांद की करीब दो-तिहाई है, और 2006 में उसे बौना ग्रह घोषित किया गया। 2015 में NASA के न्यू होराइज़न्स ने उसका दिल के आकार का इलाका दिखाया, और इस यान में टॉमबॉ की राख का कुछ हिस्सा रखा है। #प्लूटो #अंतरिक्ष #खगोलविज्ञान #न्यूहोराइज़न्स #बौनाग्रह"
+    }
+  },
+  "captions": {
+    "ko": [
+      "명왕성은 1930년에 발견됐는데, 그 뒤로 아직 태양 주위를 한 바퀴도 다 돌지 못했습니다.",
+      "클라이드 톰보가 애리조나의 로웰 천문대에서 발견했지만, 명왕성의 1년은 지구 시간으로 약 248년이라 그때부터의 첫 공전은 2178년 무렵에야 끝납니다.",
+      "크기도 작아서 폭이 달의 약 3분의 2이고, 2006년 천문학자들은 궤도 주변의 다른 천체들을 치우지 못했다는 이유로 왜소행성으로 다시 분류했습니다.",
+      "2015년 NASA의 뉴호라이즌스가 곁을 지나며 밝은 하트 모양 지역을 드러냈는데, 그 일부는 라바 램프처럼 천천히 뒤섞이는 거대한 얼어붙은 질소 평원입니다.",
+      "그 탐사선에는 1997년에 세상을 떠난 클라이드 톰보의 유해 일부를 담은 작은 용기가 실려 있었습니다.",
+      "명왕성을 발견하고 85년 뒤, 톰보는 마침내 그곳에 닿은 셈입니다."
+    ],
+    "ja": [
+      "冥王星は1930年に発見されましたが、それ以来まだ太陽の周りを1周もしていません。",
+      "クライド・トンボーがアリゾナのローウェル天文台で見つけましたが、冥王星の1年は地球の約248年なので、それからの最初の1周が終わるのは2178年ごろです。",
+      "大きさも小さく、直径は月の約3分の2。2006年、軌道の周りのほかの天体を一掃していないという理由で、天文学者たちは準惑星に分類し直しました。",
+      "2015年、NASAのニュー・ホライズンズがそばを通過し、明るいハート形の地域を明らかにしました。その一部は、ラバランプのようにゆっくりかき混ぜられる、凍った窒素の広大な平原です。",
+      "その探査機には、1997年に亡くなったクライド・トンボーの遺灰の一部を入れた小さな容器が積まれていました。",
+      "冥王星の発見から85年後、トンボーはついにそこへたどり着いたのです。"
+    ],
+    "es": [
+      "Plutón fue descubierto en 1930 y, desde entonces, todavía no ha dado ni una vuelta completa alrededor del Sol.",
+      "Clyde Tombaugh lo encontró desde el Observatorio Lowell, en Arizona, pero un año en Plutón dura unos 248 años terrestres, así que su primera vuelta completa desde entonces terminará hacia 2178.",
+      "Además es pequeño, de unos dos tercios del ancho de nuestra Luna, y en 2006 fue reclasificado como planeta enano porque no ha despejado su órbita de otros objetos.",
+      "En 2015, la New Horizons de la NASA pasó a su lado y reveló una brillante región en forma de corazón, en parte una vasta llanura de nitrógeno congelado que se remueve lentamente como una lámpara de lava.",
+      "A bordo de esa nave iba un pequeño recipiente con parte de las cenizas de Clyde Tombaugh, que murió en 1997.",
+      "Así que, 85 años después de descubrir Plutón, Tombaugh por fin llegó allí."
+    ],
+    "pt": [
+      "Plutão foi descoberto em 1930 e, desde então, ainda não deu uma volta completa ao redor do Sol.",
+      "Clyde Tombaugh o encontrou no Observatório Lowell, no Arizona, mas um ano em Plutão dura cerca de 248 anos terrestres, então sua primeira volta completa desde então só termina por volta de 2178.",
+      "Ele também é pequeno, com cerca de dois terços da largura da nossa Lua, e em 2006 foi reclassificado como planeta anão porque não limpou sua órbita de outros objetos.",
+      "Em 2015, a New Horizons da NASA passou por ele e revelou uma região brilhante em forma de coração, em parte uma vasta planície de nitrogênio congelado que se revolve lentamente como uma lâmpada de lava.",
+      "A bordo dessa sonda havia um pequeno recipiente com parte das cinzas de Clyde Tombaugh, que morreu em 1997.",
+      "Então, 85 anos depois de descobrir Plutão, Tombaugh finalmente chegou lá."
+    ],
+    "de": [
+      "Pluto wurde 1930 entdeckt und hat seitdem noch keine einzige volle Runde um die Sonne gedreht.",
+      "Clyde Tombaugh entdeckte ihn am Lowell-Observatorium in Arizona, doch ein Plutojahr dauert etwa 248 Erdjahre, also endet seine erste volle Runde seitdem erst um 2178.",
+      "Er ist auch klein, etwa zwei Drittel so breit wie unser Mond, und 2006 wurde er zum Zwergplaneten umgestuft, weil er seine Umlaufbahn nicht von anderen Objekten freigeräumt hat.",
+      "2015 flog die NASA-Sonde New Horizons vorbei und enthüllte eine helle, herzförmige Region, zum Teil eine riesige Ebene aus gefrorenem Stickstoff, die sich langsam umwälzt wie eine Lavalampe.",
+      "An Bord dieser Sonde war ein kleiner Behälter mit einem Teil der Asche von Clyde Tombaugh, der 1997 gestorben war.",
+      "85 Jahre nachdem er Pluto entdeckt hatte, kam Tombaugh also endlich dort an."
+    ],
+    "fr": [
+      "Pluton a été découvert en 1930, et depuis, il n'a toujours pas fait un seul tour complet autour du Soleil.",
+      "Clyde Tombaugh l'a repéré depuis l'observatoire Lowell, en Arizona, mais une année sur Pluton dure environ 248 années terrestres, donc son premier tour complet depuis cette découverte s'achèvera vers 2178.",
+      "Il est aussi petit, environ deux tiers de la largeur de notre Lune, et en 2006 il a été reclassé planète naine parce qu'il n'a pas dégagé son orbite des autres objets.",
+      "En 2015, la sonde New Horizons de la NASA l'a survolé et a révélé une région claire en forme de cœur, en partie une vaste plaine d'azote gelé qui se brasse lentement comme une lampe à lave.",
+      "À bord de cette sonde se trouvait une petite capsule contenant une partie des cendres de Clyde Tombaugh, mort en 1997.",
+      "Ainsi, 85 ans après avoir découvert Pluton, Tombaugh y est enfin arrivé."
+    ],
+    "hi": [
+      "प्लूटो की खोज 1930 में हुई थी, और तब से उसने सूरज का एक भी पूरा चक्कर नहीं लगाया है।",
+      "क्लाइड टॉमबॉ ने उसे एरिज़ोना की लोवेल वेधशाला से देखा था, लेकिन प्लूटो का एक साल धरती के करीब 248 साल के बराबर है, इसलिए तब से उसका पहला पूरा चक्कर 2178 के आसपास पूरा होगा।",
+      "वह छोटा भी है, हमारे चांद की करीब दो-तिहाई चौड़ाई जितना, और 2006 में खगोलविदों ने उसे बौना ग्रह घोषित किया, क्योंकि उसने अपनी कक्षा को दूसरी चीज़ों से साफ़ नहीं किया है।",
+      "2015 में NASA का न्यू होराइज़न्स उसके पास से गुज़रा और दिल के आकार का एक चमकीला इलाका दिखाया, जिसका एक हिस्सा जमी हुई नाइट्रोजन का विशाल मैदान है, जहां नाइट्रोजन लावा लैंप की तरह धीरे-धीरे ऊपर उठती और नीचे बैठती रहती है।",
+      "उस यान में एक छोटा डिब्बा रखा था, जिसमें 1997 में गुज़र चुके क्लाइड टॉमबॉ की राख का कुछ हिस्सा था।",
+      "यानी प्लूटो खोजने के 85 साल बाद, टॉमबॉ आखिरकार वहां पहुंच गए।"
+    ]
+  }
+}

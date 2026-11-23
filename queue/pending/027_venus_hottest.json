@@ -1,0 +1,172 @@
+{
+  "author": "claude",
+  "animal_key": "venus_hottest",
+  "display": "Venus",
+  "single": "Venus",
+  "category": "planet",
+  "angle": "extreme_conditions",
+  "format": "how_it_works",
+  "hook_line": "Venus is almost twice as far from the Sun as Mercury, yet it's the hottest planet in the solar system.",
+  "hook": "VENUS IS HOTTER THAN MERCURY",
+  "intro": "Venus is almost twice as far from the Sun as Mercury, yet it's the hottest planet in the solar system.",
+  "facts": [
+    "Its surface sits around 470 degrees Celsius, hot enough to melt lead and hotter than Mercury's daytime peak of about 430, and it barely cools at night.",
+    "The difference is air: a thick atmosphere, mostly carbon dioxide and topped with clouds of sulfuric acid, traps heat in a runaway greenhouse effect.",
+    "That air is so heavy that the pressure at the surface is about 93 times Earth's, like being more than 900 meters underwater.",
+    "And Venus spins backward, so the Sun rises in the west, and it spins so slowly that one rotation takes 243 Earth days, longer than its 225-day year."
+  ],
+  "outro": "The longest any lander has lasted there is about two hours, a record set by the Soviet Venera 13 in 1982.",
+  "title_en": "Why Is Venus Hotter Than Mercury? 🤔",
+  "title_ko": "금성은 왜 수성보다 뜨거울까? 🤔",
+  "description_en": "Venus orbits almost twice as far from the Sun as Mercury, yet it is the hottest planet in the solar system: about 470°C at the surface, hot enough to melt lead, with almost no cooling at night. Its thick, mostly carbon dioxide atmosphere traps heat in a runaway greenhouse effect, the surface pressure is about 93 times Earth's, and one rotation of Venus takes longer than its year. #venus #space #astronomy #planets #solarsystem",
+  "description_ko": "금성은 수성보다 태양에서 거의 두 배 멀리 있지만 태양계에서 가장 뜨거운 행성입니다. 표면 온도는 약 470°C로 납을 녹일 만큼 뜨겁고 수성의 낮 최고 온도(약 430°C)보다도 높으며, 밤에도 거의 식지 않습니다. 대부분 이산화탄소로 된 두꺼운 대기가 폭주 온실 효과로 열을 가두고, 표면 기압은 지구의 약 93배이며, 금성이 한 바퀴 자전하는 데는 금성의 1년보다 긴 시간이 걸립니다. #금성 #우주 #천문학 #행성 #태양계",
+  "comment": "One spin of Venus takes longer than its whole year. Which fact surprised you most? 🤔",
+  "tags": [
+    "shorts",
+    "space",
+    "venus",
+    "mercury",
+    "greenhouse effect",
+    "planets",
+    "astronomy",
+    "solar system",
+    "did you know",
+    "science"
+  ],
+  "pexels_keywords": [
+    "venus planet",
+    "lava flow",
+    "molten metal",
+    "volcano smoke",
+    "yellow clouds",
+    "deep ocean",
+    "sunrise time lapse",
+    "hot desert"
+  ],
+  "fact_keywords": [
+    "molten metal pouring",
+    "thick yellow smoke clouds",
+    "deep ocean underwater dark",
+    "sunrise time lapse"
+  ],
+  "clips": [
+    [
+      6033520,
+      5846315
+    ],
+    [
+      38281942,
+      15168374
+    ],
+    [
+      41167060,
+      32586777
+    ],
+    [
+      5966737,
+      15628083
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/027_venus_globe.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 2,
+      "path": "queue/assets/027_venus_surface.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "금성은 왜 수성보다 뜨거울까? 🤔",
+      "description": "금성은 수성보다 태양에서 거의 두 배 멀리 있지만 태양계에서 가장 뜨거운 행성입니다. 표면 온도는 약 470°C로 납을 녹일 만큼 뜨겁고 수성의 낮 최고 온도(약 430°C)보다도 높으며, 밤에도 거의 식지 않습니다. 대부분 이산화탄소로 된 두꺼운 대기가 폭주 온실 효과로 열을 가두고, 표면 기압은 지구의 약 93배이며, 금성이 한 바퀴 자전하는 데는 금성의 1년보다 긴 시간이 걸립니다. #금성 #우주 #천문학 #행성 #태양계"
+    },
+    "ja": {
+      "title": "金星はなぜ水星より熱い？ 🤔",
+      "description": "金星は水星より太陽からほぼ2倍遠いのに、太陽系で最も熱い惑星です。地表は約470°Cで鉛が溶けるほど熱く、水星の昼の最高温度(約430°C)より高く、夜でもほとんど冷えません。主に二酸化炭素からなる厚い大気が暴走温室効果で熱を閉じ込め、地表の気圧は地球の約93倍。金星が1回自転するには、金星の1年より長い時間がかかります。 #金星 #宇宙 #天文学 #惑星 #太陽系"
+    },
+    "es": {
+      "title": "¿Por qué Venus es más caliente que Mercurio? 🤔",
+      "description": "Venus está casi el doble de lejos del Sol que Mercurio y, aun así, es el planeta más caliente del sistema solar: unos 470 °C en la superficie, lo bastante para derretir plomo, y casi no se enfría de noche. Su atmósfera espesa, compuesta sobre todo de dióxido de carbono, atrapa el calor con un efecto invernadero desbocado, la presión en la superficie es unas 93 veces la de la Tierra y una sola rotación de Venus dura más que su año. #venus #espacio #astronomia #planetas #sistemasolar"
+    },
+    "pt": {
+      "title": "Por que Vênus é mais quente que Mercúrio? 🤔",
+      "description": "Vênus está quase duas vezes mais longe do Sol que Mercúrio e, mesmo assim, é o planeta mais quente do sistema solar: cerca de 470 °C na superfície, o suficiente para derreter chumbo, e quase não esfria à noite. Sua atmosfera espessa, formada principalmente por dióxido de carbono, retém o calor num efeito estufa descontrolado, a pressão na superfície é cerca de 93 vezes a da Terra e uma única rotação de Vênus dura mais que o seu ano. #venus #espaco #astronomia #planetas #sistemasolar"
+    },
+    "de": {
+      "title": "Warum ist die Venus heißer als Merkur? 🤔",
+      "description": "Die Venus ist fast doppelt so weit von der Sonne entfernt wie Merkur und trotzdem der heißeste Planet des Sonnensystems: etwa 470 °C an der Oberfläche, heiß genug, um Blei zu schmelzen, und nachts kühlt sie kaum ab. Ihre dichte Atmosphäre aus überwiegend Kohlendioxid hält die Wärme durch einen außer Kontrolle geratenen Treibhauseffekt fest, der Druck an der Oberfläche ist etwa 93-mal so hoch wie auf der Erde, und eine einzige Umdrehung der Venus dauert länger als ihr Jahr. #venus #weltraum #astronomie #planeten #sonnensystem"
+    },
+    "fr": {
+      "title": "Pourquoi Vénus est-elle plus chaude que Mercure ? 🤔",
+      "description": "Vénus est presque deux fois plus loin du Soleil que Mercure, et pourtant c'est la planète la plus chaude du système solaire : environ 470 °C à la surface, assez pour faire fondre le plomb, et presque aucun refroidissement la nuit. Son atmosphère épaisse, composée surtout de dioxyde de carbone, piège la chaleur par un effet de serre emballé, la pression au sol vaut environ 93 fois celle de la Terre, et une seule rotation de Vénus dure plus longtemps que son année. #venus #espace #astronomie #planetes #systemesolaire"
+    },
+    "hi": {
+      "title": "शुक्र, बुध से ज़्यादा गर्म क्यों है? 🤔",
+      "description": "शुक्र सूरज से बुध के मुकाबले लगभग दोगुनी दूरी पर है, फिर भी वह सौरमंडल का सबसे गर्म ग्रह है: सतह पर करीब 470°C, सीसा पिघलाने लायक गर्मी, और रात में भी वह लगभग ठंडा नहीं होता। ज़्यादातर कार्बन डाइऑक्साइड से बना उसका घना वायुमंडल बेकाबू ग्रीनहाउस प्रभाव से गर्मी को कैद रखता है, सतह पर दबाव धरती का करीब 93 गुना है, और शुक्र को अपनी धुरी पर एक बार घूमने में उसके एक साल से भी ज़्यादा समय लगता है। #शुक्र #अंतरिक्ष #खगोलविज्ञान #ग्रह #सौरमंडल"
+    }
+  },
+  "captions": {
+    "ko": [
+      "금성은 수성보다 태양에서 거의 두 배 멀리 있는데도 태양계에서 가장 뜨거운 행성입니다.",
+      "표면은 섭씨 약 470도로 납을 녹일 만큼 뜨겁고 수성의 낮 최고 온도인 약 430도보다도 높으며, 밤에도 거의 식지 않습니다.",
+      "차이는 대기입니다. 대부분 이산화탄소로 이뤄지고 위를 황산 구름이 덮은 두꺼운 대기가 폭주 온실 효과로 열을 가둡니다.",
+      "그 대기가 너무 무거워서 표면 기압은 지구의 약 93배, 바닷속 900미터 넘는 깊이에 있는 것과 비슷합니다.",
+      "그리고 금성은 거꾸로 돌기 때문에 해가 서쪽에서 뜨고, 아주 느리게 돌아서 한 바퀴 자전하는 데 지구 날짜로 243일, 225일인 1년보다 오래 걸립니다.",
+      "그곳에서 가장 오래 버틴 착륙선은 약 두 시간을 버텼는데, 1982년 소련의 베네라 13호가 세운 기록입니다."
+    ],
+    "ja": [
+      "金星は水星より太陽からほぼ2倍遠いのに、太陽系で一番熱い惑星です。",
+      "地表は約470°Cで鉛が溶けるほど熱く、水星の昼の最高温度である約430°Cよりも高く、夜になってもほとんど冷えません。",
+      "違いは大気です。主に二酸化炭素からなり、上を硫酸の雲が覆う厚い大気が、暴走温室効果で熱を閉じ込めています。",
+      "その大気はとても重く、地表の気圧は地球の約93倍。水深900メートル以上の海の中にいるのと同じくらいです。",
+      "さらに金星は逆向きに自転しているので太陽は西から昇り、しかもとてもゆっくりで、1回自転するのに地球の243日かかります。225日の1年より長いのです。",
+      "そこで最も長く耐えた着陸機の記録は約2時間で、1982年にソ連のベネラ13号が打ち立てました。"
+    ],
+    "es": [
+      "Venus está casi el doble de lejos del Sol que Mercurio y, aun así, es el planeta más caliente del sistema solar.",
+      "Su superficie ronda los 470 grados Celsius, lo bastante para derretir plomo y más que el máximo diurno de Mercurio, de unos 430, y casi no se enfría de noche.",
+      "La diferencia es el aire: una atmósfera espesa, sobre todo de dióxido de carbono y cubierta por nubes de ácido sulfúrico, atrapa el calor con un efecto invernadero desbocado.",
+      "Ese aire es tan pesado que la presión en la superficie es unas 93 veces la de la Tierra, como estar a más de 900 metros bajo el agua.",
+      "Y Venus gira al revés, así que el Sol sale por el oeste, y gira tan despacio que una sola rotación dura 243 días terrestres, más que su año de 225 días.",
+      "El aterrizador que más ha durado allí resistió unas dos horas, un récord del soviético Venera 13 en 1982."
+    ],
+    "pt": [
+      "Vênus está quase duas vezes mais longe do Sol que Mercúrio e, mesmo assim, é o planeta mais quente do sistema solar.",
+      "Sua superfície fica em torno de 470 graus Celsius, o suficiente para derreter chumbo e mais que o pico diurno de Mercúrio, de cerca de 430, e quase não esfria à noite.",
+      "A diferença está no ar: uma atmosfera espessa, principalmente de dióxido de carbono e coberta por nuvens de ácido sulfúrico, retém o calor num efeito estufa descontrolado.",
+      "Esse ar é tão pesado que a pressão na superfície é cerca de 93 vezes a da Terra, como estar a mais de 900 metros debaixo d'água.",
+      "E Vênus gira ao contrário, então o Sol nasce no oeste, e gira tão devagar que uma única rotação leva 243 dias terrestres, mais que seu ano de 225 dias.",
+      "A sonda de pouso que mais durou lá resistiu cerca de duas horas, um recorde da soviética Venera 13, em 1982."
+    ],
+    "de": [
+      "Die Venus ist fast doppelt so weit von der Sonne entfernt wie Merkur und trotzdem der heißeste Planet im Sonnensystem.",
+      "Ihre Oberfläche hat etwa 470 Grad Celsius, heiß genug, um Blei zu schmelzen, und mehr als die etwa 430 Grad, die Merkur tagsüber höchstens erreicht, und nachts kühlt sie kaum ab.",
+      "Der Unterschied ist die Luft: Eine dichte Atmosphäre aus überwiegend Kohlendioxid, bedeckt von Wolken aus Schwefelsäure, hält die Wärme durch einen außer Kontrolle geratenen Treibhauseffekt fest.",
+      "Diese Luft ist so schwer, dass der Druck an der Oberfläche etwa 93-mal so hoch ist wie auf der Erde, als wäre man mehr als 900 Meter unter Wasser.",
+      "Und die Venus dreht sich rückwärts, deshalb geht die Sonne im Westen auf, und sie dreht sich so langsam, dass eine einzige Umdrehung 243 Erdtage dauert, länger als ihr Jahr mit 225 Tagen.",
+      "Die längste Zeit, die eine Landesonde dort durchgehalten hat, sind etwa zwei Stunden, ein Rekord der sowjetischen Venera 13 aus dem Jahr 1982."
+    ],
+    "fr": [
+      "Vénus est presque deux fois plus loin du Soleil que Mercure, et pourtant c'est la planète la plus chaude du système solaire.",
+      "Sa surface avoisine les 470 degrés Celsius, assez pour faire fondre le plomb et plus que le maximum diurne de Mercure, environ 430, et elle ne refroidit presque pas la nuit.",
+      "La différence, c'est l'air : une atmosphère épaisse, surtout faite de dioxyde de carbone et coiffée de nuages d'acide sulfurique, piège la chaleur par un effet de serre emballé.",
+      "Cet air est si lourd que la pression au sol vaut environ 93 fois celle de la Terre, comme à plus de 900 mètres sous l'eau.",
+      "Et Vénus tourne à l'envers, donc le Soleil se lève à l'ouest, et elle tourne si lentement qu'une seule rotation dure 243 jours terrestres, plus que son année de 225 jours.",
+      "Le record de survie d'un atterrisseur là-bas est d'environ deux heures, établi par la sonde soviétique Venera 13 en 1982."
+    ],
+    "hi": [
+      "शुक्र सूरज से बुध के मुकाबले लगभग दोगुनी दूरी पर है, फिर भी वह सौरमंडल का सबसे गर्म ग्रह है।",
+      "उसकी सतह करीब 470 डिग्री सेल्सियस पर रहती है, सीसा पिघलाने लायक गर्म और बुध के दिन के सबसे ऊंचे तापमान, करीब 430 डिग्री, से भी ज़्यादा, और रात में भी लगभग ठंडी नहीं होती।",
+      "फ़र्क हवा का है: ज़्यादातर कार्बन डाइऑक्साइड से बना और ऊपर से सल्फ़्यूरिक एसिड के बादलों से ढका घना वायुमंडल बेकाबू ग्रीनहाउस प्रभाव से गर्मी को कैद कर लेता है।",
+      "वह हवा इतनी भारी है कि सतह पर दबाव धरती का करीब 93 गुना है, जैसे पानी के नीचे 900 मीटर से ज़्यादा गहराई में होना।",
+      "और शुक्र उल्टी दिशा में घूमता है, इसलिए सूरज पश्चिम से उगता है, और वह इतनी धीमी गति से घूमता है कि एक बार घूमने में धरती के 243 दिन लगते हैं, उसके 225 दिन के साल से भी ज़्यादा।",
+      "वहां अब तक सबसे ज़्यादा देर टिकने वाला लैंडर करीब दो घंटे चला, यह रिकॉर्ड 1982 में सोवियत वेनेरा 13 ने बनाया।"
+    ]
+  }
+}

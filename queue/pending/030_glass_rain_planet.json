@@ -1,0 +1,178 @@
+{
+  "author": "claude",
+  "animal_key": "glass_rain_planet",
+  "display": "HD 189733 b",
+  "single": "HD 189733 b",
+  "category": "planet",
+  "angle": "extreme_conditions",
+  "format": "classic_trivia",
+  "hook_line": "On a planet about 64 light-years away, it may rain glass, and the glass may fly sideways.",
+  "hook": "IT MAY RAIN GLASS SIDEWAYS",
+  "intro": "On a planet about 64 light-years away, it may rain glass, and the glass may fly sideways.",
+  "facts": [
+    "It's HD 189733 b, a gas giant about the size of Jupiter, orbiting so close to its star that a year there lasts only 2.2 days.",
+    "In 2013, Hubble measured its color: a deep cobalt blue, not from oceans, but from a blazing, hazy atmosphere where silicates could condense into tiny drops of glass.",
+    "Its day side reaches around 1,000 degrees Celsius, and winds of roughly 7,000 kilometers per hour could whip that glass sideways.",
+    "Then in 2024, the James Webb Space Telescope found traces of hydrogen sulfide in its air, the gas that makes rotten eggs stink."
+  ],
+  "outro": "Yet seen directly, it would look like a deep blue dot, much like Earth from space.",
+  "title_en": "This Planet May Rain Glass Sideways 🤯",
+  "title_ko": "이 행성엔 유리비가 옆으로 내릴지도 🤯",
+  "description_en": "HD 189733 b is a Jupiter-sized gas giant about 64 light-years away whose year lasts just 2.2 days. Hubble found in 2013 that it is a deep cobalt blue, probably because silicates in its scorching, hazy atmosphere condense into tiny glass droplets that scatter blue light. With winds of thousands of kilometers per hour, that glass may fall sideways, and in 2024 the James Webb Space Telescope found hydrogen sulfide, the rotten-egg gas, in its atmosphere. #exoplanet #space #astronomy #hubble #jwst",
+  "description_ko": "HD 189733 b는 약 64광년 떨어진 목성만 한 가스 행성으로, 1년이 2.2일밖에 안 됩니다. 2013년 허블은 이 행성이 짙은 코발트블루라는 것을 밝혔는데, 뜨겁고 뿌연 대기 속 규산염이 작은 유리 방울로 응결해 파란빛을 산란시키기 때문일 가능성이 높습니다. 시속 수천 킬로미터의 바람 때문에 그 유리는 옆으로 내릴 수 있고, 2024년 제임스 웹 우주망원경은 대기에서 썩은 달걀 냄새의 원인인 황화수소를 찾았습니다. #외계행성 #우주 #천문학 #허블 #제임스웹",
+  "comment": "A blue planet where it may rain glass and the air smells of rotten eggs. Would you visit? 😅",
+  "tags": [
+    "shorts",
+    "space",
+    "exoplanet",
+    "hd 189733 b",
+    "hubble",
+    "james webb",
+    "glass rain",
+    "astronomy",
+    "did you know",
+    "science"
+  ],
+  "pexels_keywords": [
+    "blue glass",
+    "glass shards",
+    "bright star space",
+    "blue planet",
+    "storm wind rain",
+    "rotten egg",
+    "deep space stars",
+    "blue haze"
+  ],
+  "fact_keywords": [
+    "bright star space",
+    "deep blue glass close up",
+    "glass shattering slow motion",
+    "broken egg"
+  ],
+  "clips": [
+    [
+      39600301,
+      35288809
+    ],
+    [
+      7565882,
+      5492885
+    ],
+    [
+      8676982,
+      10994870
+    ],
+    [
+      6288812,
+      6289351
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/030_blue_planet.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/030_glass_rain.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 2,
+      "path": "queue/assets/030_blue_dot.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "이 행성엔 유리비가 옆으로 내릴지도 🤯",
+      "description": "HD 189733 b는 약 64광년 떨어진 목성만 한 가스 행성으로, 1년이 2.2일밖에 안 됩니다. 2013년 허블은 이 행성이 짙은 코발트블루라는 것을 밝혔는데, 뜨겁고 뿌연 대기 속 규산염이 작은 유리 방울로 응결해 파란빛을 산란시키기 때문일 가능성이 높습니다. 시속 수천 킬로미터의 바람 때문에 그 유리는 옆으로 내릴 수 있고, 2024년 제임스 웹 우주망원경은 대기에서 썩은 달걀 냄새의 원인인 황화수소를 찾았습니다. #외계행성 #우주 #천문학 #허블 #제임스웹"
+    },
+    "ja": {
+      "title": "この惑星ではガラスの雨が横に降るかも 🤯",
+      "description": "HD 189733 bは約64光年先にある木星ほどの大きさのガス惑星で、1年はわずか2.2日です。2013年、ハッブルはこの惑星が深いコバルトブルーであることを突き止めました。熱くかすんだ大気の中でケイ酸塩が小さなガラスの粒に凝結し、青い光を散乱させているためと考えられます。時速数千キロの風でそのガラスは横向きに降るかもしれず、2024年にはジェイムズ・ウェッブ宇宙望遠鏡が、腐った卵のにおいのもとである硫化水素を大気中に見つけました。 #系外惑星 #宇宙 #天文学 #ハッブル #ジェイムズウェッブ"
+    },
+    "es": {
+      "title": "En este planeta podría llover vidrio de lado 🤯",
+      "description": "HD 189733 b es un gigante gaseoso del tamaño de Júpiter, a unos 64 años luz, cuyo año dura solo 2,2 días. En 2013, el Hubble descubrió que es de un azul cobalto intenso, probablemente porque los silicatos de su atmósfera ardiente y brumosa se condensan en diminutas gotas de vidrio que dispersan la luz azul. Con vientos de miles de kilómetros por hora, ese vidrio podría caer de lado, y en 2024 el telescopio espacial James Webb encontró sulfuro de hidrógeno, el gas de los huevos podridos, en su atmósfera. #exoplaneta #espacio #astronomia #hubble #jwst"
+    },
+    "pt": {
+      "title": "Neste planeta pode chover vidro de lado 🤯",
+      "description": "HD 189733 b é um gigante gasoso do tamanho de Júpiter, a cerca de 64 anos-luz, cujo ano dura só 2,2 dias. Em 2013, o Hubble descobriu que ele é azul-cobalto intenso, provavelmente porque silicatos na sua atmosfera escaldante e enevoada se condensam em gotinhas de vidro que espalham a luz azul. Com ventos de milhares de quilômetros por hora, esse vidro pode cair de lado, e em 2024 o telescópio espacial James Webb encontrou sulfeto de hidrogênio, o gás de ovo podre, na sua atmosfera. #exoplaneta #espaco #astronomia #hubble #jwst"
+    },
+    "de": {
+      "title": "Auf diesem Planeten regnet es vielleicht seitwärts Glas 🤯",
+      "description": "HD 189733 b ist ein jupitergroßer Gasriese in rund 64 Lichtjahren Entfernung, dessen Jahr nur 2,2 Tage dauert. 2013 fand Hubble heraus, dass er tief kobaltblau ist, wahrscheinlich weil Silikate in seiner glühend heißen, dunstigen Atmosphäre zu winzigen Glastropfen kondensieren, die blaues Licht streuen. Bei Winden von Tausenden Kilometern pro Stunde könnte dieses Glas seitwärts fallen, und 2024 fand das James-Webb-Weltraumteleskop Schwefelwasserstoff, das Gas fauler Eier, in seiner Atmosphäre. #exoplanet #weltraum #astronomie #hubble #jwst"
+    },
+    "fr": {
+      "title": "Sur cette planète, il pleut peut-être du verre à l'horizontale 🤯",
+      "description": "HD 189733 b est une géante gazeuse de la taille de Jupiter, à environ 64 années-lumière, dont l'année ne dure que 2,2 jours. En 2013, Hubble a montré qu'elle est d'un bleu cobalt profond, probablement parce que des silicates de son atmosphère brûlante et brumeuse se condensent en minuscules gouttes de verre qui diffusent la lumière bleue. Avec des vents de plusieurs milliers de kilomètres à l'heure, ce verre pourrait tomber à l'horizontale, et en 2024 le télescope spatial James Webb a détecté du sulfure d'hydrogène, le gaz des œufs pourris, dans son atmosphère. #exoplanete #espace #astronomie #hubble #jwst"
+    },
+    "hi": {
+      "title": "इस ग्रह पर शायद कांच की बारिश आड़ी गिरती है 🤯",
+      "description": "HD 189733 b, करीब 64 प्रकाश-वर्ष दूर बृहस्पति जितना बड़ा एक गैस ग्रह है, जिसका एक साल सिर्फ़ 2.2 दिन का है। 2013 में हबल ने पाया कि वह गहरे कोबाल्ट नीले रंग का है, शायद इसलिए कि उसके तपते, धुंधले वायुमंडल में सिलिकेट कांच की नन्ही बूंदों में बदलकर नीली रोशनी बिखेरते हैं। हज़ारों किलोमीटर प्रति घंटे की हवाओं में वह कांच आड़ा गिर सकता है, और 2024 में जेम्स वेब स्पेस टेलीस्कोप ने उसके वायुमंडल में हाइड्रोजन सल्फ़ाइड पाई, वही गैस जिससे सड़े अंडों की बदबू आती है। #बाह्यग्रह #अंतरिक्ष #खगोलविज्ञान #हबल #जेम्सवेब"
+    }
+  },
+  "captions": {
+    "ko": [
+      "약 64광년 떨어진 한 행성에는 유리비가 내릴지도 모릅니다. 그것도 옆으로 날아가면서요.",
+      "그 행성은 HD 189733 b. 목성만 한 가스 행성인데, 별에 너무 가까이 붙어 돌아서 그곳의 1년은 겨우 2.2일입니다.",
+      "2013년 허블이 이 행성의 색을 측정했습니다. 짙은 코발트블루였는데, 바다 때문이 아니라 뜨겁고 뿌연 대기 속 규산염이 작은 유리 방울로 응결했기 때문일 수 있습니다.",
+      "낮 쪽은 1,000도 안팎까지 올라가고, 시속 약 7,000킬로미터의 바람이 그 유리를 옆으로 휘몰아칠 수 있습니다.",
+      "그리고 2024년, 제임스 웹 우주망원경이 이 행성의 대기에서 미량의 황화수소를 찾아냈습니다. 썩은 달걀 냄새를 내는 바로 그 기체입니다.",
+      "그런데도 직접 본다면, 우주에서 본 지구처럼 짙푸른 점으로 보일 겁니다."
+    ],
+    "ja": [
+      "約64光年先のある惑星では、ガラスの雨が降るかもしれません。しかも横向きに飛びながら。",
+      "その惑星はHD 189733 b。木星ほどの大きさのガス惑星で、恒星のすぐ近くを回っているため、1年はたった2.2日です。",
+      "2013年、ハッブルがその色を測りました。深いコバルトブルーです。海の色ではなく、熱くかすんだ大気の中でケイ酸塩が小さなガラスの粒に凝結しているためかもしれません。",
+      "昼側は1,000度前後に達し、時速約7,000キロの風が、そのガラスを横殴りに吹き飛ばすかもしれません。",
+      "さらに2024年、ジェイムズ・ウェッブ宇宙望遠鏡が、その大気から微量の硫化水素を見つけました。腐った卵の悪臭のもとになる気体です。",
+      "それでも直接見れば、宇宙から見た地球のような深い青の点に見えるでしょう。"
+    ],
+    "es": [
+      "En un planeta a unos 64 años luz podría llover vidrio, y ese vidrio podría volar de lado.",
+      "Es HD 189733 b, un gigante gaseoso del tamaño de Júpiter que orbita tan cerca de su estrella que un año allí dura solo 2,2 días.",
+      "En 2013, el Hubble midió su color: un azul cobalto intenso, no por océanos, sino por una atmósfera ardiente y brumosa donde los silicatos podrían condensarse en diminutas gotas de vidrio.",
+      "Su lado diurno alcanza unos 1.000 grados Celsius, y vientos de unos 7.000 kilómetros por hora podrían lanzar ese vidrio de lado.",
+      "Luego, en 2024, el telescopio espacial James Webb encontró rastros de sulfuro de hidrógeno en su aire, el gas que hace apestar a los huevos podridos.",
+      "Aun así, visto directamente, parecería un punto azul intenso, muy parecido a la Tierra vista desde el espacio."
+    ],
+    "pt": [
+      "Num planeta a cerca de 64 anos-luz daqui, pode chover vidro, e esse vidro pode voar de lado.",
+      "É o HD 189733 b, um gigante gasoso do tamanho de Júpiter que orbita tão perto da sua estrela que um ano lá dura só 2,2 dias.",
+      "Em 2013, o Hubble mediu sua cor: um azul-cobalto intenso, não por causa de oceanos, mas de uma atmosfera escaldante e enevoada onde silicatos podem se condensar em gotinhas de vidro.",
+      "O lado diurno chega a cerca de 1.000 graus Celsius, e ventos de uns 7.000 quilômetros por hora podem jogar esse vidro de lado.",
+      "Depois, em 2024, o telescópio espacial James Webb encontrou traços de sulfeto de hidrogênio no seu ar, o gás que dá o fedor de ovo podre.",
+      "Mesmo assim, visto diretamente, ele pareceria um ponto azul intenso, bem parecido com a Terra vista do espaço."
+    ],
+    "de": [
+      "Auf einem Planeten in rund 64 Lichtjahren Entfernung regnet es vielleicht Glas, und das Glas fliegt vielleicht seitwärts.",
+      "Es ist HD 189733 b, ein Gasriese etwa so groß wie Jupiter, der seinen Stern so eng umkreist, dass ein Jahr dort nur 2,2 Tage dauert.",
+      "2013 maß Hubble seine Farbe: ein tiefes Kobaltblau, nicht von Ozeanen, sondern von einer glühend heißen, dunstigen Atmosphäre, in der Silikate zu winzigen Glastropfen kondensieren könnten.",
+      "Seine Tagseite erreicht rund 1.000 Grad Celsius, und Winde von etwa 7.000 Kilometern pro Stunde könnten dieses Glas seitwärts peitschen.",
+      "Dann, 2024, fand das James-Webb-Weltraumteleskop Spuren von Schwefelwasserstoff in seiner Luft, dem Gas, das faule Eier stinken lässt.",
+      "Und doch sähe er direkt betrachtet wie ein tiefblauer Punkt aus, ganz ähnlich wie die Erde aus dem All."
+    ],
+    "fr": [
+      "Sur une planète à environ 64 années-lumière, il pleut peut-être du verre, et ce verre file peut-être à l'horizontale.",
+      "C'est HD 189733 b, une géante gazeuse de la taille de Jupiter, si proche de son étoile qu'une année n'y dure que 2,2 jours.",
+      "En 2013, Hubble a mesuré sa couleur : un bleu cobalt profond, non pas dû à des océans, mais à une atmosphère brûlante et brumeuse où des silicates pourraient se condenser en minuscules gouttes de verre.",
+      "Sa face de jour atteint environ 1 000 degrés Celsius, et des vents d'environ 7 000 kilomètres à l'heure pourraient projeter ce verre à l'horizontale.",
+      "Puis, en 2024, le télescope spatial James Webb a détecté des traces de sulfure d'hydrogène dans son air, le gaz qui donne leur odeur aux œufs pourris.",
+      "Pourtant, vue directement, elle ressemblerait à un point d'un bleu profond, un peu comme la Terre vue de l'espace."
+    ],
+    "hi": [
+      "करीब 64 प्रकाश-वर्ष दूर एक ग्रह पर शायद कांच बरसता है, और वह कांच शायद आड़ा उड़ता है।",
+      "यह है HD 189733 b, बृहस्पति जितना बड़ा एक गैस ग्रह, जो अपने तारे के इतने पास घूमता है कि वहां एक साल सिर्फ़ 2.2 दिन का होता है।",
+      "2013 में हबल ने उसका रंग मापा: गहरा कोबाल्ट नीला, समुद्रों की वजह से नहीं, बल्कि तपते, धुंधले वायुमंडल की वजह से, जहां सिलिकेट जमकर कांच की नन्ही बूंदें बन सकते हैं।",
+      "उसका दिन वाला हिस्सा करीब 1,000 डिग्री सेल्सियस तक पहुंचता है, और करीब 7,000 किलोमीटर प्रति घंटे की हवाएं उस कांच को आड़ा उड़ा सकती हैं।",
+      "फिर 2024 में जेम्स वेब स्पेस टेलीस्कोप ने उसकी हवा में हाइड्रोजन सल्फ़ाइड के निशान पाए, वही गैस जिससे सड़े अंडों से बदबू आती है।",
+      "फिर भी, सीधे देखने पर वह गहरे नीले बिंदु जैसा दिखेगा, बिलकुल अंतरिक्ष से दिखती धरती की तरह।"
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "author": "claude",
+  "animal_key": "moon_shrinking",
+  "display": "Moon",
+  "single": "Moon",
+  "category": "moon",
+  "angle": "weird_physics",
+  "format": "classic_trivia",
+  "hook_line": "The Moon is shrinking, and it's cracking its own surface as it goes.",
+  "hook": "THE MOON IS SHRINKING",
+  "intro": "The Moon is shrinking, and it's cracking its own surface as it goes.",
+  "facts": [
+    "As its interior slowly cools, the whole Moon contracts, and NASA says it has slimmed down by more than about 150 feet, or 50 meters, over the last several hundred million years.",
+    "Think of a grape drying into a raisin, except the Moon's crust is brittle, so it breaks, shoving up cliffs typically tens of meters high and several kilometers long.",
+    "NASA's Lunar Reconnaissance Orbiter has photographed more than 3,500 of these cliffs, and NASA says some of these faults are likely still active.",
+    "Apollo seismometers recorded moonquakes up to about magnitude 5, and shallow ones can rumble for hours, even a whole afternoon."
+  ],
+  "outro": "And some of these faults lie near the south pole, in areas NASA has proposed for crewed landings.",
+  "title_en": "The Moon Is Shrinking 🤯",
+  "title_ko": "달이 줄어들고 있다 🤯",
+  "description_en": "As the Moon's interior cools, the whole Moon contracts: NASA says it has become more than about 150 feet (50 meters) skinnier over the last several hundred million years. Its brittle crust breaks instead of wrinkling, pushing up cliffs tens of meters high, and NASA's Lunar Reconnaissance Orbiter has imaged more than 3,500 of them. Shallow moonquakes can last for hours, and some of these faults sit near proposed crewed landing areas at the south pole. #moon #space #astronomy #moonquake #nasa",
+  "description_ko": "달 내부가 식으면서 달 전체가 수축합니다. NASA에 따르면 달은 지난 수억 년 동안 약 50미터(150피트) 넘게 홀쭉해졌습니다. 잘 부서지는 지각은 주름지는 대신 깨지면서 높이 수십 미터의 절벽을 밀어 올렸고, NASA의 달 정찰 궤도선(LRO)은 이런 절벽을 3,500개 넘게 촬영했습니다. 얕은 월진은 몇 시간씩 이어질 수 있고, 이 단층 일부는 남극 근처 유인 착륙 후보 지역에 있습니다. #달 #우주 #천문학 #월진 #NASA",
+  "comment": "Did you know the Moon has moonquakes that can last a whole afternoon? 🌙",
+  "tags": [
+    "shorts",
+    "space",
+    "moon",
+    "moonquake",
+    "lunar",
+    "nasa",
+    "astronomy",
+    "did you know",
+    "science",
+    "planetary science"
+  ],
+  "pexels_keywords": [
+    "moon",
+    "full moon night",
+    "moon surface",
+    "moon craters",
+    "moon telescope",
+    "raisins",
+    "cracked ground",
+    "moon rising"
+  ],
+  "fact_keywords": [
+    "full moon close up",
+    "grapes raisins",
+    "moon craters surface",
+    "moon night sky"
+  ],
+  "clips": [
+    [
+      36964023,
+      34625419,
+      32873862
+    ],
+    [
+      5945034,
+      6666363
+    ],
+    [
+      37001814,
+      37029016,
+      37002377
+    ],
+    [
+      34842060,
+      11455219,
+      39005014
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 1,
+      "cut_index": 2,
+      "path": "queue/assets/026_lunar_scarp.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 1,
+      "path": "queue/assets/026_moonquake.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "달이 줄어들고 있다 🤯",
+      "description": "달 내부가 식으면서 달 전체가 수축합니다. NASA에 따르면 달은 지난 수억 년 동안 약 50미터(150피트) 넘게 홀쭉해졌습니다. 잘 부서지는 지각은 주름지는 대신 깨지면서 높이 수십 미터의 절벽을 밀어 올렸고, NASA의 달 정찰 궤도선(LRO)은 이런 절벽을 3,500개 넘게 촬영했습니다. 얕은 월진은 몇 시간씩 이어질 수 있고, 이 단층 일부는 남극 근처 유인 착륙 후보 지역에 있습니다. #달 #우주 #천문학 #월진 #NASA"
+    },
+    "ja": {
+      "title": "月は縮んでいる 🤯",
+      "description": "月の内部が冷えるにつれて、月全体が縮んでいます。NASAによると、月はこの数億年で約50メートル(150フィート)以上細くなりました。もろい地殻はしわになる代わりに割れ、高さ数十メートルの崖を押し上げています。NASAのルナー・リコネサンス・オービター(LRO)はこうした崖を3,500以上撮影しました。浅い月震は何時間も続くことがあり、一部の断層は南極付近の有人着陸候補地域にあります。 #月 #宇宙 #天文学 #月震 #NASA"
+    },
+    "es": {
+      "title": "La Luna se está encogiendo 🤯",
+      "description": "A medida que el interior de la Luna se enfría, toda la Luna se contrae: según la NASA, se ha vuelto más de unos 50 metros (150 pies) más delgada en los últimos cientos de millones de años. Su corteza quebradiza se rompe en lugar de arrugarse y levanta acantilados de decenas de metros de altura; el Lunar Reconnaissance Orbiter de la NASA ha fotografiado más de 3.500. Los sismos lunares superficiales pueden durar horas, y algunas de estas fallas están cerca de zonas propuestas para alunizajes tripulados en el polo sur. #luna #espacio #astronomia #sismolunar #nasa"
+    },
+    "pt": {
+      "title": "A Lua está encolhendo 🤯",
+      "description": "À medida que o interior da Lua esfria, a Lua inteira se contrai: segundo a NASA, ela ficou mais de cerca de 50 metros (150 pés) mais estreita nas últimas centenas de milhões de anos. Sua crosta quebradiça se parte em vez de enrugar, erguendo penhascos de dezenas de metros de altura, e o Lunar Reconnaissance Orbiter da NASA já fotografou mais de 3.500 deles. Os sismos lunares rasos podem durar horas, e algumas dessas falhas ficam perto de áreas propostas para pousos tripulados no polo sul. #lua #espaco #astronomia #sismolunar #nasa"
+    },
+    "de": {
+      "title": "Der Mond schrumpft 🤯",
+      "description": "Während das Innere des Mondes abkühlt, zieht sich der ganze Mond zusammen: Laut NASA ist er in den letzten paar hundert Millionen Jahren um mehr als etwa 50 Meter (150 Fuß) schmaler geworden. Seine spröde Kruste bricht, statt Falten zu werfen, und schiebt Steilhänge von Dutzenden Metern Höhe auf; der Lunar Reconnaissance Orbiter der NASA hat mehr als 3.500 davon fotografiert. Flache Mondbeben können stundenlang dauern, und einige dieser Verwerfungen liegen nahe vorgeschlagener Landegebiete für bemannte Missionen am Südpol. #mond #weltraum #astronomie #mondbeben #nasa"
+    },
+    "fr": {
+      "title": "La Lune rétrécit 🤯",
+      "description": "À mesure que son intérieur se refroidit, la Lune tout entière se contracte : selon la NASA, elle s'est amincie de plus d'environ 50 mètres (150 pieds) au cours des dernières centaines de millions d'années. Sa croûte cassante se brise au lieu de se plisser et soulève des falaises de plusieurs dizaines de mètres de haut ; le Lunar Reconnaissance Orbiter de la NASA en a photographié plus de 3 500. Les séismes lunaires peu profonds peuvent durer des heures, et certaines de ces failles se trouvent près de zones proposées pour des alunissages habités au pôle Sud. #lune #espace #astronomie #seismelunaire #nasa"
+    },
+    "hi": {
+      "title": "चांद सिकुड़ रहा है 🤯",
+      "description": "चांद का भीतरी हिस्सा ठंडा होने के साथ पूरा चांद सिकुड़ रहा है: NASA के मुताबिक पिछले कुछ सौ मिलियन वर्षों में वह करीब 50 मीटर (150 फ़ुट) से ज़्यादा पतला हो गया है। उसकी भंगुर परत में झुर्रियां पड़ने के बजाय वह टूट जाती है और दसियों मीटर ऊंची चट्टानी दीवारें उठ आती हैं; NASA के लूनर रिकॉनिसेंस ऑर्बिटर ने ऐसी 3,500 से ज़्यादा दीवारों की तस्वीरें ली हैं। उथले चंद्रकंप घंटों तक चल सकते हैं, और इनमें से कुछ फ़ॉल्ट दक्षिणी ध्रुव के पास इंसानों वाली लैंडिंग के लिए प्रस्तावित इलाकों के नज़दीक हैं। #चांद #अंतरिक्ष #खगोलविज्ञान #चंद्रकंप #NASA"
+    }
+  },
+  "captions": {
+    "ko": [
+      "달이 줄어들고 있습니다. 그러면서 자기 표면을 스스로 깨뜨리고 있죠.",
+      "내부가 천천히 식으면서 달 전체가 수축하고 있고, NASA에 따르면 지난 수억 년 동안 약 50미터 넘게 홀쭉해졌습니다.",
+      "포도가 말라 건포도가 되는 것과 비슷하지만, 달의 지각은 잘 부서져서 깨지고, 보통 높이 수십 미터, 길이 몇 킬로미터의 절벽이 솟아오릅니다.",
+      "NASA의 달 정찰 궤도선은 이런 절벽을 3,500개 넘게 촬영했고, NASA는 이 단층 가운데 일부가 지금도 활동 중일 가능성이 높다고 말합니다.",
+      "아폴로 지진계는 최대 규모 5 정도의 월진을 기록했고, 얕은 월진은 몇 시간, 길게는 오후 내내 이어질 수 있습니다.",
+      "그리고 이 단층 일부는 남극 근처, NASA가 유인 착륙 후보로 제안한 지역에 있습니다."
+    ],
+    "ja": [
+      "月は縮んでいて、そのせいで自分の表面にひびを入れています。",
+      "内部がゆっくり冷えるにつれて月全体が縮み、NASAによると、この数億年で約50メートル以上細くなりました。",
+      "ブドウが干しブドウになるようなものですが、月の地殻はもろいので割れてしまい、たいてい高さ数十メートル、長さ数キロの崖が押し上げられます。",
+      "NASAのルナー・リコネサンス・オービターはこうした崖を3,500以上撮影していて、NASAによると、こうした断層の一部は今も活動している可能性が高いそうです。",
+      "アポロの地震計は最大でマグニチュード5ほどの月震を記録しました。浅い月震は何時間も、時には午後いっぱい続くことがあります。",
+      "そしてこうした断層の一部は南極付近、NASAが有人着陸の候補として挙げた地域にあります。"
+    ],
+    "es": [
+      "La Luna se está encogiendo, y al hacerlo agrieta su propia superficie.",
+      "A medida que su interior se enfría lentamente, toda la Luna se contrae, y según la NASA se ha vuelto más de unos 50 metros más delgada en los últimos cientos de millones de años.",
+      "Es como una uva que se seca y se vuelve pasa, pero la corteza lunar es quebradiza, así que se rompe y levanta acantilados, normalmente de decenas de metros de alto y varios kilómetros de largo.",
+      "El Lunar Reconnaissance Orbiter de la NASA ha fotografiado más de 3.500 de estos acantilados, y la NASA dice que algunas de estas fallas probablemente siguen activas.",
+      "Los sismómetros del Apolo registraron sismos lunares de hasta magnitud 5 aproximadamente, y los sismos lunares superficiales pueden durar horas, incluso toda una tarde.",
+      "Y algunas de estas fallas están cerca del polo sur, en zonas que la NASA ha propuesto para alunizajes tripulados."
+    ],
+    "pt": [
+      "A Lua está encolhendo e, enquanto isso, racha a própria superfície.",
+      "À medida que o interior esfria lentamente, a Lua inteira se contrai, e segundo a NASA ela ficou mais de cerca de 50 metros mais estreita nas últimas centenas de milhões de anos.",
+      "É como uma uva secando até virar passa, mas a crosta da Lua é quebradiça, então ela se parte e ergue penhascos, normalmente com dezenas de metros de altura e vários quilômetros de comprimento.",
+      "O Lunar Reconnaissance Orbiter da NASA já fotografou mais de 3.500 desses penhascos, e a NASA diz que algumas dessas falhas provavelmente continuam ativas.",
+      "Os sismômetros da Apollo registraram sismos lunares de até cerca de magnitude 5, e os sismos lunares rasos podem durar horas, até uma tarde inteira.",
+      "E algumas dessas falhas ficam perto do polo sul, em áreas que a NASA propôs para pousos tripulados."
+    ],
+    "de": [
+      "Der Mond schrumpft, und dabei reißt er seine eigene Oberfläche auf.",
+      "Während sein Inneres langsam abkühlt, zieht sich der ganze Mond zusammen, und laut NASA ist er in den letzten paar hundert Millionen Jahren um mehr als etwa 50 Meter schmaler geworden.",
+      "Wie eine Traube, die zur Rosine eintrocknet, nur ist die Mondkruste spröde, also bricht sie und schiebt Steilhänge auf, meist Dutzende Meter hoch und mehrere Kilometer lang.",
+      "Der Lunar Reconnaissance Orbiter der NASA hat mehr als 3.500 dieser Steilhänge fotografiert, und laut NASA sind einige dieser Verwerfungen wahrscheinlich noch aktiv.",
+      "Die Seismometer der Apollo-Missionen zeichneten Mondbeben bis etwa Stärke 5 auf, und flache Mondbeben können stundenlang dauern, sogar einen ganzen Nachmittag.",
+      "Und einige dieser Verwerfungen liegen nahe dem Südpol, in Gebieten, die die NASA für bemannte Landungen vorgeschlagen hat."
+    ],
+    "fr": [
+      "La Lune rétrécit, et en même temps elle fissure sa propre surface.",
+      "À mesure que son intérieur se refroidit lentement, la Lune tout entière se contracte, et selon la NASA elle s'est amincie de plus d'environ 50 mètres au cours des dernières centaines de millions d'années.",
+      "Comme un grain de raisin qui sèche et devient un raisin sec, sauf que la croûte lunaire est cassante : elle se brise et soulève des falaises, en général hautes de plusieurs dizaines de mètres et longues de plusieurs kilomètres.",
+      "Le Lunar Reconnaissance Orbiter de la NASA a photographié plus de 3 500 de ces falaises, et selon la NASA, certaines de ces failles sont probablement encore actives.",
+      "Les sismomètres d'Apollo ont enregistré des séismes lunaires allant jusqu'à une magnitude d'environ 5, et les séismes lunaires peu profonds peuvent durer des heures, voire tout un après-midi.",
+      "Et certaines de ces failles se trouvent près du pôle Sud, dans des zones que la NASA a proposées pour des alunissages habités."
+    ],
+    "hi": [
+      "चांद सिकुड़ रहा है, और इसी दौरान अपनी ही सतह को चटका रहा है।",
+      "भीतर का हिस्सा धीरे-धीरे ठंडा होने से पूरा चांद सिकुड़ता है, और NASA के मुताबिक पिछले कुछ सौ मिलियन वर्षों में वह करीब 50 मीटर से ज़्यादा पतला हो गया है।",
+      "जैसे अंगूर सूखकर किशमिश बन जाता है, बस चांद की परत भंगुर है, इसलिए वह टूट जाती है और चट्टानी दीवारें उठ आती हैं, जो आमतौर पर दसियों मीटर ऊंची और कई किलोमीटर लंबी होती हैं।",
+      "NASA के लूनर रिकॉनिसेंस ऑर्बिटर ने ऐसी 3,500 से ज़्यादा दीवारों की तस्वीरें ली हैं, और NASA का कहना है कि इनमें से कुछ फ़ॉल्ट शायद आज भी सक्रिय हैं।",
+      "अपोलो के भूकंपमापियों ने रिक्टर पैमाने पर लगभग 5 तक के चंद्रकंप दर्ज किए, और उथले चंद्रकंप घंटों तक, यहां तक कि पूरी दोपहर तक चल सकते हैं।",
+      "और इनमें से कुछ फ़ॉल्ट दक्षिणी ध्रुव के पास हैं, उन इलाकों में जिन्हें NASA ने इंसानों वाली लैंडिंग के लिए प्रस्तावित किया है।"
+    ]
+  }
+}

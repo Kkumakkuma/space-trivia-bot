@@ -1,0 +1,173 @@
+{
+  "author": "claude",
+  "animal_key": "halley_comet",
+  "display": "Halley's Comet",
+  "single": "Halley's Comet",
+  "category": "object",
+  "angle": "discovery_story",
+  "format": "classic_trivia",
+  "hook_line": "Edmond Halley predicted his comet's return, then died sixteen years before it showed up.",
+  "hook": "HALLEY NEVER SAW HIS COMET RETURN",
+  "intro": "Edmond Halley predicted his comet's return, then died sixteen years before it showed up.",
+  "facts": [
+    "Using Newton's laws, he noticed that bright comets seen in 1531, 1607 and 1682 followed similar orbits, and suggested they were one comet making return trips.",
+    "He predicted it would come back in 1758, but he died in 1742, unable to check whether he was right.",
+    "On Christmas Day, 1758, a German farmer and self-taught astronomer, Johann Georg Palitzsch, spotted a fuzzy patch in the sky: the comet, back as predicted.",
+    "It loops around the Sun about every 76 years; it last swung through the inner solar system in 1986 and won't return until 2061."
+  ],
+  "outro": "But Earth crosses its dust twice a year, giving us the Eta Aquarids in May and the Orionids in October.",
+  "title_en": "Halley Never Saw His Comet Come Back ☄️",
+  "title_ko": "핼리는 자기 혜성이 돌아오는 걸 못 봤다 ☄️",
+  "description_en": "Edmond Halley used Newton's laws to show that bright comets seen in 1531, 1607 and 1682 had similar orbits, and suggested they were one comet returning. He predicted its return in 1758 but died in 1742. On Christmas Day 1758, German farmer and amateur astronomer Johann Georg Palitzsch spotted it. The comet returns about every 76 years, last in 1986 and next in 2061, and its dust gives us two meteor showers every year. #halleyscomet #comet #space #astronomy #meteorshower",
+  "description_ko": "에드먼드 핼리는 뉴턴의 법칙으로 1531년, 1607년, 1682년의 밝은 혜성들이 비슷한 궤도를 돈다는 것을 보이고, 이들이 다시 돌아오는 하나의 혜성이라고 주장했습니다. 그는 1758년 귀환을 예측했지만 1742년에 세상을 떠났습니다. 1758년 크리스마스, 독일의 농부이자 아마추어 천문가 요한 게오르크 팔리치가 그 혜성을 발견했습니다. 혜성은 약 76년마다 돌아오며, 마지막은 1986년, 다음은 2061년이고, 혜성이 남긴 먼지는 해마다 유성우 두 번을 만듭니다. #핼리혜성 #혜성 #우주 #천문학 #유성우",
+  "comment": "Will you be watching for Halley's Comet in 2061? ☄️",
+  "tags": [
+    "shorts",
+    "space",
+    "halley's comet",
+    "comet",
+    "edmond halley",
+    "orionids",
+    "meteor shower",
+    "astronomy",
+    "did you know",
+    "history of science"
+  ],
+  "pexels_keywords": [
+    "night sky stars",
+    "old books",
+    "quill pen writing",
+    "candle light",
+    "snowy field night",
+    "shooting star",
+    "meteor shower",
+    "stars time lapse"
+  ],
+  "fact_keywords": [
+    "old books library",
+    "quill pen writing",
+    "snowy field night stars",
+    "shooting star night sky"
+  ],
+  "clips": [
+    [
+      11384843,
+      34677869
+    ],
+    [
+      7977563,
+      41008481,
+      36688893
+    ],
+    [
+      18184370,
+      30056318
+    ],
+    [
+      29644226,
+      27741118
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/033_halley_comet.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/033_palitzsch_1758.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "핼리는 자기 혜성이 돌아오는 걸 못 봤다 ☄️",
+      "description": "에드먼드 핼리는 뉴턴의 법칙으로 1531년, 1607년, 1682년의 밝은 혜성들이 비슷한 궤도를 돈다는 것을 보이고, 이들이 다시 돌아오는 하나의 혜성이라고 주장했습니다. 그는 1758년 귀환을 예측했지만 1742년에 세상을 떠났습니다. 1758년 크리스마스, 독일의 농부이자 아마추어 천문가 요한 게오르크 팔리치가 그 혜성을 발견했습니다. 혜성은 약 76년마다 돌아오며, 마지막은 1986년, 다음은 2061년이고, 혜성이 남긴 먼지는 해마다 유성우 두 번을 만듭니다. #핼리혜성 #혜성 #우주 #천문학 #유성우"
+    },
+    "ja": {
+      "title": "ハレーは自分の彗星の帰還を見られなかった ☄️",
+      "description": "エドモンド・ハレーはニュートンの法則を使い、1531年、1607年、1682年の明るい彗星が似た軌道を描くことを示して、それらが何度も戻ってくる一つの彗星だと唱えました。1758年の回帰を予言しましたが、1742年に亡くなりました。1758年のクリスマス、ドイツの農民でアマチュア天文家のヨハン・ゲオルク・パリッチュがその彗星を見つけました。彗星は約76年ごとに戻り、前回は1986年、次は2061年。そのちりは毎年2つの流星群を生みます。 #ハレー彗星 #彗星 #宇宙 #天文学 #流星群"
+    },
+    "es": {
+      "title": "Halley nunca vio volver su cometa ☄️",
+      "description": "Edmond Halley usó las leyes de Newton para mostrar que los cometas brillantes vistos en 1531, 1607 y 1682 tenían órbitas parecidas, y propuso que eran un solo cometa que regresaba. Predijo su vuelta en 1758, pero murió en 1742. El día de Navidad de 1758, el granjero y astrónomo aficionado alemán Johann Georg Palitzsch lo divisó. El cometa vuelve aproximadamente cada 76 años, la última vez en 1986 y la próxima en 2061, y su polvo nos regala dos lluvias de meteoros cada año. #cometahalley #cometa #espacio #astronomia #lluviademeteoros"
+    },
+    "pt": {
+      "title": "Halley nunca viu seu cometa voltar ☄️",
+      "description": "Edmond Halley usou as leis de Newton para mostrar que cometas brilhantes vistos em 1531, 1607 e 1682 tinham órbitas parecidas, e sugeriu que eram um único cometa retornando. Ele previu a volta em 1758, mas morreu em 1742. No dia de Natal de 1758, o fazendeiro e astrônomo amador alemão Johann Georg Palitzsch o avistou. O cometa volta aproximadamente a cada 76 anos, a última vez em 1986 e a próxima em 2061, e sua poeira nos dá duas chuvas de meteoros por ano. #cometahalley #cometa #espaco #astronomia #chuvademeteoros"
+    },
+    "de": {
+      "title": "Halley sah seinen Kometen nie zurückkehren ☄️",
+      "description": "Edmond Halley zeigte mit Newtons Gesetzen, dass helle Kometen aus den Jahren 1531, 1607 und 1682 ähnliche Bahnen hatten, und vermutete, dass es ein einziger wiederkehrender Komet war. Er sagte seine Rückkehr für 1758 voraus, starb aber 1742. Am Weihnachtstag 1758 entdeckte ihn der deutsche Bauer und Amateurastronom Johann Georg Palitzsch. Der Komet kehrt etwa alle 76 Jahre wieder, zuletzt 1986 und als Nächstes 2061, und sein Staub beschert uns jedes Jahr zwei Meteorschauer. #halleyscherkomet #komet #weltraum #astronomie #meteorschauer"
+    },
+    "fr": {
+      "title": "Halley n'a jamais vu sa comète revenir ☄️",
+      "description": "Edmond Halley a utilisé les lois de Newton pour montrer que des comètes brillantes observées en 1531, 1607 et 1682 suivaient des orbites semblables, et a suggéré qu'il s'agissait d'une seule comète qui revenait. Il a prédit son retour pour 1758, mais il est mort en 1742. Le jour de Noël 1758, Johann Georg Palitzsch, fermier et astronome amateur allemand, l'a repérée. La comète revient environ tous les 76 ans, la dernière fois en 1986 et la prochaine en 2061, et sa poussière nous offre deux pluies de météores chaque année. #cometedehalley #comete #espace #astronomie #etoilesfilantes"
+    },
+    "hi": {
+      "title": "हैली कभी अपने धूमकेतु को लौटते नहीं देख पाए ☄️",
+      "description": "एडमंड हैली ने न्यूटन के नियमों से दिखाया कि 1531, 1607 और 1682 में दिखे चमकीले धूमकेतुओं की कक्षाएं मिलती-जुलती थीं, और सुझाया कि ये एक ही धूमकेतु के बार-बार लौटने के अलग-अलग मौके थे। उन्होंने 1758 में उसके लौटने की भविष्यवाणी की, लेकिन 1742 में उनका निधन हो गया। 1758 के क्रिसमस के दिन जर्मनी के किसान और शौकिया खगोलविद योहान गेओर्ग पालिच ने उसे देखा। यह धूमकेतु करीब हर 76 साल में लौटता है, पिछली बार 1986 में और अगली बार 2061 में, और उसकी धूल से हर साल दो उल्कावृष्टियां होती हैं। #हैलीधूमकेतु #धूमकेतु #अंतरिक्ष #खगोलविज्ञान #उल्कावृष्टि"
+    }
+  },
+  "captions": {
+    "ko": [
+      "에드먼드 핼리는 자기 혜성이 돌아온다고 예측했지만, 혜성이 나타나기 16년 전에 세상을 떠났습니다.",
+      "그는 뉴턴의 법칙으로 1531년, 1607년, 1682년에 보인 밝은 혜성들이 비슷한 궤도를 돈다는 걸 알아채고, 이들이 계속 돌아오는 하나의 혜성이라고 주장했습니다.",
+      "그는 혜성이 1758년에 돌아온다고 예측했지만, 1742년에 세상을 떠나 자신이 옳았는지 확인하지 못했습니다.",
+      "1758년 크리스마스, 독일의 농부이자 독학 천문가 요한 게오르크 팔리치가 하늘에서 흐릿한 얼룩을 발견했습니다. 예측대로 돌아온 그 혜성이었죠.",
+      "이 혜성은 약 76년마다 태양 주위를 돌고, 마지막으로 태양계 안쪽을 지나간 건 1986년, 다음 귀환은 2061년입니다.",
+      "하지만 지구는 해마다 두 번 그 먼지 속을 지나고, 그래서 5월에는 물병자리 에타 유성우, 10월에는 오리온자리 유성우가 나타납니다."
+    ],
+    "ja": [
+      "エドモンド・ハレーは自分の彗星の回帰を予言しましたが、彗星が現れる16年前に亡くなりました。",
+      "彼はニュートンの法則を使い、1531年、1607年、1682年に見えた明るい彗星が似た軌道を描くことに気づき、何度も戻ってくる一つの彗星だと唱えました。",
+      "彼は1758年に戻ってくると予言しましたが、1742年に亡くなり、自分が正しかったか確かめられませんでした。",
+      "1758年のクリスマス、ドイツの農民で独学の天文家ヨハン・ゲオルク・パリッチュが、空にぼんやりした光のしみを見つけました。予言どおり戻ってきた、あの彗星です。",
+      "この彗星は約76年ごとに太陽を回り、前回太陽系の内側にやって来たのは1986年。次に戻るのは2061年です。",
+      "でも地球は毎年2回そのちりの中を通り、5月のみずがめ座エータ流星群と10月のオリオン座流星群が見られます。"
+    ],
+    "es": [
+      "Edmond Halley predijo el regreso de su cometa y murió dieciséis años antes de que apareciera.",
+      "Con las leyes de Newton, notó que los cometas brillantes vistos en 1531, 1607 y 1682 seguían órbitas parecidas, y propuso que eran un solo cometa que volvía una y otra vez.",
+      "Predijo que regresaría en 1758, pero murió en 1742, sin poder comprobar si tenía razón.",
+      "El día de Navidad de 1758, Johann Georg Palitzsch, un granjero alemán y astrónomo autodidacta, vio una mancha difusa en el cielo: el cometa, de vuelta como se había predicho.",
+      "Da una vuelta al Sol aproximadamente cada 76 años; pasó por última vez por el sistema solar interior en 1986 y no volverá hasta 2061.",
+      "Pero la Tierra cruza su polvo dos veces al año, y eso nos da las Eta Acuáridas en mayo y las Oriónidas en octubre."
+    ],
+    "pt": [
+      "Edmond Halley previu a volta do seu cometa e morreu dezesseis anos antes de ele aparecer.",
+      "Usando as leis de Newton, ele percebeu que cometas brilhantes vistos em 1531, 1607 e 1682 seguiam órbitas parecidas, e sugeriu que eram um único cometa voltando várias vezes.",
+      "Ele previu que o cometa voltaria em 1758, mas morreu em 1742, sem poder conferir se estava certo.",
+      "No dia de Natal de 1758, Johann Georg Palitzsch, um fazendeiro alemão e astrônomo autodidata, viu uma mancha difusa no céu: o cometa, de volta como previsto.",
+      "Ele dá uma volta ao redor do Sol aproximadamente a cada 76 anos; passou pelo sistema solar interior pela última vez em 1986 e só volta em 2061.",
+      "Mas a Terra atravessa sua poeira duas vezes por ano, o que nos dá as Eta Aquáridas em maio e as Oriônidas em outubro."
+    ],
+    "de": [
+      "Edmond Halley sagte die Rückkehr seines Kometen voraus und starb sechzehn Jahre, bevor dieser auftauchte.",
+      "Mit Newtons Gesetzen bemerkte er, dass helle Kometen aus den Jahren 1531, 1607 und 1682 ähnlichen Bahnen folgten, und vermutete, dass es ein einziger Komet war, der immer wiederkam.",
+      "Er sagte voraus, dass der Komet 1758 zurückkehren würde, starb aber 1742 und konnte nicht mehr prüfen, ob er recht hatte.",
+      "Am Weihnachtstag 1758 entdeckte Johann Georg Palitzsch, ein deutscher Bauer, der sich die Astronomie selbst beigebracht hatte, einen verschwommenen Fleck am Himmel: den Kometen, zurück wie vorhergesagt.",
+      "Er umrundet die Sonne etwa alle 76 Jahre; zuletzt zog er 1986 durch das innere Sonnensystem und kommt erst 2061 wieder.",
+      "Aber die Erde durchquert seinen Staub zweimal im Jahr, und so bekommen wir im Mai die Eta-Aquariiden und im Oktober die Orioniden."
+    ],
+    "fr": [
+      "Edmond Halley a prédit le retour de sa comète, puis il est mort seize ans avant qu'elle ne réapparaisse.",
+      "Grâce aux lois de Newton, il a remarqué que des comètes brillantes vues en 1531, 1607 et 1682 suivaient des orbites semblables, et il a suggéré qu'il s'agissait d'une seule comète revenant encore et encore.",
+      "Il a prédit qu'elle reviendrait en 1758, mais il est mort en 1742, sans pouvoir vérifier s'il avait raison.",
+      "Le jour de Noël 1758, Johann Georg Palitzsch, un fermier allemand astronome autodidacte, a repéré une tache floue dans le ciel : la comète, revenue comme prévu.",
+      "Elle fait le tour du Soleil environ tous les 76 ans ; elle est passée pour la dernière fois dans le Système solaire interne en 1986, et elle ne reviendra qu'en 2061.",
+      "Mais la Terre traverse sa poussière deux fois par an, ce qui nous donne les Êta Aquarides en mai et les Orionides en octobre."
+    ],
+    "hi": [
+      "एडमंड हैली ने अपने धूमकेतु के लौटने की भविष्यवाणी की, फिर उसके दिखने से सोलह साल पहले उनका निधन हो गया।",
+      "न्यूटन के नियमों की मदद से उन्होंने देखा कि 1531, 1607 और 1682 में दिखे चमकीले धूमकेतुओं की कक्षाएं मिलती-जुलती थीं, और सुझाया कि ये एक ही धूमकेतु के बार-बार लौटने के अलग-अलग मौके थे।",
+      "उन्होंने भविष्यवाणी की कि वह 1758 में लौटेगा, लेकिन 1742 में उनका निधन हो गया, और वह यह जांच नहीं पाए कि वह सही थे या नहीं।",
+      "1758 के क्रिसमस के दिन, जर्मनी के एक किसान और खुद से खगोल सीखने वाले योहान गेओर्ग पालिच ने आसमान में एक धुंधला धब्बा देखा: वही धूमकेतु, भविष्यवाणी के मुताबिक लौट आया था।",
+      "यह करीब हर 76 साल में सूरज का चक्कर लगाता है; आखिरी बार 1986 में भीतरी सौरमंडल से गुज़रा था और अब 2061 में लौटेगा।",
+      "लेकिन धरती साल में दो बार उसकी धूल से गुज़रती है, जिससे मई में ईटा एक्वेरिड्स और अक्टूबर में ओरियोनिड्स उल्कावृष्टियां होती हैं।"
+    ]
+  }
+}
