@@ -68,6 +68,9 @@ FACTCHECK_MODEL = "gpt-4.1"     # 적대적 검증 — 생성 모델과 다른 �
 
 # edge-tts voice (영문)
 TTS_VOICE = "en-US-AndrewMultilingualNeural"  # 2026-09-03: 남성 내레이션(다큐 톤)으로 교체
+# 2026-11-28: 기본 목소리가 MS 쪽에서 NoAudioReceived 로 막히는 날(11/28 여행봇 회차 실패) 대비 —
+# 기본 목소리로 3회 다 실패하면 이 목소리로 그 회차 전체를 처음부터 다시 만든다(한 영상 안에 목소리 섞지 않음).
+TTS_VOICE_FALLBACK = "en-US-AndrewNeural"
 TTS_RATE = "+5%"   # +12% → +5% (숨 쉴 틈 확보, 사실 전달 명료도 우선)
 TTS_PITCH = "+0Hz"
 
