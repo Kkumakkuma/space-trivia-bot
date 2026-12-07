@@ -1,0 +1,188 @@
+{
+  "author": "claude",
+  "animal_key": "mars_gray_inside",
+  "display": "Mars",
+  "single": "Mars",
+  "category": "planet",
+  "angle": "exploration_missions",
+  "format": "classic_trivia",
+  "hook": "MARS HIDES GRAY ROCK UNDER RED DUST",
+  "intro": "When NASA's Curiosity rover first drilled into a Martian rock in 2013, the powder that came out wasn't red. It was gray.",
+  "facts": [
+    "It was the first sample ever drilled from inside a rock on Mars, and NASA said the gray color was an early hint that the rock was only partly oxidized.",
+    "The red we see mostly comes from fine dust rich in iron oxides, the same family of compounds as rust, and winds have spread that dust across the planet.",
+    "Under the dust, much of Mars's crust is basalt, a dark volcanic rock like Hawaii's. But Curiosity's gray rock was mudstone, laid down in an ancient lake.",
+    "Inside that powder, Curiosity found key chemical ingredients for life and signs that ancient Mars could have supported microbes. That doesn't mean life was there."
+  ],
+  "outro": "So on Mars, some of the best clues are hiding under the red dust.",
+  "title_en": "Mars Hides Gray Rock Under Its Red Dust 🤯",
+  "title_ko": "화성의 붉은 먼지 아래엔 회색 암석이 있다 🤯",
+  "description_en": "In February 2013, NASA's Curiosity rover drilled into a flat rock called 'John Klein' in Gale Crater, collecting the first sample ever taken from inside a rock on Mars. The drill cuttings were gray rather than red, a first hint that the rock was only partly oxidized (NASA JPL, March 2013). Mars gets its red color from fine dust rich in iron oxides that winds have spread around the planet (ESA), and much of the crust is basalt, a dark volcanic rock. John Klein itself is a mudstone interpreted as the deposit of an ancient lake (Grotzinger et al., Science 2014). In its powder, Curiosity identified sulfur, nitrogen, hydrogen, oxygen, phosphorus and carbon, some of the key chemical ingredients for life, showing that ancient Mars could have supported living microbes; NASA stressed that this does not mean life existed there. #mars #space #nasa",
+  "description_ko": "2013년 2월 NASA의 큐리오시티 로버는 게일 충돌구의 '존 클라인'이라는 평평한 암석에 구멍을 뚫어 시료를 얻었습니다. 화성에서 암석 내부를 뚫어 얻은 첫 시료였습니다. 드릴 가루는 붉은색이 아니라 회색이었고, 이는 암석이 일부만 산화됐다는 첫 단서였습니다(NASA JPL, 2013년 3월). 화성의 붉은색은 바람이 행성 전체에 퍼뜨린, 산화철이 풍부한 고운 먼지에서 나오며(ESA), 지각의 상당 부분은 어두운 화산암인 현무암입니다. 존 클라인은 옛 호수에 쌓인 퇴적층으로 해석되는 이암입니다(Grotzinger 외, Science 2014). 큐리오시티는 그 가루에서 생명의 핵심 화학 성분 가운데 일부인 황·질소·수소·산소·인·탄소를 찾아냈고, 옛 화성이 미생물이 살 수 있는 환경이었음을 보여 줬습니다. NASA는 이것이 생명이 있었다는 뜻은 아니라고 강조했습니다. #화성 #우주 #NASA",
+  "comment": "Would you still call it the Red Planet, or is it time for a new name? 🔴",
+  "tags": [
+    "shorts",
+    "space",
+    "mars",
+    "curiosity rover",
+    "nasa",
+    "red planet",
+    "astronomy",
+    "planetary science",
+    "did you know",
+    "science"
+  ],
+  "pexels_keywords": [
+    "mars",
+    "red planet",
+    "red desert",
+    "black lava rock",
+    "basalt rocks",
+    "gray rock close up",
+    "red dust"
+  ],
+  "fact_keywords": [
+    "gray rock close up",
+    "red sand blowing wind",
+    "black lava rock",
+    "cold water stream rocks"
+  ],
+  "localizations": {
+    "ko": {
+      "title": "화성의 붉은 먼지 아래엔 회색 암석이 있다 🤯",
+      "description": "2013년 2월 NASA의 큐리오시티 로버는 게일 충돌구의 '존 클라인'이라는 평평한 암석에 구멍을 뚫어 시료를 얻었습니다. 화성에서 암석 내부를 뚫어 얻은 첫 시료였습니다. 드릴 가루는 붉은색이 아니라 회색이었고, 이는 암석이 일부만 산화됐다는 첫 단서였습니다(NASA JPL, 2013년 3월). 화성의 붉은색은 바람이 행성 전체에 퍼뜨린, 산화철이 풍부한 고운 먼지에서 나오며(ESA), 지각의 상당 부분은 어두운 화산암인 현무암입니다. 존 클라인은 옛 호수에 쌓인 퇴적층으로 해석되는 이암입니다(Grotzinger 외, Science 2014). 큐리오시티는 그 가루에서 생명의 핵심 화학 성분 가운데 일부인 황·질소·수소·산소·인·탄소를 찾아냈고, 옛 화성이 미생물이 살 수 있는 환경이었음을 보여 줬습니다. NASA는 이것이 생명이 있었다는 뜻은 아니라고 강조했습니다. #화성 #우주 #NASA"
+    },
+    "ja": {
+      "title": "火星の赤いちりの下に隠れた灰色の岩 🤯",
+      "description": "2013年2月、NASAの探査車キュリオシティはゲール・クレーターの平らな岩「ジョン・クライン」に穴を開けて試料を採取しました。火星で岩の内部から採取された初めての試料です。掘りくずは赤ではなく灰色で、岩が部分的にしか酸化していないことを示す最初の手がかりになりました（NASA JPL、2013年3月）。火星の赤い色は、風が惑星全体に広げた酸化鉄に富む細かいちりによるもので（ESA）、地殻の多くは暗い色の火山岩である玄武岩です。ジョン・クラインは古代の湖の堆積物と解釈される泥岩です（Grotzinger ほか, Science 2014）。キュリオシティはその粉から、生命に欠かせない化学成分のうち硫黄・窒素・水素・酸素・リン・炭素を見つけ、古代の火星が微生物の生存に適した環境だった可能性を示しました。NASAは、これが生命が存在したことを意味するわけではないと強調しています。#火星 #宇宙 #NASA"
+    },
+    "es": {
+      "title": "Marte esconde roca gris bajo su polvo rojo 🤯",
+      "description": "En febrero de 2013, el rover Curiosity de la NASA perforó una roca plana llamada 'John Klein' en el cráter Gale y obtuvo la primera muestra extraída del interior de una roca en Marte. Los restos de la perforación eran grises en lugar de rojos, una primera pista de que la roca solo estaba parcialmente oxidada (NASA JPL, marzo de 2013). Marte debe su color rojo a un polvo fino rico en óxidos de hierro que el viento ha repartido por todo el planeta (ESA), y gran parte de la corteza es basalto, una roca volcánica oscura. John Klein es una lutita que se interpreta como el sedimento de un antiguo lago (Grotzinger et al., Science 2014). En su polvo, Curiosity identificó azufre, nitrógeno, hidrógeno, oxígeno, fósforo y carbono, algunos de los ingredientes químicos clave para la vida, lo que mostró que el antiguo Marte podría haber albergado microbios; la NASA subrayó que eso no significa que hubiera vida allí. #marte #espacio #nasa"
+    },
+    "pt": {
+      "title": "Marte esconde rocha cinza sob a poeira vermelha 🤯",
+      "description": "Em fevereiro de 2013, o rover Curiosity da NASA perfurou uma rocha plana chamada 'John Klein' na cratera Gale, obtendo a primeira amostra coletada do interior de uma rocha em Marte. O pó da perfuração era cinza, e não vermelho, uma primeira pista de que a rocha estava só parcialmente oxidada (NASA JPL, março de 2013). Marte deve a cor vermelha a uma poeira fina rica em óxidos de ferro que os ventos espalharam pelo planeta (ESA), e boa parte da crosta é basalto, uma rocha vulcânica escura. John Klein é um lamito interpretado como sedimento de um antigo lago (Grotzinger et al., Science 2014). No pó, o Curiosity identificou enxofre, nitrogênio, hidrogênio, oxigênio, fósforo e carbono, alguns dos ingredientes químicos essenciais para a vida, mostrando que o antigo Marte poderia ter abrigado micróbios; a NASA destacou que isso não significa que houve vida lá. #marte #espaço #nasa"
+    },
+    "de": {
+      "title": "Unter seinem roten Staub verbirgt der Mars graues Gestein 🤯",
+      "description": "Im Februar 2013 bohrte der NASA-Rover Curiosity im Gale-Krater in einen flachen Felsen namens „John Klein“ und entnahm dabei die erste Probe, die je auf dem Mars aus dem Inneren eines Gesteins gewonnen wurde. Das Bohrmehl war grau statt rot, ein erster Hinweis darauf, dass das Gestein nur teilweise oxidiert war (NASA JPL, März 2013). Seine rote Farbe verdankt der Mars feinem, eisenoxidreichem Staub, den Winde über den ganzen Planeten verteilt haben (ESA), und ein großer Teil der Kruste besteht aus Basalt, einem dunklen vulkanischen Gestein. John Klein selbst ist ein Tonstein, der als Ablagerung eines urzeitlichen Sees gedeutet wird (Grotzinger et al., Science 2014). In seinem Pulver fand Curiosity Schwefel, Stickstoff, Wasserstoff, Sauerstoff, Phosphor und Kohlenstoff, einige der wichtigsten chemischen Zutaten für Leben, was zeigte, dass der frühe Mars Mikroben hätte beherbergen können; die NASA betonte, dass das nicht bedeutet, dass es dort Leben gab. #Mars #Weltraum #NASA"
+    },
+    "fr": {
+      "title": "Mars cache de la roche grise sous sa poussière rouge 🤯",
+      "description": "En février 2013, le rover Curiosity de la NASA a foré une roche plate baptisée « John Klein » dans le cratère Gale, prélevant le premier échantillon jamais extrait de l'intérieur d'une roche sur Mars. Les débris de forage étaient gris et non rouges, un premier indice que la roche n'était que partiellement oxydée (NASA JPL, mars 2013). Mars doit sa couleur rouge à une fine poussière riche en oxydes de fer que les vents ont répandue sur toute la planète (ESA), et une grande partie de la croûte est du basalte, une roche volcanique sombre. John Klein est une roche argileuse (mudstone) interprétée comme le dépôt d'un ancien lac (Grotzinger et al., Science 2014). Dans sa poudre, Curiosity a identifié du soufre, de l'azote, de l'hydrogène, de l'oxygène, du phosphore et du carbone, quelques-uns des ingrédients chimiques clés de la vie, montrant que Mars aurait pu, dans un lointain passé, abriter des microbes ; la NASA a souligné que cela ne signifie pas qu'il y a eu de la vie. #mars #espace #nasa"
+    },
+    "hi": {
+      "title": "मंगल की लाल धूल के नीचे छिपी है स्लेटी चट्टान 🤯",
+      "description": "फ़रवरी 2013 में NASA के क्यूरियोसिटी रोवर ने गेल क्रेटर में 'जॉन क्लाइन' नाम की एक सपाट चट्टान में ड्रिल करके नमूना निकाला, जो मंगल पर किसी चट्टान के अंदर से लिया गया पहला नमूना था। ड्रिल से निकला चूरा लाल नहीं, स्लेटी था, जो इस बात का पहला संकेत था कि चट्टान सिर्फ़ आंशिक रूप से ऑक्सीकृत थी (NASA JPL, मार्च 2013)। मंगल का लाल रंग आयरन ऑक्साइड से भरपूर महीन धूल से आता है, जिसे हवाओं ने पूरे ग्रह पर फैला दिया है (ESA), और उसकी ऊपरी परत (क्रस्ट) का बड़ा हिस्सा बेसाल्ट है, जो एक गहरे रंग की ज्वालामुखीय चट्टान है। जॉन क्लाइन खुद एक मडस्टोन है, जिसे एक प्राचीन झील में जमी तलछट माना जाता है (Grotzinger et al., Science 2014)। उसके चूरे में क्यूरियोसिटी को सल्फ़र, नाइट्रोजन, हाइड्रोजन, ऑक्सीजन, फ़ॉस्फ़ोरस और कार्बन मिले, जो जीवन के कुछ मुख्य रासायनिक तत्व हैं, और इससे पता चला कि प्राचीन मंगल पर सूक्ष्मजीव रह सकते थे; NASA ने ज़ोर देकर कहा कि इसका मतलब यह नहीं कि वहाँ जीवन था। #मंगल #अंतरिक्ष #NASA"
+    }
+  },
+  "captions": {
+    "ko": [
+      "2013년 NASA의 큐리오시티 로버가 처음으로 화성 암석에 구멍을 뚫었을 때, 나온 가루는 붉은색이 아니라 회색이었습니다.",
+      "화성에서 암석 내부를 뚫어 얻은 첫 시료였고, NASA는 회색이 그 암석이 일부만 산화됐다는 초기 단서라고 했습니다.",
+      "우리가 보는 붉은색은 대부분 녹과 같은 계열의 화합물인 산화철이 풍부한 고운 먼지에서 나오고, 바람이 그 먼지를 행성 전체에 퍼뜨렸습니다.",
+      "먼지 아래 화성 지각의 상당 부분은 하와이 암석 같은 어두운 화산암, 현무암입니다. 하지만 큐리오시티가 뚫은 회색 암석은 옛 호수에 쌓인 이암이었습니다.",
+      "큐리오시티는 그 가루에서 생명의 핵심 화학 성분과, 옛 화성이 미생물이 살 수 있는 곳이었다는 단서를 찾았습니다. 그렇다고 생명이 있었다는 뜻은 아닙니다.",
+      "그러니 화성의 가장 좋은 단서 가운데 일부는 붉은 먼지 아래 숨어 있습니다."
+    ],
+    "ja": [
+      "2013年、NASAの探査車キュリオシティが初めて火星の岩に穴を開けたとき、出てきた粉は赤ではなく灰色でした。",
+      "火星で岩の内部から掘り出した初めての試料で、NASAはこの灰色が、岩が部分的にしか酸化していないことを示す早い段階の手がかりだと述べました。",
+      "私たちが見ている赤は、主にさびと同じ仲間の化合物である酸化鉄を多く含む細かいちりによるもので、風がそのちりを惑星全体に広げてきました。",
+      "ちりの下の火星の地殻の多くは、ハワイの岩のような暗い色の火山岩、玄武岩です。でもキュリオシティが掘った灰色の岩は、古代の湖でできた泥岩でした。",
+      "その粉からキュリオシティは、生命に欠かせない化学成分と、古代の火星が微生物の生息できる環境だったことを示す手がかりを見つけました。ただし、生命がいたという意味ではありません。",
+      "火星の大事な手がかりのいくつかは、赤いちりの下に隠れているのです。"
+    ],
+    "es": [
+      "Cuando el rover Curiosity de la NASA perforó por primera vez una roca marciana en 2013, el polvo que salió no era rojo. Era gris.",
+      "Fue la primera muestra extraída perforando el interior de una roca en Marte, y la NASA dijo que el color gris era un indicio temprano de que la roca solo estaba parcialmente oxidada.",
+      "El rojo que vemos viene sobre todo de un polvo fino rico en óxidos de hierro, de la misma familia de compuestos que la herrumbre, y el viento lo ha repartido por todo el planeta.",
+      "Bajo el polvo, gran parte de la corteza de Marte es basalto, una roca volcánica oscura como la de Hawái. Pero la roca gris de Curiosity era lutita, depositada en un antiguo lago.",
+      "Dentro de ese polvo, Curiosity encontró ingredientes químicos clave para la vida y señales de que el antiguo Marte podría haber albergado microbios. Eso no significa que hubiera vida.",
+      "Así que, en Marte, algunas de las mejores pistas se esconden bajo el polvo rojo."
+    ],
+    "pt": [
+      "Quando o rover Curiosity da NASA perfurou uma rocha marciana pela primeira vez, em 2013, o pó que saiu não era vermelho. Era cinza.",
+      "Foi a primeira amostra extraída por perfuração do interior de uma rocha em Marte, e a NASA disse que a cor cinza era uma pista inicial de que a rocha estava só parcialmente oxidada.",
+      "O vermelho que vemos vem principalmente de uma poeira fina rica em óxidos de ferro, da mesma família de compostos da ferrugem, e os ventos espalharam essa poeira pelo planeta.",
+      "Sob a poeira, boa parte da crosta de Marte é basalto, uma rocha vulcânica escura como a do Havaí. Mas a rocha cinza do Curiosity era lamito, depositado em um antigo lago.",
+      "Dentro desse pó, o Curiosity encontrou ingredientes químicos essenciais para a vida e sinais de que o antigo Marte poderia ter abrigado micróbios. Isso não significa que havia vida lá.",
+      "Então, em Marte, algumas das melhores pistas estão escondidas sob a poeira vermelha."
+    ],
+    "de": [
+      "Als der NASA-Rover Curiosity 2013 zum ersten Mal in einen Marsfelsen bohrte, war das Pulver, das herauskam, nicht rot. Es war grau.",
+      "Es war die erste Probe, die je aus dem Inneren eines Gesteins auf dem Mars herausgebohrt wurde, und laut NASA war die graue Farbe ein früher Hinweis darauf, dass das Gestein nur teilweise oxidiert war.",
+      "Das Rot, das wir sehen, stammt vor allem von feinem, eisenoxidreichem Staub, derselben Stoffgruppe wie Rost, und Winde haben diesen Staub über den ganzen Planeten verteilt.",
+      "Unter dem Staub besteht ein großer Teil der Marskruste aus Basalt, einem dunklen Vulkangestein wie auf Hawaii. Doch Curiositys grauer Fels war Tonstein, abgelagert in einem urzeitlichen See.",
+      "In diesem Pulver fand Curiosity wichtige chemische Zutaten für Leben und Hinweise darauf, dass der frühe Mars Mikroben hätte beherbergen können. Das heißt nicht, dass es dort Leben gab.",
+      "Auf dem Mars verstecken sich also einige der besten Hinweise unter dem roten Staub."
+    ],
+    "fr": [
+      "Quand le rover Curiosity de la NASA a foré une roche martienne pour la première fois en 2013, la poudre qui en est sortie n'était pas rouge. Elle était grise.",
+      "C'était le premier échantillon jamais prélevé par forage à l'intérieur d'une roche sur Mars, et la NASA a dit que cette couleur grise était un premier indice que la roche n'était que partiellement oxydée.",
+      "Le rouge que l'on voit vient surtout d'une fine poussière riche en oxydes de fer, la même famille de composés que la rouille, et les vents l'ont répandue sur toute la planète.",
+      "Sous la poussière, une grande partie de la croûte martienne est du basalte, une roche volcanique sombre comme celle d'Hawaï. Mais la roche grise de Curiosity était une roche argileuse, déposée dans un ancien lac.",
+      "Dans cette poudre, Curiosity a trouvé des ingrédients chimiques clés de la vie et des signes que Mars aurait pu, dans un lointain passé, abriter des microbes. Cela ne veut pas dire qu'il y a eu de la vie.",
+      "Sur Mars, certains des meilleurs indices se cachent donc sous la poussière rouge."
+    ],
+    "hi": [
+      "2013 में जब NASA के क्यूरियोसिटी रोवर ने पहली बार मंगल की किसी चट्टान में छेद किया, तो जो चूरा निकला वह लाल नहीं था। वह स्लेटी था।",
+      "यह मंगल पर किसी चट्टान के अंदर से ड्रिल करके लिया गया पहला नमूना था, और NASA ने कहा कि स्लेटी रंग इस बात का शुरुआती संकेत था कि चट्टान सिर्फ़ आंशिक रूप से ऑक्सीकृत थी।",
+      "हमें जो लाल रंग दिखता है, वह ज़्यादातर आयरन ऑक्साइड से भरपूर महीन धूल से आता है, यानी उसी रासायनिक परिवार के यौगिक जिनसे जंग बनती है, और हवाओं ने यह धूल पूरे ग्रह पर फैला दी है।",
+      "धूल के नीचे मंगल की ऊपरी परत का बड़ा हिस्सा बेसाल्ट है, हवाई की चट्टानों जैसी एक गहरे रंग की ज्वालामुखीय चट्टान। लेकिन क्यूरियोसिटी की स्लेटी चट्टान मडस्टोन थी, जो एक प्राचीन झील में जमा हुई थी।",
+      "उस चूरे में क्यूरियोसिटी को जीवन के मुख्य रासायनिक तत्व मिले, और ऐसे संकेत भी कि प्राचीन मंगल पर सूक्ष्मजीव रह सकते थे। इसका मतलब यह नहीं कि वहाँ जीवन था।",
+      "तो मंगल पर कुछ सबसे अच्छे सुराग लाल धूल के नीचे छिपे हैं।"
+    ]
+  },
+  "clips": [
+    [
+      7830751,
+      7830748
+    ],
+    [
+      31448827,
+      11371498
+    ],
+    [
+      31973150,
+      17877910
+    ],
+    [
+      10756642,
+      31601302
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/035_mars_drill.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 0,
+      "path": "queue/assets/035_mars_globe.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/035_mars_layers.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 3,
+      "path": "queue/assets/035_mars_ancient_lake.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/035_mars_ancient_water.jpg",
+      "required": false
+    }
+  ]
+}
