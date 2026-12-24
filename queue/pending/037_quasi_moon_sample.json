@@ -1,0 +1,182 @@
+{
+  "author": "claude",
+  "animal_key": "quasi_moon_sample",
+  "display": "Quasi-Moon",
+  "single": "quasi-moon",
+  "category": "asteroid",
+  "angle": "recent_discovery",
+  "format": "classic_trivia",
+  "hook_line": "In December 2026, a spacecraft touched Earth's tiny quasi-moon and grabbed a sample.",
+  "hook": "A SPACECRAFT TOUCHED EARTH'S QUASI-MOON",
+  "intro": "In December 2026, a spacecraft touched Earth's tiny quasi-moon and grabbed a sample.",
+  "facts": [
+    "It's an asteroid called Kamo'oalewa, only about 20 meters long. It orbits the Sun, but from here it seems to loop around Earth. NASA expects it to stay with us for centuries.",
+    "China's Tianwen-2 probe studied it for months first. The little rock is spinning, so the spacecraft matched its motion, touched it for a moment, and backed away.",
+    "But where did it come from? Some scientists suspected it was a lost chunk of our own Moon. One study even linked it to a crater on the far side.",
+    "But in February 2026, the James Webb telescope had already taken a closer look. In infrared light, it looked more like a typical rocky asteroid than weathered Moon rock."
+  ],
+  "outro": "The sample is due back on Earth in late 2027, and it could help settle the question.",
+  "title_en": "A Spacecraft Touched Earth's Quasi-Moon 🤯",
+  "title_ko": "우주선이 지구의 준위성을 만졌다 🤯",
+  "description_en": "Kamoʻoalewa (469219, 2016 HO3) is a quasi-satellite: it orbits the Sun, but from Earth it appears to loop around us, staying roughly 38 to 100 times as far away as the Moon. NASA's 2016 calculations say it will keep this pattern for centuries (NASA JPL). China's Tianwen-2 collected its first sample with a touch-and-go method on December 5, 2026, and its images suggest the asteroid is roughly 20 meters long (The Planetary Society, December 2026). A 2024 study proposed the Moon's Giordano Bruno crater as its source (Jiao et al., Nature Astronomy 2024). Webb observations from February 2026 found a mean diameter of about 18 meters, brightness changes that repeat about every 28 minutes, and infrared colors closer to typical silicate-rich asteroids than to space-weathered, Moon-like material (Sharkey et al., ApJ Letters 2026). Its origin is still an open question. The capsule is expected on Earth in late 2027. Some scenes are AI illustrations. #quasimoon #space #asteroid",
+  "description_ko": "카모오알레바(469219, 2016 HO3)는 준위성입니다. 태양을 돌지만 지구에서 보면 우리 주위를 도는 것처럼 보이고, 거리는 달보다 약 38~100배 멉니다. NASA는 이 모습이 수백 년 이어질 것으로 계산했습니다(NASA JPL 2016). 중국 톈원 2호가 2026년 12월 5일 살짝 닿았다 떨어지는 방식으로 첫 시료를 채취했고, 사진으로 본 길이는 약 20미터입니다(The Planetary Society). 2024년 연구는 달의 조르다노 브루노 충돌구를 고향으로 꼽았지만(Jiao 외, Nature Astronomy), 2026년 2월 제임스 웹 관측에서는 적외선 색이 풍화된 달 물질보다 규산염이 많은 보통 소행성에 가까웠습니다. 평균 지름은 약 18m로 추정됐고, 밝기는 약 28분마다 비슷한 변화를 보였습니다(Sharkey 외, ApJ Letters 2026). 기원은 아직 밝혀지지 않았습니다. 시료 캡슐은 2027년 말 지구로 돌아올 예정입니다. 일부 장면은 AI 그림입니다. #준위성 #우주 #소행성",
+  "comment": "Your guess before the sample comes home: did it come from our Moon or the asteroid belt? 🌙",
+  "tags": [
+    "shorts",
+    "space",
+    "quasi moon",
+    "kamooalewa",
+    "tianwen-2",
+    "asteroid",
+    "moon",
+    "james webb",
+    "astronomy",
+    "science"
+  ],
+  "pexels_keywords": [
+    "night sky stars",
+    "full moon",
+    "earth from space",
+    "moon surface",
+    "rocky ground",
+    "star trails time lapse"
+  ],
+  "fact_keywords": [
+    "earth from space",
+    "rock texture close up",
+    "full moon close up",
+    "night sky stars"
+  ],
+  "clips": [
+    [
+      20349219,
+      20349276
+    ],
+    [
+      7830750,
+      7829857
+    ],
+    [
+      38345559,
+      39265931
+    ],
+    [
+      27638338,
+      33475549
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/037_quasi_moon.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 0,
+      "path": "queue/assets/037_touchdown.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 1,
+      "path": "queue/assets/037_crater.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/037_webb.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "우주선이 지구의 준위성을 만졌다 🤯",
+      "description": "카모오알레바(469219, 2016 HO3)는 준위성입니다. 태양을 돌지만 지구에서 보면 우리 주위를 도는 것처럼 보이고, 거리는 달보다 약 38~100배 멉니다. NASA는 이 모습이 수백 년 이어질 것으로 계산했습니다(NASA JPL 2016). 중국 톈원 2호가 2026년 12월 5일 살짝 닿았다 떨어지는 방식으로 첫 시료를 채취했고, 사진으로 본 길이는 약 20미터입니다(The Planetary Society). 2024년 연구는 달의 조르다노 브루노 충돌구를 고향으로 꼽았지만(Jiao 외, Nature Astronomy), 2026년 2월 제임스 웹 관측에서는 적외선 색이 풍화된 달 물질보다 규산염이 많은 보통 소행성에 가까웠습니다. 평균 지름은 약 18m로 추정됐고, 밝기는 약 28분마다 비슷한 변화를 보였습니다(Sharkey 외, ApJ Letters 2026). 기원은 아직 밝혀지지 않았습니다. 시료 캡슐은 2027년 말 지구로 돌아올 예정입니다. 일부 장면은 AI 그림입니다. #준위성 #우주 #소행성"
+    },
+    "ja": {
+      "title": "探査機が地球の準衛星に触れた 🤯",
+      "description": "カモオアレワ(469219、2016 HO3)は準衛星です。太陽を回っていますが、地球からは私たちの周りを回っているように見え、距離は月の約38〜100倍です。NASAはこの状態が何世紀も続くと計算しています(NASA JPL 2016)。中国の天問2号は2026年12月5日、一瞬触れて離れる方式で最初の試料を採取しました。探査機の画像から、この小惑星の長さは約20メートルとみられています(The Planetary Society)。2024年の研究は月のジョルダーノ・ブルーノ・クレーターを起源の候補に挙げましたが(Jiao ほか, Nature Astronomy)、2026年2月のウェッブの観測では、赤外線の色が風化した月の物質より、ケイ酸塩の多い一般的な小惑星に近いものでした。平均直径は約18メートルと推定され、明るさは約28分ごとに同じような変化を示しました(Sharkey ほか, ApJ Letters 2026)。起源はまだ分かっていません。試料のカプセルは2027年末に地球へ帰還する予定です。一部の場面はAIイラストです。#準衛星 #宇宙 #小惑星"
+    },
+    "es": {
+      "title": "Una nave tocó la cuasiluna de la Tierra 🤯",
+      "description": "Kamoʻoalewa (469219, 2016 HO3) es un cuasisatélite: orbita el Sol, pero desde la Tierra parece dar vueltas a nuestro alrededor, entre 38 y 100 veces más lejos que la Luna. La NASA calcula que seguirá así durante siglos (NASA JPL 2016). La sonda china Tianwen-2 recogió su primera muestra con un breve contacto el 5 de diciembre de 2026, y sus imágenes indican unos 20 metros de largo (The Planetary Society). Un estudio de 2024 propuso como origen el cráter lunar Giordano Bruno (Jiao et al., Nature Astronomy), pero en febrero de 2026 el Webb vio colores infrarrojos más parecidos a los de asteroides típicos ricos en silicatos que a los de material lunar meteorizado; también midió un diámetro medio de unos 18 metros y cambios de brillo que se repiten aproximadamente cada 28 minutos (Sharkey et al., ApJ Letters 2026). Su origen sigue sin resolverse. Se espera que la cápsula llegue a la Tierra a finales de 2027. Algunas escenas son ilustraciones hechas con IA. #cuasiluna #espacio #asteroide"
+    },
+    "pt": {
+      "title": "Uma sonda tocou a quase-lua da Terra 🤯",
+      "description": "Kamoʻoalewa (469219, 2016 HO3) é um quase-satélite: orbita o Sol, mas, visto da Terra, parece dar voltas ao nosso redor, entre 38 e 100 vezes mais longe que a Lua. A NASA calcula que isso continuará por séculos (NASA JPL 2016). A sonda chinesa Tianwen-2 coletou a primeira amostra com um toque rápido em 5 de dezembro de 2026, e suas imagens indicam cerca de 20 metros de comprimento (The Planetary Society). Um estudo de 2024 apontou a cratera lunar Giordano Bruno como origem (Jiao et al., Nature Astronomy), mas em fevereiro de 2026 o Webb viu cores infravermelhas mais próximas das de asteroides típicos ricos em silicatos do que das de material lunar desgastado; também mediu um diâmetro médio de cerca de 18 metros e variações de brilho que se repetem aproximadamente a cada 28 minutos (Sharkey et al., ApJ Letters 2026). A origem ainda é uma questão em aberto. A cápsula deve chegar à Terra no fim de 2027. Algumas cenas são ilustrações feitas com IA. #quaselua #espaço #asteroide"
+    },
+    "de": {
+      "title": "Eine Raumsonde hat den Quasimond der Erde berührt 🤯",
+      "description": "Kamoʻoalewa (469219, 2016 HO3) ist ein Quasisatellit: Er umkreist die Sonne, scheint von der Erde aus aber um uns zu kreisen, etwa 38- bis 100-mal so weit entfernt wie der Mond. Laut NASA bleibt das noch Jahrhunderte so (NASA JPL 2016). Chinas Sonde Tianwen-2 nahm am 5. Dezember 2026 bei einem kurzen Kontakt die erste Probe; Bilder deuten auf rund 20 Meter Länge hin (The Planetary Society). Eine Studie von 2024 schlug den Mondkrater Giordano Bruno als Ursprung vor (Jiao et al., Nature Astronomy). Im Februar 2026 sah das Webb-Teleskop jedoch Infrarotfarben, die eher zu typischen silikatreichen Asteroiden passen als zu verwittertem Mondmaterial, dazu einen mittleren Durchmesser von rund 18 Metern und Helligkeitsschwankungen, die sich etwa alle 28 Minuten wiederholen (Sharkey et al., ApJ Letters 2026). Die Herkunft ist noch offen. Die Probenkapsel soll Ende 2027 zur Erde zurückkehren. Einige Szenen sind KI-Illustrationen. #Quasimond #Weltraum #Asteroid"
+    },
+    "fr": {
+      "title": "Une sonde a touché la quasi-lune de la Terre 🤯",
+      "description": "Kamoʻoalewa (469219, 2016 HO3) est un quasi-satellite : il tourne autour du Soleil mais, vu de la Terre, il semble tourner autour de nous, 38 à 100 fois plus loin que la Lune. Selon la NASA, cela durera encore des siècles (NASA JPL 2016). La sonde chinoise Tianwen-2 a prélevé un premier échantillon lors d'un bref contact le 5 décembre 2026 ; ses images suggèrent une longueur d'environ 20 mètres (The Planetary Society). Une étude de 2024 proposait comme origine le cratère lunaire Giordano Bruno (Jiao et al., Nature Astronomy), mais en février 2026 le Webb a vu des couleurs infrarouges plus proches de celles d'astéroïdes ordinaires riches en silicates que de matière lunaire altérée, ainsi qu'un diamètre moyen d'environ 18 mètres et des variations d'éclat qui se répètent toutes les 28 minutes environ (Sharkey et al., ApJ Letters 2026). Son origine reste une question ouverte. Le retour de la capsule sur Terre est prévu pour fin 2027. Certaines scènes sont des illustrations faites par IA. #quasilune #espace #astéroïde"
+    },
+    "hi": {
+      "title": "एक यान ने धरती के क्वासी-मून को छू लिया 🤯",
+      "description": "कामोओआलेवा (469219, 2016 HO3) एक क्वासी-सैटेलाइट है: यह सूरज का चक्कर लगाता है, पर धरती से लगता है कि यह हमारे चारों ओर घूम रहा है, चाँद से करीब 38 से 100 गुना दूर। NASA की गणना है कि यह सिलसिला सदियों तक चलेगा (NASA JPL 2016)। चीन के तियानवेन-2 ने 5 दिसंबर 2026 को पल भर छूकर पहला नमूना लिया, और तस्वीरों के अनुसार इसकी लंबाई करीब 20 मीटर है (The Planetary Society)। 2024 के एक शोध ने चाँद के जोर्दानो ब्रूनो क्रेटर को इसका संभावित स्रोत बताया था (Jiao et al., Nature Astronomy), लेकिन फ़रवरी 2026 में वेब टेलीस्कोप को इसके इन्फ्रारेड रंग अंतरिक्ष की मार झेले चंद्र पदार्थ के बजाय सिलिकेट वाले आम क्षुद्रग्रहों जैसे मिले। इसका औसत व्यास करीब 18 मीटर निकला और चमक में बदलाव लगभग हर 28 मिनट में दोहराते दिखे (Sharkey et al., ApJ Letters 2026)। इसकी उत्पत्ति अब भी खुला सवाल है। नमूने वाला कैप्सूल 2027 के आखिर में धरती पर लौटने वाला है। कुछ दृश्य AI चित्र हैं। #क्वासीमून #अंतरिक्ष #क्षुद्रग्रह"
+    }
+  },
+  "captions": {
+    "ko": [
+      "2026년 12월, 한 우주선이 지구의 아주 작은 준위성에 닿아 시료를 채취했습니다.",
+      "이 천체는 카모오알레바라는 소행성으로, 길이가 약 20미터밖에 안 됩니다. 태양을 돌지만 지구에서는 우리 주위를 도는 것처럼 보입니다. NASA는 앞으로 수백 년 동안 우리 곁에 있을 것으로 예상합니다.",
+      "중국의 톈원 2호는 먼저 몇 달 동안 이 소행성을 관찰했습니다. 작은 바위가 돌고 있어서, 우주선은 그 움직임에 맞춰 잠깐 닿았다가 물러났습니다.",
+      "그런데 어디서 온 걸까요? 일부 과학자들은 우리 달에서 떨어져 나온 조각일 거라고 추정했습니다. 한 연구는 달 뒷면의 충돌구와 연결 짓기까지 했습니다.",
+      "하지만 2026년 2월, 제임스 웹 망원경이 더 자세히 살펴봤습니다. 적외선으로 보니 풍화된 달 암석보다는 평범한 암석 소행성에 더 가까웠습니다.",
+      "시료는 2027년 말 지구에 도착할 예정이며, 이 의문을 푸는 데 도움이 될 수 있습니다."
+    ],
+    "ja": [
+      "2026年12月、ある探査機が地球の小さな準衛星に触れ、試料を採取しました。",
+      "カモオアレワという小惑星で、長さはわずか20メートルほど。太陽を回っていますが、地球からは私たちの周りを回っているように見えます。NASAは、この先何世紀もそばにいると予想しています。",
+      "中国の天問2号は、まず何か月もかけて観察しました。小さな岩は回転しているため、探査機はその動きに合わせ、一瞬触れてから離れました。",
+      "では、どこから来たのでしょう？ 月から飛び出したかけらではないかと考える科学者もいました。ある研究は、月の裏側のクレーターと結びつけました。",
+      "しかし2026年2月、ジェイムズ・ウェッブ望遠鏡が詳しく調べました。赤外線では、風化した月の岩より、一般的な岩石の小惑星に近く見えました。",
+      "試料は2027年末に地球へ届く予定で、この謎を解く助けになるかもしれません。"
+    ],
+    "es": [
+      "En diciembre de 2026, una nave tocó la diminuta cuasiluna de la Tierra y tomó una muestra.",
+      "Es un asteroide llamado Kamoʻoalewa, de solo unos 20 metros de largo. Orbita el Sol, pero desde aquí parece dar vueltas alrededor de la Tierra. La NASA espera que nos acompañe durante siglos.",
+      "La sonda china Tianwen-2 lo estudió primero durante meses. La pequeña roca gira, así que la nave igualó su movimiento, la tocó un instante y se alejó.",
+      "¿Pero de dónde salió? Parte de la comunidad científica sospechaba que era un trozo perdido de nuestra Luna. Un estudio incluso lo vinculó con un cráter de la cara oculta.",
+      "Sin embargo, en febrero de 2026, el telescopio James Webb lo observó más de cerca. En luz infrarroja se parecía más a un asteroide rocoso típico que a roca lunar meteorizada.",
+      "La muestra debería llegar a la Tierra a finales de 2027 y podría ayudar a resolver la duda."
+    ],
+    "pt": [
+      "Em dezembro de 2026, uma sonda tocou a minúscula quase-lua da Terra e coletou uma amostra.",
+      "É um asteroide chamado Kamoʻoalewa, com apenas uns 20 metros de comprimento. Ele orbita o Sol, mas daqui parece dar voltas ao redor da Terra. A NASA espera que ele nos acompanhe por séculos.",
+      "A sonda chinesa Tianwen-2 primeiro o estudou por meses. A pequena rocha está girando, então a sonda acompanhou o movimento, tocou nela por um instante e se afastou.",
+      "Mas de onde ele veio? Parte da comunidade científica suspeitava que fosse um pedaço perdido da nossa Lua. Um estudo até o ligou a uma cratera do lado oculto.",
+      "Só que, em fevereiro de 2026, o telescópio James Webb olhou mais de perto. Na luz infravermelha, ele parecia mais um asteroide rochoso típico do que rocha lunar desgastada.",
+      "A amostra deve chegar à Terra no fim de 2027 e pode ajudar a esclarecer a dúvida."
+    ],
+    "de": [
+      "Im Dezember 2026 berührte eine Raumsonde den winzigen Quasimond der Erde und nahm eine Probe.",
+      "Es ist ein Asteroid namens Kamoʻoalewa, nur etwa 20 Meter lang. Er umkreist die Sonne, scheint von hier aus aber um die Erde zu kreisen. Die NASA erwartet, dass er uns noch Jahrhunderte begleitet.",
+      "Chinas Sonde Tianwen-2 untersuchte ihn zuerst monatelang. Der kleine Brocken dreht sich, also passte sich die Sonde seiner Bewegung an, berührte ihn kurz und zog sich zurück.",
+      "Aber woher kommt er? Manche Fachleute vermuteten ein verlorenes Stück unseres Mondes. Eine Studie brachte ihn sogar mit einem Krater auf der Mondrückseite in Verbindung.",
+      "Doch im Februar 2026 schaute das James-Webb-Teleskop genauer hin. Im Infrarotlicht glich er eher einem typischen Gesteinsasteroiden als verwittertem Mondgestein.",
+      "Die Probe soll Ende 2027 auf der Erde ankommen und könnte helfen, die Frage zu klären."
+    ],
+    "fr": [
+      "En décembre 2026, une sonde a touché la minuscule quasi-lune de la Terre et prélevé un échantillon.",
+      "C'est un astéroïde nommé Kamoʻoalewa, long d'environ 20 mètres seulement. Il tourne autour du Soleil mais, vu d'ici, il semble tourner autour de la Terre. La NASA s'attend à ce qu'il nous accompagne pendant des siècles.",
+      "La sonde chinoise Tianwen-2 l'a d'abord étudié pendant des mois. Le petit rocher tourne sur lui-même : la sonde a donc suivi son mouvement, l'a touché un instant, puis s'est éloignée.",
+      "Mais d'où vient-il ? Une partie de la communauté scientifique y voyait un morceau perdu de notre Lune. Une étude l'a même relié à un cratère de la face cachée.",
+      "Pourtant, en février 2026, le télescope James Webb l'a observé de plus près. En infrarouge, il ressemblait davantage à un astéroïde rocheux ordinaire qu'à de la roche lunaire altérée.",
+      "L'échantillon doit arriver sur Terre fin 2027 et pourrait aider à trancher la question."
+    ],
+    "hi": [
+      "दिसंबर 2026 में एक अंतरिक्ष यान ने धरती के नन्हे क्वासी-मून को छुआ और नमूना ले लिया।",
+      "यह कामोओआलेवा नाम का क्षुद्रग्रह है, बस करीब 20 मीटर लंबा। यह सूरज का चक्कर लगाता है, पर यहाँ से लगता है कि धरती के चारों ओर घूम रहा है। NASA का अनुमान है कि यह सदियों तक हमारे साथ रहेगा।",
+      "चीन के तियानवेन-2 यान ने पहले महीनों तक इसका अध्ययन किया। यह छोटी चट्टान घूम रही है, इसलिए यान ने उसकी चाल से ताल मिलाई, पल भर छुआ और पीछे हट गया।",
+      "पर यह आया कहाँ से? कुछ वैज्ञानिकों का अनुमान था कि यह हमारे ही चाँद का खोया टुकड़ा है। एक शोध ने तो इसे चाँद के पिछले हिस्से के एक क्रेटर से जोड़ा।",
+      "लेकिन फ़रवरी 2026 में जेम्स वेब टेलीस्कोप ने इसे ध्यान से देखा। इन्फ्रारेड रोशनी में यह अंतरिक्ष की मार झेली चाँद की चट्टान से ज़्यादा एक आम चट्टानी क्षुद्रग्रह जैसा लगा।",
+      "नमूना 2027 के आखिर में धरती पर पहुँचने वाला है, और इससे यह सवाल सुलझाने में मदद मिल सकती है।"
+    ]
+  }
+}

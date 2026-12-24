@@ -1,0 +1,194 @@
+{
+  "author": "claude",
+  "animal_key": "saturn_decagon",
+  "display": "Saturn",
+  "single": "Saturn",
+  "category": "planet",
+  "angle": "recent_discovery",
+  "format": "classic_trivia",
+  "hook_line": "A giant ten-sided shape has appeared around Saturn's south pole, and nobody knows why.",
+  "hook": "SATURN GREW A TEN-SIDED SHAPE",
+  "intro": "A giant ten-sided shape has appeared around Saturn's south pole, and nobody knows why.",
+  "facts": [
+    "It isn't solid. It's a wave in a jet stream, a river of wind circling the pole. In Hubble telescope images, it has grown clearer since 2023.",
+    "Saturn's north pole was already famous for a giant hexagon, more than twice as wide as Earth. The Voyager probes first saw it in the early 1980s, and it still hasn't gone away.",
+    "But the south was different. The Cassini spacecraft orbited Saturn for 13 years and never saw a lasting shape there. So astronomers may be watching a new one form.",
+    "How can wind have corners? In a lab, scientists have made a hexagon in a spinning tank of water. But they can't explain why the new shape formed now."
+  ],
+  "outro": "The big question is whether it will fade away, or last for decades like the hexagon.",
+  "title_en": "A Ten-Sided Shape Has Appeared on Saturn 🤯",
+  "title_ko": "토성에 십각형이 나타났다 🤯",
+  "description_en": "In September 2026, NASA and ESA announced that Hubble had confirmed a 10-sided atmospheric wave, or decagon, around Saturn's south pole. Astronomers first noticed a wavy band in ground-based images in 2024, and Hubble data trace it back to 2023 (Sánchez-Lavega et al., Science Advances 2026; NASA, September 2, 2026). It sits in one of Saturn's jet streams and reaches through several layers of the atmosphere. Cassini, which orbited Saturn from 2004 to 2017, saw no long-lived shape there. The hexagon at the north pole is about 30,000 km across and has been seen since the Voyager flybys of 1980 and 1981; similar shapes have been made in rotating water tanks (NASA Science, 'Hexagon in Motion'). How the decagon formed and how long it will last are unknown. Images: NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), image processing A. Pagan; NASA/JPL-Caltech/SSI/Hampton University (hexagon, false color). Some scenes are AI illustrations. #saturn #space #astronomy",
+  "description_ko": "2026년 9월, NASA와 ESA는 허블이 토성 남극을 두르는 십각형 대기 파동을 확인했다고 발표했습니다. 천문학자들은 2024년 지상 망원경 사진에서 물결치는 띠를 처음 알아챘고, 허블 자료에서는 그 흔적이 2023년까지 거슬러 올라갑니다(Sánchez-Lavega 외, Science Advances 2026; NASA 2026-09-02). 이 파동은 토성의 제트기류 안에 있으며 대기 여러 층에 걸쳐 있습니다. 2004~2017년 토성을 돈 카시니는 남극에서 오래가는 도형을 보지 못했습니다. 북극의 육각형은 너비 약 30,000km로 1980·1981년 보이저 때부터 관측됐고, 회전하는 물탱크에서 비슷한 모양이 재현됐습니다(NASA). 십각형이 어떻게 만들어졌고 얼마나 갈지는 알 수 없습니다. 사진: NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), A. Pagan; NASA/JPL-Caltech/SSI/Hampton University(육각형, 가색상). 일부 장면은 AI 그림입니다. #토성 #우주 #천문학",
+  "comment": "Hexagon in the north, decagon in the south: how long do you think the new one will last? 🪐",
+  "tags": [
+    "shorts",
+    "space",
+    "saturn",
+    "decagon",
+    "hexagon",
+    "hubble",
+    "planets",
+    "solar system",
+    "astronomy",
+    "science"
+  ],
+  "pexels_keywords": [
+    "swirling clouds",
+    "clouds from above",
+    "storm clouds time lapse",
+    "water vortex",
+    "fast moving clouds",
+    "night sky stars"
+  ],
+  "fact_keywords": [
+    "clouds from above",
+    "storm clouds time lapse",
+    "night sky stars",
+    "water vortex"
+  ],
+  "clips": [
+    [
+      14032370,
+      35035402
+    ],
+    [
+      31410686,
+      32856992
+    ],
+    [
+      6175187,
+      34194187
+    ],
+    [
+      9667988,
+      34380812
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/041_saturn_south.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 0,
+      "cut_index": 2,
+      "path": "queue/assets/041_decagon_hubble.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 0,
+      "path": "queue/assets/041_saturn_top.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 1,
+      "path": "queue/assets/041_hexagon_cassini.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/041_saturn_hubble.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 1,
+      "path": "queue/assets/041_tank.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "토성에 십각형이 나타났다 🤯",
+      "description": "2026년 9월, NASA와 ESA는 허블이 토성 남극을 두르는 십각형 대기 파동을 확인했다고 발표했습니다. 천문학자들은 2024년 지상 망원경 사진에서 물결치는 띠를 처음 알아챘고, 허블 자료에서는 그 흔적이 2023년까지 거슬러 올라갑니다(Sánchez-Lavega 외, Science Advances 2026; NASA 2026-09-02). 이 파동은 토성의 제트기류 안에 있으며 대기 여러 층에 걸쳐 있습니다. 2004~2017년 토성을 돈 카시니는 남극에서 오래가는 도형을 보지 못했습니다. 북극의 육각형은 너비 약 30,000km로 1980·1981년 보이저 때부터 관측됐고, 회전하는 물탱크에서 비슷한 모양이 재현됐습니다(NASA). 십각형이 어떻게 만들어졌고 얼마나 갈지는 알 수 없습니다. 사진: NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), A. Pagan; NASA/JPL-Caltech/SSI/Hampton University(육각형, 가색상). 일부 장면은 AI 그림입니다. #토성 #우주 #천문학"
+    },
+    "ja": {
+      "title": "土星に十角形が現れた 🤯",
+      "description": "2026年9月、NASAとESAは、ハッブルが土星の南極を囲む十角形の大気の波を確認したと発表しました。天文学者は2024年に地上からの画像で波打つ帯に初めて気づき、ハッブルのデータでは2023年までさかのぼります(Sánchez-Lavega ほか, Science Advances 2026; NASA 2026年9月2日)。この波は土星のジェット気流の中にあり、大気の複数の層に及んでいます。2004〜2017年に土星を回ったカッシーニは、南極で長く続く図形を見ていません。北極の六角形は幅約30,000kmで、1980・81年のボイジャー以来観測されており、回転する水槽で似た形が再現されています(NASA)。十角形がどうできたのか、いつまで続くのかは不明です。画像: NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), A. Pagan; NASA/JPL-Caltech/SSI/Hampton University(六角形、疑似カラー)。一部の場面はAIイラストです。#土星 #宇宙 #天文学"
+    },
+    "es": {
+      "title": "Ha aparecido una figura de diez lados en Saturno 🤯",
+      "description": "En septiembre de 2026, la NASA y la ESA anunciaron que el Hubble había confirmado una onda atmosférica de 10 lados, un decágono, alrededor del polo sur de Saturno. En 2024 se notó por primera vez una banda ondulada en imágenes tomadas desde tierra, y los datos del Hubble la remontan a 2023 (Sánchez-Lavega et al., Science Advances 2026; NASA, 2 de septiembre de 2026). Está dentro de una de las corrientes en chorro de Saturno y abarca varias capas de la atmósfera. La Cassini, que orbitó Saturno de 2004 a 2017, no vio allí ninguna figura duradera. El hexágono del polo norte mide unos 30.000 km de ancho y se observa desde las Voyager, en 1980 y 1981; formas parecidas se han recreado en tanques de agua giratorios (NASA). No se sabe cómo se formó el decágono ni cuánto durará. Imágenes: NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), A. Pagan; NASA/JPL-Caltech/SSI/Hampton University (hexágono, falso color). Algunas escenas son ilustraciones hechas con IA. #saturno #espacio #astronomía"
+    },
+    "pt": {
+      "title": "Uma forma de dez lados apareceu em Saturno 🤯",
+      "description": "Em setembro de 2026, a NASA e a ESA anunciaram que o Hubble confirmou uma onda atmosférica de 10 lados, um decágono, ao redor do polo sul de Saturno. Uma faixa ondulada foi notada pela primeira vez em 2024, em imagens feitas do solo, e os dados do Hubble a rastreiam até 2023 (Sánchez-Lavega et al., Science Advances 2026; NASA, 2 de setembro de 2026). Ela fica dentro de uma das correntes de jato de Saturno e atravessa várias camadas da atmosfera. A Cassini, que orbitou Saturno de 2004 a 2017, não viu ali nenhuma forma duradoura. O hexágono do polo norte tem cerca de 30.000 km de largura e é observado desde as Voyager, em 1980 e 1981; formas parecidas já foram recriadas em tanques de água giratórios (NASA). Não se sabe como o decágono se formou nem quanto vai durar. Imagens: NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), A. Pagan; NASA/JPL-Caltech/SSI/Hampton University (hexágono, cores falsas). Algumas cenas são ilustrações feitas com IA. #saturno #espaço #astronomia"
+    },
+    "de": {
+      "title": "Auf dem Saturn ist ein Zehneck aufgetaucht 🤯",
+      "description": "Im September 2026 gaben NASA und ESA bekannt, dass Hubble eine zehneckige Atmosphärenwelle, ein Dekagon, um den Südpol des Saturn bestätigt hat. Ein welliges Band fiel zuerst 2024 auf Aufnahmen von der Erde auf; auf Hubble-Aufnahmen lässt es sich bis 2023 zurückverfolgen (Sánchez-Lavega et al., Science Advances 2026; NASA, 2. September 2026). Die Welle liegt in einem der Strahlströme des Saturn und reicht durch mehrere Schichten der Atmosphäre. Cassini, die Saturn von 2004 bis 2017 umkreiste, sah dort keine langlebige Form. Das Sechseck am Nordpol ist rund 30.000 km breit und seit den Voyager-Vorbeiflügen von 1980 und 1981 bekannt; ähnliche Formen entstanden in rotierenden Wassertanks (NASA). Wie das Zehneck entstand und wie lange es bleibt, ist unbekannt. Bilder: NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), A. Pagan; NASA/JPL-Caltech/SSI/Hampton University (Sechseck, Falschfarben). Einige Szenen sind KI-Illustrationen. #Saturn #Weltraum #Astronomie"
+    },
+    "fr": {
+      "title": "Une forme à dix côtés est apparue sur Saturne 🤯",
+      "description": "En septembre 2026, la NASA et l'ESA ont annoncé que Hubble avait confirmé une onde atmosphérique à 10 côtés, un décagone, autour du pôle Sud de Saturne. Une bande ondulée avait d'abord été remarquée en 2024 sur des images prises depuis le sol, et les données de Hubble la font remonter à 2023 (Sánchez-Lavega et al., Science Advances 2026 ; NASA, 2 septembre 2026). Elle se trouve dans l'un des courants-jets de Saturne et traverse plusieurs couches de l'atmosphère. Cassini, en orbite autour de Saturne de 2004 à 2017, n'y avait vu aucune forme durable. L'hexagone du pôle Nord mesure environ 30 000 km de large et est observé depuis les survols des Voyager en 1980 et 1981 ; des formes semblables ont été recréées dans des cuves d'eau en rotation (NASA). On ignore comment le décagone s'est formé et combien de temps il durera. Images : NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), A. Pagan ; NASA/JPL-Caltech/SSI/Hampton University (hexagone, fausses couleurs). Certaines scènes sont des illustrations faites par IA. #saturne #espace #astronomie"
+    },
+    "hi": {
+      "title": "शनि पर दस भुजाओं वाली आकृति उभरी है 🤯",
+      "description": "सितंबर 2026 में NASA और ESA ने बताया कि हबल ने शनि के दक्षिणी ध्रुव के चारों ओर 10 भुजाओं वाली वायुमंडलीय लहर, यानी दशभुज, की पुष्टि की है। 2024 में ज़मीन से ली गई तस्वीरों में पहली बार एक लहरदार पट्टी दिखी थी, और हबल की तस्वीरों में इसके निशान 2023 तक मिलते हैं (Sánchez-Lavega et al., Science Advances 2026; NASA, 2 सितंबर 2026)। यह शनि की एक जेट स्ट्रीम में है और वायुमंडल की कई परतों तक फैली है। 2004 से 2017 तक शनि का चक्कर लगाने वाले कैसिनी को वहाँ कोई टिकाऊ आकृति नहीं दिखी थी। उत्तरी ध्रुव का षट्भुज करीब 30,000 किमी चौड़ा है और 1980 व 1981 में वॉयजर के समय से देखा जा रहा है; पानी के घूमते टैंकों में ऐसी आकृतियाँ बनाई जा चुकी हैं (NASA)। दशभुज कैसे बना और कब तक रहेगा, यह पता नहीं। तस्वीरें: NASA, ESA, STScI, A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley), A. Pagan; NASA/JPL-Caltech/SSI/Hampton University (षट्भुज, कृत्रिम रंग)। कुछ दृश्य AI चित्र हैं। #शनि #अंतरिक्ष #खगोलविज्ञान"
+    }
+  },
+  "captions": {
+    "ko": [
+      "토성의 남극 둘레에 거대한 십각형이 나타났고, 이유는 아무도 모릅니다.",
+      "단단한 물체는 아닙니다. 극 주위를 도는 바람의 강, 제트기류에 생긴 파동입니다. 허블 망원경 사진에서 2023년부터 점점 또렷해졌습니다.",
+      "토성의 북극은 원래 거대한 육각형으로 유명했습니다. 너비가 지구의 두 배가 넘죠. 보이저 탐사선이 1980년대 초에 처음 봤고, 아직도 사라지지 않았습니다.",
+      "하지만 남극은 달랐습니다. 카시니 탐사선은 13년 동안 토성을 돌면서도 그곳에서 오래가는 도형을 보지 못했습니다. 그러니 천문학자들은 새 도형이 만들어지는 과정을 보고 있는지도 모릅니다.",
+      "바람에 어떻게 모서리가 생길까요? 과학자들은 실험실의 회전하는 물탱크에서 육각형을 만들어 냈습니다. 하지만 남극의 새 도형이 왜 지금 생겼는지는 설명하지 못합니다.",
+      "가장 큰 궁금증은 이 도형이 사라질지, 아니면 육각형처럼 수십 년을 갈지입니다."
+    ],
+    "ja": [
+      "土星の南極を囲むように、巨大な十角形が現れました。理由は誰にも分かりません。",
+      "固体ではありません。極を巡る風の川、ジェット気流に生じた波です。ハッブル望遠鏡の画像では、2023年から次第にはっきりしてきました。",
+      "土星の北極は、もともと巨大な六角形で有名でした。幅は地球の2倍以上。1980年代初めにボイジャーが初めて見つけ、今も消えていません。",
+      "しかし南極は違いました。探査機カッシーニは13年間土星を回りましたが、そこで長く続く図形を見つけることはありませんでした。天文学者は、新しい図形が生まれるところを見ているのかもしれません。",
+      "風にどうして角ができるのでしょう？ 科学者は実験室の回転する水槽で六角形を作りました。でも、南極の新しい図形がなぜ今できたのかは説明できていません。",
+      "最大の疑問は、これが消えていくのか、それとも六角形のように何十年も続くのかです。"
+    ],
+    "es": [
+      "Una figura gigante de diez lados ha aparecido alrededor del polo sur de Saturno, y nadie sabe por qué.",
+      "No es sólida. Es una onda en una corriente en chorro, un río de viento que rodea el polo. En las imágenes del telescopio Hubble se ve cada vez más clara desde 2023.",
+      "El polo norte de Saturno ya era famoso por un hexágono gigante, más del doble de ancho que la Tierra. Las sondas Voyager lo vieron por primera vez a principios de los 80, y todavía no ha desaparecido.",
+      "Pero el sur era distinto. La nave Cassini orbitó Saturno durante 13 años y nunca vio allí una figura duradera. Así que quizá estemos viendo cómo se forma una nueva.",
+      "¿Cómo puede tener esquinas el viento? En un laboratorio se ha creado un hexágono en un tanque de agua giratorio. Pero nadie puede explicar por qué la nueva figura se formó ahora.",
+      "La gran pregunta es si se desvanecerá o durará décadas, como el hexágono."
+    ],
+    "pt": [
+      "Uma forma gigante de dez lados apareceu ao redor do polo sul de Saturno, e ninguém sabe por quê.",
+      "Ela não é sólida. É uma onda em uma corrente de jato, um rio de vento que circula o polo. Nas imagens do telescópio Hubble, ela vem ficando mais nítida desde 2023.",
+      "O polo norte de Saturno já era famoso por um hexágono gigante, com mais do dobro da largura da Terra. As sondas Voyager o viram pela primeira vez no começo dos anos 80, e ele ainda não sumiu.",
+      "Mas o sul era diferente. A sonda Cassini orbitou Saturno por 13 anos e nunca viu ali uma forma duradoura. Então talvez estejamos vendo uma nova se formar.",
+      "Como o vento pode ter cantos? Em laboratório, já se criou um hexágono em um tanque de água giratório. Mas ninguém consegue explicar por que a nova forma surgiu agora.",
+      "A grande pergunta é se ela vai desaparecer ou durar décadas, como o hexágono."
+    ],
+    "de": [
+      "Rund um den Südpol des Saturn ist ein riesiges Zehneck aufgetaucht, und niemand weiß, warum.",
+      "Es ist nicht fest. Es ist eine Welle in einem Strahlstrom, einem Fluss aus Wind, der den Pol umkreist. Auf Bildern des Hubble-Teleskops wird es seit 2023 immer deutlicher.",
+      "Der Nordpol des Saturn war schon für ein riesiges Sechseck berühmt, mehr als doppelt so breit wie die Erde. Die Voyager-Sonden sahen es erstmals Anfang der 1980er, und es ist noch immer nicht verschwunden.",
+      "Aber der Süden war anders. Die Raumsonde Cassini umkreiste den Saturn 13 Jahre lang und sah dort nie eine dauerhafte Form. Vielleicht sehen Fachleute also gerade zu, wie eine neue entsteht.",
+      "Wie kann Wind Ecken haben? Im Labor ließ sich in einem rotierenden Wassertank ein Sechseck erzeugen. Aber warum die neue Form gerade jetzt entstand, kann niemand erklären.",
+      "Die große Frage ist, ob sie wieder verblasst oder Jahrzehnte hält wie das Sechseck."
+    ],
+    "fr": [
+      "Une forme géante à dix côtés est apparue autour du pôle Sud de Saturne, et personne ne sait pourquoi.",
+      "Elle n'est pas solide. C'est une onde dans un courant-jet, une rivière de vent qui tourne autour du pôle. Sur les images du télescope Hubble, elle est de plus en plus nette depuis 2023.",
+      "Le pôle Nord de Saturne était déjà célèbre pour un hexagone géant, plus de deux fois plus large que la Terre. Les sondes Voyager l'ont vu pour la première fois au début des années 80, et il n'a toujours pas disparu.",
+      "Mais le sud était différent. La sonde Cassini a tourné autour de Saturne pendant 13 ans sans jamais y voir de forme durable. On assiste donc peut-être à la naissance d'une nouvelle forme.",
+      "Comment le vent peut-il avoir des angles ? En laboratoire, on a créé un hexagone dans une cuve d'eau en rotation. Mais personne ne peut expliquer pourquoi la nouvelle forme est née maintenant.",
+      "La grande question : va-t-elle s'effacer, ou durer des décennies comme l'hexagone ?"
+    ],
+    "hi": [
+      "शनि के दक्षिणी ध्रुव के चारों ओर दस भुजाओं वाली एक विशाल आकृति उभरी है, और कोई नहीं जानता क्यों।",
+      "यह ठोस नहीं है। यह जेट स्ट्रीम में बनी एक लहर है, यानी ध्रुव के चारों ओर बहती हवा की नदी में। हबल टेलीस्कोप की तस्वीरों में यह 2023 से और साफ़ होती गई है।",
+      "शनि का उत्तरी ध्रुव पहले से ही एक विशाल षट्भुज के लिए मशहूर था, जिसकी चौड़ाई पृथ्वी के दोगुने से भी ज़्यादा है। वॉयजर यानों ने इसे पहली बार 1980 के दशक की शुरुआत में देखा, और यह अब तक गायब नहीं हुआ।",
+      "पर दक्षिण अलग था। कैसिनी यान ने 13 साल शनि का चक्कर लगाया और वहाँ टिकाऊ आकृति कभी नहीं देखी। तो हो सकता है कि खगोलविदों को एक नई आकृति बनती दिख रही हो।",
+      "हवा में कोने कैसे बन सकते हैं? प्रयोगशाला में वैज्ञानिकों ने पानी के घूमते टैंक में षट्भुज बनाया है। पर नई आकृति अभी क्यों बनी, यह अब भी साफ़ नहीं है।",
+      "बड़ा सवाल यह है कि यह मिट जाएगी, या षट्भुज की तरह दशकों तक टिकेगी।"
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "author": "claude",
+  "animal_key": "sirius_dead_companion",
+  "display": "Sirius",
+  "single": "star",
+  "category": "star",
+  "angle": "hidden_companion",
+  "format": "classic_trivia",
+  "hook_line": "The brightest star in the night sky is hiding a dead companion smaller than Earth.",
+  "hook": "BRIGHTEST STAR AT NIGHT HIDES A DEAD ONE",
+  "intro": "The brightest star in the night sky is hiding a dead companion smaller than Earth.",
+  "facts": [
+    "The bright one is Sirius, easy to spot on January evenings. In 1844, an astronomer reported that it was wobbling, as if something unseen was pulling on it.",
+    "Eighteen years later, a telescope maker testing a huge new lens on Sirius spotted a faint dot beside it. Today we call it Sirius B.",
+    "It's a white dwarf, the core left behind when most stars die. It squeezes about the Sun's mass into a ball slightly smaller than Earth.",
+    "And here's the twist. The dead star was once the heavier one. It probably began with five or six times the Sun's mass, aged faster, and lost most of it before becoming a white dwarf."
+  ],
+  "outro": "Billions of years from now, our own Sun will become a white dwarf too.",
+  "title_en": "The Brightest Star at Night Is Hiding a Dead Star 🤯",
+  "title_ko": "밤하늘에서 가장 밝은 별은 죽은 별을 숨기고 있다 🤯",
+  "description_en": "Sirius, the brightest star in the night sky, is a double star 8.6 light-years away. Friedrich Bessel inferred an unseen companion from its motion in 1844, and Alvan Graham Clark first saw it in 1862 while testing a new 18.5-inch telescope lens (Linda Hall Library). Sirius B is a white dwarf about 11,300 km across, smaller than Earth, with about 1.02 times the mass of the Sun (Bond et al., Astrophysical Journal 2017). Models suggest it began life with roughly 5 to 6 times the Sun's mass, so it aged faster than the star we see today. Sirius is up on January evenings from most of the world. Some scenes are AI illustrations. #sirius #stars #astronomy",
+  "description_ko": "밤하늘에서 가장 밝은 별 시리우스는 8.6광년 떨어진 쌍성입니다. 프리드리히 베셀이 1844년 별의 움직임으로 보이지 않는 짝을 추론했고, 앨번 그레이엄 클라크가 1862년 새 18.5인치 망원경 렌즈를 시험하다 처음 봤습니다(Linda Hall Library). 시리우스 B는 지름 약 11,300km로 지구보다 작지만 질량은 태양의 약 1.02배인 백색왜성입니다(Bond 외, Astrophysical Journal 2017). 모형에 따르면 처음에는 태양의 약 5~6배 질량이어서 지금 보이는 별보다 먼저 늙었습니다. 시리우스는 1월 저녁, 세계 대부분 지역에서 볼 수 있습니다. 일부 장면은 AI 그림입니다. #시리우스 #별 #천문학",
+  "comment": "Have you spotted Sirius this January? Look for the brightest star near Orion ✨",
+  "tags": [
+    "shorts",
+    "space",
+    "sirius",
+    "white dwarf",
+    "brightest star",
+    "stars",
+    "orion",
+    "night sky",
+    "astronomy",
+    "science"
+  ],
+  "pexels_keywords": [
+    "night sky stars",
+    "star trails time lapse",
+    "stargazing",
+    "telescope night sky",
+    "milky way",
+    "sun close up"
+  ],
+  "fact_keywords": [
+    "night sky stars winter",
+    "telescope lens",
+    "bright star night sky",
+    "sun close up"
+  ],
+  "clips": [
+    [
+      19784309,
+      41733471
+    ],
+    [
+      39361831,
+      39139504
+    ],
+    [
+      36049530,
+      41660901
+    ],
+    [
+      40247704,
+      30054113
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/040_sirius_pair.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 0,
+      "path": "queue/assets/040_lens_1862.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/040_dwarf_earth.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/040_giant_shedding.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "밤하늘에서 가장 밝은 별은 죽은 별을 숨기고 있다 🤯",
+      "description": "밤하늘에서 가장 밝은 별 시리우스는 8.6광년 떨어진 쌍성입니다. 프리드리히 베셀이 1844년 별의 움직임으로 보이지 않는 짝을 추론했고, 앨번 그레이엄 클라크가 1862년 새 18.5인치 망원경 렌즈를 시험하다 처음 봤습니다(Linda Hall Library). 시리우스 B는 지름 약 11,300km로 지구보다 작지만 질량은 태양의 약 1.02배인 백색왜성입니다(Bond 외, Astrophysical Journal 2017). 모형에 따르면 처음에는 태양의 약 5~6배 질량이어서 지금 보이는 별보다 먼저 늙었습니다. 시리우스는 1월 저녁, 세계 대부분 지역에서 볼 수 있습니다. 일부 장면은 AI 그림입니다. #시리우스 #별 #천문학"
+    },
+    "ja": {
+      "title": "夜空で一番明るい星は、死んだ星を隠している 🤯",
+      "description": "夜空で最も明るい星シリウスは、8.6光年先にある連星です。フリードリヒ・ベッセルは1844年、その動きから見えない伴星の存在を推測し、アルヴァン・グラハム・クラークが1862年、新しい18.5インチ望遠鏡レンズの試験中に初めて目にしました(Linda Hall Library)。シリウスBは直径約11,300kmと地球より小さいのに、質量は太陽の約1.02倍ある白色矮星です(Bond ほか, Astrophysical Journal 2017)。モデルによれば、もとは太陽の約5〜6倍の質量があり、いま見えている星より先に老いました。1月の夜、シリウスは世界のほとんどの地域で見えます。一部の場面はAIイラストです。#シリウス #星 #天文学"
+    },
+    "es": {
+      "title": "La estrella más brillante de la noche esconde una estrella muerta 🤯",
+      "description": "Sirio, la estrella más brillante del cielo nocturno, es una estrella doble a 8,6 años luz. Friedrich Bessel dedujo en 1844, por su movimiento, que tenía una compañera invisible, y Alvan Graham Clark la vio por primera vez en 1862 mientras probaba una nueva lente de telescopio de 18,5 pulgadas (Linda Hall Library). Sirio B es una enana blanca de unos 11.300 km de diámetro, menor que la Tierra, con unas 1,02 veces la masa del Sol (Bond et al., Astrophysical Journal 2017). Los modelos indican que nació con unas 5 o 6 veces la masa del Sol, por eso envejeció antes que la estrella que vemos hoy. En las noches de enero, Sirio se ve desde casi todo el mundo. Algunas escenas son ilustraciones hechas con IA. #sirio #estrellas #astronomía"
+    },
+    "pt": {
+      "title": "A estrela mais brilhante da noite esconde uma estrela morta 🤯",
+      "description": "Sírius, a estrela mais brilhante do céu noturno, é uma estrela dupla a 8,6 anos-luz. Friedrich Bessel deduziu em 1844, pelo movimento dela, que havia uma companheira invisível, e Alvan Graham Clark a viu pela primeira vez em 1862, ao testar uma nova lente de telescópio de 18,5 polegadas (Linda Hall Library). Sírius B é uma anã branca com cerca de 11.300 km de diâmetro, menor que a Terra, com cerca de 1,02 vez a massa do Sol (Bond et al., Astrophysical Journal 2017). Modelos indicam que ela nasceu com umas 5 a 6 vezes a massa do Sol, por isso envelheceu antes da estrela que vemos hoje. Nas noites de janeiro, dá para ver Sírius de quase todo o mundo. Algumas cenas são ilustrações feitas com IA. #sirius #estrelas #astronomia"
+    },
+    "de": {
+      "title": "Der hellste Stern der Nacht verbirgt einen toten Stern 🤯",
+      "description": "Sirius, der hellste Stern am Nachthimmel, ist ein Doppelstern in 8,6 Lichtjahren Entfernung. Friedrich Bessel schloss 1844 aus seiner Bewegung auf einen unsichtbaren Begleiter, und Alvan Graham Clark sah ihn 1862 zum ersten Mal, als er eine neue 18,5-Zoll-Teleskoplinse testete (Linda Hall Library). Sirius B ist ein Weißer Zwerg mit rund 11.300 km Durchmesser, kleiner als die Erde, aber mit etwa der 1,02-fachen Masse der Sonne (Bond et al., Astrophysical Journal 2017). Modellen zufolge begann er mit etwa 5 bis 6 Sonnenmassen und alterte deshalb schneller als der Stern, den wir heute sehen. An Januarabenden ist Sirius fast überall auf der Welt zu sehen. Einige Szenen sind KI-Illustrationen. #Sirius #Sterne #Astronomie"
+    },
+    "fr": {
+      "title": "L'étoile la plus brillante de la nuit cache une étoile morte 🤯",
+      "description": "Sirius, l'étoile la plus brillante du ciel nocturne, est une étoile double située à 8,6 années-lumière. En 1844, Friedrich Bessel a déduit de son mouvement qu'elle avait un compagnon invisible, et Alvan Graham Clark l'a vu pour la première fois en 1862 en testant une nouvelle lentille de télescope de 18,5 pouces (Linda Hall Library). Sirius B est une naine blanche d'environ 11 300 km de diamètre, plus petite que la Terre, avec environ 1,02 fois la masse du Soleil (Bond et al., Astrophysical Journal 2017). D'après les modèles, elle est née avec environ 5 à 6 fois la masse du Soleil et a donc vieilli avant l'étoile visible aujourd'hui. Les soirs de janvier, Sirius est visible de presque partout dans le monde. Certaines scènes sont des illustrations faites par IA. #sirius #étoiles #astronomie"
+    },
+    "hi": {
+      "title": "रात का सबसे चमकीला तारा एक मरा हुआ तारा छिपाए है 🤯",
+      "description": "रात के आसमान का सबसे चमकीला तारा सिरियस 8.6 प्रकाश-वर्ष दूर एक जुड़वाँ तारा है। 1844 में फ़्रीडरिख़ बेसल ने इसकी गति से एक अनदेखे साथी का अनुमान लगाया, और 1862 में एल्वन ग्राहम क्लार्क ने 18.5 इंच का नया टेलीस्कोप लेंस परखते हुए उसे पहली बार देखा (Linda Hall Library)। सिरियस B करीब 11,300 किमी चौड़ा सफ़ेद बौना है, पृथ्वी से छोटा, पर द्रव्यमान सूरज का करीब 1.02 गुना (Bond et al., Astrophysical Journal 2017)। मॉडल बताते हैं कि यह सूरज के करीब 5 से 6 गुना द्रव्यमान के साथ जन्मा था, इसलिए आज दिखने वाले तारे से पहले बूढ़ा हुआ। जनवरी की शामों में सिरियस दुनिया के ज़्यादातर हिस्सों से दिखता है। कुछ दृश्य AI चित्र हैं। #सिरियस #तारे #खगोलविज्ञान"
+    }
+  },
+  "captions": {
+    "ko": [
+      "밤하늘에서 가장 밝은 별은 죽은 짝을 숨기고 있고, 그 짝은 지구보다 작습니다.",
+      "밝은 쪽은 시리우스입니다. 1월 저녁이면 쉽게 찾을 수 있죠. 1844년 한 천문학자는 보이지 않는 무언가가 끌어당기는 것처럼 이 별이 흔들린다고 보고했습니다.",
+      "18년 뒤, 한 망원경 제작자가 거대한 새 렌즈로 시리우스를 보며 시험하다가 그 옆의 희미한 점을 발견했습니다. 지금 우리는 그것을 시리우스 B라고 부릅니다.",
+      "백색왜성, 즉 대부분의 별이 죽고 나면 남는 중심핵입니다. 태양만 한 질량이 지구보다 조금 작은 공 안에 압축되어 있습니다.",
+      "여기에 반전이 있습니다. 죽은 별이 한때는 더 무거운 쪽이었습니다. 처음에는 아마 태양의 5~6배 질량이었고, 더 빨리 늙어 백색왜성이 되기 전에 그 대부분을 잃었습니다.",
+      "수십억 년 뒤에는 우리 태양도 백색왜성이 될 것입니다."
+    ],
+    "ja": [
+      "夜空で一番明るい星は、死んだ伴星を隠しています。しかもそれは地球より小さいのです。",
+      "明るい方はシリウス。1月の夜に簡単に見つかります。1844年、ある天文学者が、見えない何かに引っ張られるようにこの星が揺れていると報告しました。",
+      "18年後、望遠鏡の製作者が巨大な新しいレンズをシリウスに向けて試していたところ、すぐそばにかすかな点を見つけました。今ではシリウスBと呼ばれています。",
+      "これは白色矮星。ほとんどの星が死んだあとに残る中心核です。太陽ほどの質量が、地球より少し小さい球に押し込まれています。",
+      "ここで意外な事実。死んだ星の方が、かつては重かったのです。おそらくもとは太陽の5〜6倍の質量があり、より早く老い、白色矮星になる前にその大部分を失いました。",
+      "数十億年後には、私たちの太陽も白色矮星になります。"
+    ],
+    "es": [
+      "La estrella más brillante del cielo nocturno esconde una compañera muerta más pequeña que la Tierra.",
+      "La brillante es Sirio, fácil de ver en las noches de enero. En 1844, un astrónomo informó de que se bamboleaba, como si algo invisible tirara de ella.",
+      "Dieciocho años después, un fabricante de telescopios probaba una enorme lente nueva con Sirio cuando vio un punto tenue a su lado. Hoy lo llamamos Sirio B.",
+      "Es una enana blanca, el núcleo que queda cuando muere la mayoría de las estrellas. Comprime más o menos la masa del Sol en una bola algo menor que la Tierra.",
+      "Y aquí viene el giro. La estrella muerta fue en su día la más pesada. Probablemente empezó con cinco o seis veces la masa del Sol, envejeció más rápido y perdió la mayor parte antes de convertirse en enana blanca.",
+      "Dentro de miles de millones de años, nuestro Sol también será una enana blanca."
+    ],
+    "pt": [
+      "A estrela mais brilhante do céu noturno esconde uma companheira morta menor que a Terra.",
+      "A brilhante é Sírius, fácil de achar nas noites de janeiro. Em 1844, um astrônomo relatou que ela balançava, como se algo invisível a puxasse.",
+      "Dezoito anos depois, um fabricante de telescópios testava uma enorme lente nova em Sírius quando notou um pontinho fraco ao lado. Hoje ele se chama Sírius B.",
+      "É uma anã branca, o núcleo que sobra quando a maioria das estrelas morre. Ela espreme mais ou menos a massa do Sol em uma bola um pouco menor que a Terra.",
+      "E aqui vem a reviravolta. A estrela morta já foi a mais pesada das duas. Provavelmente começou com cinco ou seis vezes a massa do Sol, envelheceu mais rápido e perdeu a maior parte antes de virar uma anã branca.",
+      "Daqui a bilhões de anos, o nosso Sol também vai virar uma anã branca."
+    ],
+    "de": [
+      "Der hellste Stern am Nachthimmel verbirgt einen toten Begleiter, und der ist kleiner als die Erde.",
+      "Der helle ist Sirius, an Januarabenden leicht zu finden. 1844 berichtete ein Astronom, dass er wackelt, als würde etwas Unsichtbares an ihm ziehen.",
+      "Achtzehn Jahre später testete ein Teleskopbauer eine riesige neue Linse an Sirius und entdeckte daneben einen schwachen Punkt. Heute heißt er Sirius B.",
+      "Er ist ein Weißer Zwerg, der Kern, der übrig bleibt, wenn die meisten Sterne sterben. Er presst ungefähr die Masse der Sonne in eine Kugel, die etwas kleiner ist als die Erde.",
+      "Und jetzt kommt die Überraschung. Der tote Stern war einst der schwerere. Er begann wahrscheinlich mit fünf oder sechs Sonnenmassen, alterte schneller und verlor den größten Teil davon, bevor er zum Weißen Zwerg wurde.",
+      "In Milliarden von Jahren wird auch unsere Sonne ein Weißer Zwerg."
+    ],
+    "fr": [
+      "L'étoile la plus brillante du ciel nocturne cache un compagnon mort, plus petit que la Terre.",
+      "La brillante, c'est Sirius, facile à repérer les soirs de janvier. En 1844, un astronome a signalé qu'elle oscillait, comme si quelque chose d'invisible tirait dessus.",
+      "Dix-huit ans plus tard, un fabricant de télescopes testait une énorme lentille neuve sur Sirius quand il a repéré un point pâle juste à côté. Aujourd'hui, on l'appelle Sirius B.",
+      "C'est une naine blanche, le cœur qui reste quand la plupart des étoiles meurent. Elle comprime à peu près la masse du Soleil dans une boule un peu plus petite que la Terre.",
+      "Et voici la surprise. L'étoile morte était autrefois la plus lourde. Elle a probablement commencé avec cinq ou six fois la masse du Soleil, a vieilli plus vite et en a perdu la plus grande partie avant de devenir une naine blanche.",
+      "Dans des milliards d'années, notre Soleil deviendra lui aussi une naine blanche."
+    ],
+    "hi": [
+      "रात के आसमान का सबसे चमकीला तारा एक ऐसे मरे हुए साथी तारे को छिपाए है, जो पृथ्वी से भी छोटा है।",
+      "चमकीला तारा सिरियस है, जो जनवरी की शामों में आसानी से दिखता है। 1844 में एक खगोलविद ने बताया कि यह डगमगाता है, मानो कोई अनदेखी चीज़ इसे खींच रही हो।",
+      "अठारह साल बाद, टेलीस्कोप बनाने वाले एक कारीगर को सिरियस पर एक विशाल नया लेंस परखते हुए बगल में एक धुंधला बिंदु दिखा। आज हम इसे सिरियस B कहते हैं।",
+      "यह एक सफ़ेद बौना है, यानी वह केंद्र जो ज़्यादातर तारों के मरने के बाद बचता है। इसमें करीब सूरज जितना द्रव्यमान पृथ्वी से थोड़ी छोटी गेंद में दबा है।",
+      "और अब असली मोड़। मरा हुआ तारा कभी ज़्यादा भारी था। शायद यह सूरज के पाँच या छह गुना द्रव्यमान के साथ शुरू हुआ, तेज़ी से बूढ़ा हुआ और सफ़ेद बौना बनने से पहले उसका ज़्यादातर हिस्सा खो बैठा।",
+      "अरबों साल बाद हमारा सूरज भी एक सफ़ेद बौना बन जाएगा।"
+    ]
+  }
+}

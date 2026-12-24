@@ -1,0 +1,181 @@
+{
+  "author": "claude",
+  "animal_key": "mercury_double_sunrise",
+  "display": "Mercury",
+  "single": "Mercury",
+  "category": "planet",
+  "angle": "strange_sky",
+  "format": "classic_trivia",
+  "hook_line": "In some places on Mercury, the Sun starts to rise, sinks back down, and then rises all over again.",
+  "hook": "ON MERCURY THE SUN CAN RISE TWICE",
+  "intro": "In some places on Mercury, the Sun starts to rise, sinks back down, and then rises all over again.",
+  "facts": [
+    "Here's why. Mercury spins very slowly, just once every 59 Earth days. But it speeds around the Sun faster than any other planet.",
+    "Its path is stretched like an egg. When Mercury swings closest to the Sun, its orbital motion speeds up and outpaces its spin.",
+    "For about eight Earth days, the Sun drifts backward across the sky. If you stood in the right spot at dawn, you'd see it peek up, stop, slip back below the horizon, and rise again.",
+    "That Sun would look huge, more than three times as wide as it does from Earth. In other places, you could watch it set twice."
+  ],
+  "outro": "And after that second sunrise, sunset is still about three Earth months away.",
+  "title_en": "On Mercury, the Sun Can Rise Twice 🌅",
+  "title_ko": "수성에서는 해가 두 번 뜰 수 있다 🌅",
+  "description_en": "NASA: from some parts of Mercury's surface, the morning Sun appears to rise briefly, set, and rise again, and the same thing happens in reverse at sunset elsewhere. Mercury rotates once every 59 Earth days and orbits the Sun every 88, on an egg-shaped path between about 46 and 70 million km from the Sun (NASA Science, Mercury Facts). For about four days either side of its closest approach, its orbital motion outpaces its spin, so the Sun appears to move backward (Space.com). One full day-night cycle lasts about 176 Earth days. From Mercury at its closest, the Sun looks more than three times as wide as from Earth. Mercury images: NASA. Some scenes are AI illustrations. #mercury #space #astronomy",
+  "description_ko": "NASA에 따르면 수성 표면의 일부 지역에서는 아침 해가 잠깐 떴다가 지고 다시 뜨는 것처럼 보이며, 다른 지역에서는 해 질 때 같은 일이 거꾸로 일어납니다. 수성은 지구 시간으로 59일에 한 번 자전하고 88일에 한 번 태양을 돌며, 태양과의 거리는 약 4,600만~7,000만 km로 변합니다(NASA). 태양에 가장 가까워지는 때의 앞뒤 약 4일 동안은 공전 움직임이 자전을 앞질러 해가 거꾸로 가는 것처럼 보입니다(Space.com). 낮과 밤 한 주기는 지구 시간으로 약 176일입니다. 가장 가까울 때 수성에서 본 태양은 지구에서 볼 때보다 지름이 3배 넘게 커 보입니다. 수성 사진: NASA. 일부 장면은 AI 그림입니다. #수성 #우주 #천문학",
+  "comment": "Two sunrises in one day: beautiful or confusing? 🌅",
+  "tags": [
+    "shorts",
+    "space",
+    "mercury",
+    "sunrise",
+    "sun",
+    "planets",
+    "solar system",
+    "astronomy",
+    "did you know",
+    "science"
+  ],
+  "pexels_keywords": [
+    "sunrise time lapse",
+    "sun close up",
+    "desert sunrise",
+    "rocky desert",
+    "sunset time lapse",
+    "moon surface"
+  ],
+  "fact_keywords": [
+    "sun close up",
+    "race car speed",
+    "sunrise time lapse",
+    "sunset time lapse"
+  ],
+  "clips": [
+    [
+      40384732,
+      39140749
+    ],
+    [
+      18447480
+    ],
+    [
+      11110306,
+      41723018
+    ],
+    [
+      32100662,
+      30733728
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/043_half_sunrise.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 0,
+      "cut_index": 1,
+      "path": "queue/assets/043_mercury_messenger.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 0,
+      "path": "queue/assets/043_near_sun.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/043_full_sun.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "수성에서는 해가 두 번 뜰 수 있다 🌅",
+      "description": "NASA에 따르면 수성 표면의 일부 지역에서는 아침 해가 잠깐 떴다가 지고 다시 뜨는 것처럼 보이며, 다른 지역에서는 해 질 때 같은 일이 거꾸로 일어납니다. 수성은 지구 시간으로 59일에 한 번 자전하고 88일에 한 번 태양을 돌며, 태양과의 거리는 약 4,600만~7,000만 km로 변합니다(NASA). 태양에 가장 가까워지는 때의 앞뒤 약 4일 동안은 공전 움직임이 자전을 앞질러 해가 거꾸로 가는 것처럼 보입니다(Space.com). 낮과 밤 한 주기는 지구 시간으로 약 176일입니다. 가장 가까울 때 수성에서 본 태양은 지구에서 볼 때보다 지름이 3배 넘게 커 보입니다. 수성 사진: NASA. 일부 장면은 AI 그림입니다. #수성 #우주 #천문학"
+    },
+    "ja": {
+      "title": "水星では太陽が2回昇ることがある 🌅",
+      "description": "NASAによると、水星の一部の場所では朝の太陽が少し昇って沈み、また昇るように見え、別の場所では日没時に逆のことが起こります。水星は地球の59日で1回自転し、88日で太陽を1周します。太陽からの距離は約4600万〜7000万kmの間で変わります(NASA)。太陽に最も近づくときの前後約4日間は、公転の動きが自転を追い越し、太陽が逆向きに動くように見えます(Space.com)。昼と夜の1サイクルは地球の約176日です。最も近いとき、水星から見る太陽の幅は、地球から見たときの3倍以上です。水星の画像: NASA。一部の場面はAIイラストです。#水星 #宇宙 #天文学"
+    },
+    "es": {
+      "title": "En Mercurio, el Sol puede salir dos veces 🌅",
+      "description": "Según la NASA, desde algunas zonas de Mercurio el Sol de la mañana parece salir un momento, ponerse y volver a salir, y en otras ocurre lo mismo al revés durante el ocaso. Mercurio gira sobre sí mismo cada 59 días terrestres y da la vuelta al Sol cada 88, a una distancia que va de unos 46 a 70 millones de km (NASA). Durante unos cuatro días antes y después de su punto más cercano, su movimiento orbital supera a su rotación, y el Sol parece moverse hacia atrás (Space.com). Un ciclo completo de día y noche dura unos 176 días terrestres. Desde Mercurio, en su punto más cercano, el Sol se ve más de tres veces más ancho que desde la Tierra. Imágenes de Mercurio: NASA. Algunas escenas son ilustraciones hechas con IA. #mercurio #espacio #astronomía"
+    },
+    "pt": {
+      "title": "Em Mercúrio, o Sol pode nascer duas vezes 🌅",
+      "description": "Segundo a NASA, em algumas partes de Mercúrio o Sol da manhã parece nascer por pouco tempo, se pôr e nascer de novo, e em outras o mesmo acontece ao contrário no pôr do sol. Mercúrio gira em torno de si a cada 59 dias terrestres e dá a volta no Sol a cada 88, a uma distância que varia de cerca de 46 a 70 milhões de km (NASA). Por uns quatro dias antes e depois do ponto mais próximo, o movimento orbital supera a rotação, e o Sol parece andar para trás (Space.com). Um ciclo completo de dia e noite dura cerca de 176 dias terrestres. Visto de Mercúrio no ponto mais próximo, o Sol parece mais de três vezes mais largo do que visto da Terra. Imagens de Mercúrio: NASA. Algumas cenas são ilustrações feitas com IA. #mercúrio #espaço #astronomia"
+    },
+    "de": {
+      "title": "Auf dem Merkur kann die Sonne zweimal aufgehen 🌅",
+      "description": "Laut NASA scheint die Morgensonne an manchen Orten auf dem Merkur kurz aufzugehen, unterzugehen und dann erneut aufzugehen; anderswo geschieht dasselbe umgekehrt beim Sonnenuntergang. Der Merkur dreht sich in 59 Erdtagen einmal um sich selbst und umrundet die Sonne in 88, in rund 46 bis 70 Millionen km Abstand (NASA). Etwa vier Tage vor und nach dem sonnennächsten Punkt überholt seine Bahnbewegung seine Drehung, und die Sonne scheint rückwärts zu laufen (Space.com). Ein voller Tag-Nacht-Zyklus dauert rund 176 Erdtage. Vom Merkur aus wirkt die Sonne am nächsten Punkt mehr als dreimal so breit wie von der Erde aus. Merkurbilder: NASA. Einige Szenen sind KI-Illustrationen. #Merkur #Weltraum #Astronomie"
+    },
+    "fr": {
+      "title": "Sur Mercure, le Soleil peut se lever deux fois 🌅",
+      "description": "Selon la NASA, depuis certains endroits de Mercure, le Soleil du matin semble se lever brièvement, se coucher, puis se lever à nouveau ; ailleurs, la même chose se produit à l'envers au coucher. Mercure tourne sur elle-même en 59 jours terrestres et fait le tour du Soleil en 88, à une distance d'environ 46 à 70 millions de km (NASA). Pendant environ quatre jours avant et après son point le plus proche, son mouvement orbital dépasse sa rotation, et le Soleil semble reculer (Space.com). Un cycle complet jour-nuit dure environ 176 jours terrestres. Vu de Mercure au plus près, le Soleil paraît plus de trois fois plus large que depuis la Terre. Images de Mercure : NASA. Certaines scènes sont des illustrations faites par IA. #mercure #espace #astronomie"
+    },
+    "hi": {
+      "title": "बुध ग्रह पर सूरज दो बार उग सकता है 🌅",
+      "description": "NASA के अनुसार, बुध की सतह के कुछ हिस्सों से सुबह का सूरज थोड़ी देर उगता, डूबता और फिर उगता हुआ दिखता है, और कुछ दूसरे हिस्सों में सूर्यास्त के समय यही उलटा होता है। बुध 59 पृथ्वी-दिनों में एक बार अपनी धुरी पर घूमता है और 88 दिनों में सूरज का चक्कर लगाता है; सूरज से इसकी दूरी करीब 4.6 से 7 करोड़ किमी के बीच बदलती है (NASA)। सबसे पास वाले बिंदु से करीब चार दिन पहले और बाद तक इसकी कक्षीय चाल इसके घूमने से आगे निकल जाती है, इसलिए सूरज पीछे चलता दिखता है (Space.com)। दिन-रात का एक पूरा चक्र करीब 176 पृथ्वी-दिनों का है। सबसे पास होने पर बुध से सूरज पृथ्वी के मुकाबले तीन गुने से ज़्यादा चौड़ा दिखता है। बुध की तस्वीरें: NASA। कुछ दृश्य AI चित्र हैं। #बुध #अंतरिक्ष #खगोलविज्ञान"
+    }
+  },
+  "captions": {
+    "ko": [
+      "수성의 어떤 곳에서는 해가 뜨기 시작하다가 다시 내려가고, 그런 다음 또 떠오릅니다.",
+      "이유는 이렇습니다. 수성은 아주 천천히 자전해서 한 바퀴에 지구 시간으로 59일이 걸립니다. 하지만 태양 주위는 어느 행성보다 빠르게 돕니다.",
+      "수성이 도는 길은 달걀처럼 길쭉합니다. 태양에 가장 가까워지면 공전 움직임이 빨라져 자전을 앞지릅니다.",
+      "지구 시간으로 약 8일 동안 해는 하늘을 거꾸로 움직입니다. 새벽에 딱 맞는 자리에 서 있다면, 해가 살짝 고개를 내밀었다가 멈추고, 지평선 아래로 내려간 뒤 다시 떠오르는 모습을 보게 됩니다.",
+      "그 해는 거대해 보일 겁니다. 지구에서 볼 때보다 지름이 세 배도 넘습니다. 또 다른 곳에서는 해가 두 번 지는 것도 볼 수 있습니다.",
+      "그리고 두 번째 해돋이가 지나도, 해가 지려면 지구 시간으로 석 달쯤 더 기다려야 합니다."
+    ],
+    "ja": [
+      "水星のある場所では、太陽が昇りかけて、また沈み、それからもう一度昇ってきます。",
+      "理由はこうです。水星の自転はとてもゆっくりで、1回転に地球の59日かかります。でも太陽の周りは、どの惑星よりも速く回っています。",
+      "水星の通り道は卵のように細長い形です。太陽に最も近づくと、公転の動きが速くなり、自転を追い越します。",
+      "地球の約8日間、太陽は空を逆向きに動きます。夜明けにちょうどいい場所に立てば、太陽が少し顔を出して止まり、地平線の下に沈み、また昇るのが見えるでしょう。",
+      "その太陽は巨大に見えます。幅は地球から見たときの3倍以上。別の場所では、太陽が2回沈むのを見ることもできます。",
+      "そして2回目の日の出のあと、日没までは地球の時間でまだ3か月ほどあります。"
+    ],
+    "es": [
+      "En algunos lugares de Mercurio, el Sol empieza a salir, vuelve a bajar y luego sale otra vez.",
+      "La razón es esta. Mercurio gira muy despacio, una vez cada 59 días terrestres. Pero da la vuelta al Sol más rápido que ningún otro planeta.",
+      "Su camino es alargado, como un huevo. Cuando Mercurio pasa más cerca del Sol, su movimiento orbital se acelera y supera a su rotación.",
+      "Durante unos ocho días terrestres, el Sol retrocede por el cielo. Desde el lugar adecuado, al amanecer, lo verías asomarse, detenerse, volver a ocultarse bajo el horizonte y salir de nuevo.",
+      "Ese Sol se vería enorme, más de tres veces más ancho que desde la Tierra. En otros lugares, podrías verlo ponerse dos veces.",
+      "Y después de ese segundo amanecer, aún faltan unos tres meses terrestres para el ocaso."
+    ],
+    "pt": [
+      "Em alguns lugares de Mercúrio, o Sol começa a nascer, volta a descer e depois nasce de novo.",
+      "O motivo é este. Mercúrio gira muito devagar, uma vez a cada 59 dias terrestres. Mas dá a volta no Sol mais rápido do que qualquer outro planeta.",
+      "O caminho dele é alongado como um ovo. Quando Mercúrio passa mais perto do Sol, seu movimento orbital acelera e supera a rotação.",
+      "Por cerca de oito dias terrestres, o Sol anda para trás no céu. No lugar certo, ao amanhecer, você veria o Sol despontar, parar, voltar para baixo do horizonte e nascer de novo.",
+      "Esse Sol pareceria enorme, mais de três vezes mais largo do que visto da Terra. Em outros lugares, daria para ver o Sol se pôr duas vezes.",
+      "E depois desse segundo nascer do sol, o pôr do sol ainda está a uns três meses terrestres de distância."
+    ],
+    "de": [
+      "An manchen Orten auf dem Merkur beginnt die Sonne aufzugehen, sinkt wieder ab und geht dann noch einmal auf.",
+      "Der Grund: Der Merkur dreht sich sehr langsam, nur einmal in 59 Erdtagen. Aber er umrundet die Sonne schneller als jeder andere Planet.",
+      "Seine Bahn ist gestreckt wie ein Ei. Wenn der Merkur der Sonne am nächsten kommt, wird seine Bahnbewegung schneller und überholt seine Drehung.",
+      "Etwa acht Erdtage lang wandert die Sonne rückwärts über den Himmel. Am richtigen Ort würdest du sie im Morgengrauen hervorlugen, anhalten, wieder unter den Horizont rutschen und erneut aufgehen sehen.",
+      "Diese Sonne sähe riesig aus, mehr als dreimal so breit wie von der Erde aus. An anderen Orten könntest du sie zweimal untergehen sehen.",
+      "Und nach diesem zweiten Sonnenaufgang dauert es noch etwa drei Erdmonate bis zum Sonnenuntergang."
+    ],
+    "fr": [
+      "À certains endroits de Mercure, le Soleil commence à se lever, redescend, puis se lève à nouveau.",
+      "Voici pourquoi. Mercure tourne très lentement sur elle-même, une fois tous les 59 jours terrestres. Mais elle fait le tour du Soleil plus vite que toute autre planète.",
+      "Sa trajectoire est allongée comme un œuf. Quand Mercure passe au plus près du Soleil, son mouvement orbital accélère et dépasse sa rotation.",
+      "Pendant environ huit jours terrestres, le Soleil recule dans le ciel. Au bon endroit, à l'aube, tu le verrais pointer, s'arrêter, repasser sous l'horizon, puis se lever à nouveau.",
+      "Ce Soleil paraîtrait énorme, plus de trois fois plus large que vu de la Terre. Ailleurs, tu pourrais le voir se coucher deux fois.",
+      "Et après ce second lever, il reste encore environ trois mois terrestres avant le coucher du Soleil."
+    ],
+    "hi": [
+      "बुध की कुछ जगहों पर सूरज उगना शुरू करता है, वापस नीचे चला जाता है, और फिर दोबारा उगता है।",
+      "वजह यह है। बुध बहुत धीरे घूमता है, 59 पृथ्वी-दिनों में बस एक बार। पर सूरज का चक्कर वह किसी भी दूसरे ग्रह से तेज़ लगाता है।",
+      "इसका रास्ता अंडे जैसा लंबा है। जब बुध सूरज के सबसे पास पहुँचता है, तो इसकी कक्षीय चाल तेज़ होकर इसके घूमने से आगे निकल जाती है।",
+      "करीब आठ पृथ्वी-दिनों तक सूरज आसमान में उलटा चलता है। भोर में सही जगह से आपको सूरज झाँकता, रुकता, फिर क्षितिज के नीचे खिसकता और दोबारा उगता दिखेगा।",
+      "वह सूरज बहुत बड़ा दिखेगा, पृथ्वी से दिखने वाले सूरज से तीन गुने से भी ज़्यादा चौड़ा। दूसरी जगहों पर उसे दो बार डूबते देखा जा सकता है।",
+      "और उस दूसरे सूर्योदय के बाद भी सूर्यास्त होने में पृथ्वी के करीब तीन महीने बाकी रहते हैं।"
+    ]
+  }
+}

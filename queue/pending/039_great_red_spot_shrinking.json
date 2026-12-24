@@ -1,0 +1,188 @@
+{
+  "author": "claude",
+  "animal_key": "great_red_spot_shrinking",
+  "display": "Jupiter",
+  "single": "Jupiter",
+  "category": "planet",
+  "angle": "changing_over_time",
+  "format": "classic_trivia",
+  "hook_line": "Jupiter's Great Red Spot was once about three Earths wide. Now it's barely wider than one.",
+  "hook": "JUPITER'S RED SPOT WAS 3 EARTHS WIDE",
+  "intro": "Jupiter's Great Red Spot was once about three Earths wide. Now it's barely wider than one.",
+  "facts": [
+    "In 1879, this storm stretched about 39,000 kilometers from end to end. A 2024 study puts it at about 14,000. That's nearly two-thirds gone.",
+    "Its shape is changing too. The long oval is getting rounder, and a NASA team found signs the storm grew taller as it shrank, like clay on a potter's wheel.",
+    "Hubble watched it over 90 days and caught the storm wobbling, squeezing in and out like a bowl of gelatin. Nobody knows why.",
+    "It may also be younger than thought. Astronomers recorded a spot at the same latitude in 1665, but lost sight of it after 1713. The 2024 study says that was probably a different storm."
+  ],
+  "outro": "Will this one disappear too? Hubble scientists expect it to shrink a bit more, then settle into a rounder, more stable shape.",
+  "title_en": "Jupiter's Great Red Spot Is Shrinking 😳",
+  "title_ko": "목성의 대적점이 줄어들고 있다 😳",
+  "description_en": "Jupiter's Great Red Spot was once about three Earths wide and is now just over one Earth wide; there are signs it has also grown taller as it shrank (Simon et al., Astronomical Journal 2018; NASA). It measured about 39,000 km along its longest axis in 1879, a 2024 study put it at about 14,000 km, and it is probably not the 'Permanent Spot' that Cassini recorded in 1665 and that was lost after 1713 (Sánchez-Lavega et al., Geophysical Research Letters 2024; AGU). Hubble images from December 2023 to March 2024 showed its size and shape oscillating over about 90 days, and the cause is unknown. The Hubble team predicts it will keep shrinking before taking on a stable, less elongated shape (NASA 2024). Jupiter images: NASA. Some scenes are AI illustrations. #jupiter #space #astronomy",
+  "description_ko": "목성의 대적점은 한때 지구 세 개쯤의 너비였지만 지금은 지구 하나를 조금 넘습니다. 줄어들면서 키가 커졌다는 징후도 있습니다(Simon 외, Astronomical Journal 2018; NASA). 1879년 가장 긴 쪽이 약 39,000km였고, 2024년 연구는 약 14,000km로 봤습니다. 이 연구는 카시니가 1665년에 기록했고 1713년 이후 관측되지 않은 '영구 반점'이 아마 다른 폭풍이었을 것으로 봅니다(Sánchez-Lavega 외, Geophysical Research Letters 2024). 허블은 2023년 12월~2024년 3월에 크기와 모양이 약 90일 주기로 흔들리는 것을 포착했고, 원인은 알 수 없습니다. 허블 연구진은 더 줄어든 뒤 덜 길쭉하고 안정된 모양이 될 것으로 예상합니다(NASA 2024). 목성 사진: NASA. 일부 장면은 AI 그림입니다. #목성 #우주 #천문학",
+  "comment": "Would Jupiter still be Jupiter without its Red Spot? 🪐",
+  "tags": [
+    "shorts",
+    "space",
+    "jupiter",
+    "great red spot",
+    "storm",
+    "hubble",
+    "planets",
+    "solar system",
+    "astronomy",
+    "science"
+  ],
+  "pexels_keywords": [
+    "storm clouds time lapse",
+    "swirling clouds",
+    "lightning storm",
+    "pottery wheel",
+    "telescope night sky",
+    "red clouds"
+  ],
+  "fact_keywords": [
+    "storm clouds time lapse",
+    "pottery wheel clay",
+    "jelly wobble",
+    "telescope night sky"
+  ],
+  "clips": [
+    [
+      10740623,
+      33638648
+    ],
+    [
+      8063925,
+      8063924
+    ],
+    [
+      9127875,
+      4631931
+    ],
+    [
+      7376348,
+      16829181
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/039_three_earths.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 0,
+      "cut_index": 1,
+      "path": "queue/assets/039_jupiter_globe.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 1,
+      "path": "queue/assets/039_tall_storm.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/039_red_spot_hubble.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/039_1665.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "목성의 대적점이 줄어들고 있다 😳",
+      "description": "목성의 대적점은 한때 지구 세 개쯤의 너비였지만 지금은 지구 하나를 조금 넘습니다. 줄어들면서 키가 커졌다는 징후도 있습니다(Simon 외, Astronomical Journal 2018; NASA). 1879년 가장 긴 쪽이 약 39,000km였고, 2024년 연구는 약 14,000km로 봤습니다. 이 연구는 카시니가 1665년에 기록했고 1713년 이후 관측되지 않은 '영구 반점'이 아마 다른 폭풍이었을 것으로 봅니다(Sánchez-Lavega 외, Geophysical Research Letters 2024). 허블은 2023년 12월~2024년 3월에 크기와 모양이 약 90일 주기로 흔들리는 것을 포착했고, 원인은 알 수 없습니다. 허블 연구진은 더 줄어든 뒤 덜 길쭉하고 안정된 모양이 될 것으로 예상합니다(NASA 2024). 목성 사진: NASA. 일부 장면은 AI 그림입니다. #목성 #우주 #천문학"
+    },
+    "ja": {
+      "title": "木星の大赤斑が縮んでいる 😳",
+      "description": "木星の大赤斑はかつて地球約3個分の幅がありましたが、今は1個分を少し超える程度です。縮みながら背が高くなった兆候もあります(Simon ほか, Astronomical Journal 2018; NASA)。1879年には長い方向で約39,000km、2024年の研究では約14,000kmとされました。同じ研究は、カッシーニが1665年に記録し1713年以降に見失われた「永久斑点」は、おそらく別の嵐だったとしています(Sánchez-Lavega ほか, Geophysical Research Letters 2024)。ハッブルは2023年12月〜2024年3月に、大きさと形が約90日周期で揺れる様子を捉えましたが、原因は不明です。ハッブルのチームは、さらに縮んだあと、より丸く安定した形になると予想しています(NASA 2024)。木星の画像: NASA。一部の場面はAIイラストです。#木星 #宇宙 #天文学"
+    },
+    "es": {
+      "title": "La Gran Mancha Roja de Júpiter se está encogiendo 😳",
+      "description": "La Gran Mancha Roja de Júpiter llegó a medir unas tres Tierras de ancho y hoy mide poco más de una; hay indicios de que también creció en altura al encogerse (Simon et al., Astronomical Journal 2018; NASA). En 1879 medía unos 39.000 km en su eje más largo, y un estudio de 2024 la situó en unos 14.000 km. Según ese trabajo, probablemente no es la «Mancha Permanente» que Cassini registró en 1665 y que se perdió de vista después de 1713 (Sánchez-Lavega et al., Geophysical Research Letters 2024). Entre diciembre de 2023 y marzo de 2024, el Hubble vio oscilar su tamaño y su forma en un ciclo de unos 90 días, por causas desconocidas. El equipo del Hubble prevé que seguirá encogiéndose y luego tomará una forma más redondeada y estable (NASA 2024). Imágenes de Júpiter: NASA. Algunas escenas son ilustraciones hechas con IA. #júpiter #espacio #astronomía"
+    },
+    "pt": {
+      "title": "A Grande Mancha Vermelha de Júpiter está encolhendo 😳",
+      "description": "A Grande Mancha Vermelha de Júpiter já teve a largura de cerca de três Terras e hoje tem pouco mais de uma; há sinais de que ela também ficou mais alta ao encolher (Simon et al., Astronomical Journal 2018; NASA). Em 1879, media cerca de 39.000 km no eixo mais longo, e um estudo de 2024 chegou a cerca de 14.000 km. Segundo esse trabalho, ela provavelmente não é a \"Mancha Permanente\" que Cassini registrou em 1665 e que sumiu de vista depois de 1713 (Sánchez-Lavega et al., Geophysical Research Letters 2024). Entre dezembro de 2023 e março de 2024, o Hubble viu seu tamanho e sua forma oscilarem em um ciclo de cerca de 90 dias, por causa desconhecida. A equipe do Hubble prevê que ela vai encolher mais e depois ganhar uma forma mais arredondada e estável (NASA 2024). Imagens de Júpiter: NASA. Algumas cenas são ilustrações feitas com IA. #júpiter #espaço #astronomia"
+    },
+    "de": {
+      "title": "Jupiters Großer Roter Fleck schrumpft 😳",
+      "description": "Jupiters Großer Roter Fleck war einst etwa drei Erden breit und ist heute nur wenig breiter als eine; es gibt Hinweise, dass er beim Schrumpfen auch höher wurde (Simon et al., Astronomical Journal 2018; NASA). 1879 maß er an der längsten Achse rund 39.000 km, eine Studie von 2024 kam auf rund 14.000 km. Laut dieser Studie ist er wahrscheinlich nicht der „Permanente Fleck“, den Cassini 1665 beschrieb und den man nach 1713 aus den Augen verlor (Sánchez-Lavega et al., Geophysical Research Letters 2024). Von Dezember 2023 bis März 2024 sah Hubble Größe und Form über rund 90 Tage schwanken; die Ursache ist unbekannt. Das Hubble-Team erwartet, dass er weiter schrumpft und dann eine rundere, stabilere Form annimmt (NASA 2024). Jupiterbilder: NASA. Einige Szenen sind KI-Illustrationen. #Jupiter #Weltraum #Astronomie"
+    },
+    "fr": {
+      "title": "La Grande Tache rouge de Jupiter rétrécit 😳",
+      "description": "La Grande Tache rouge de Jupiter mesurait autrefois environ trois Terres de large ; elle en fait aujourd'hui à peine plus d'une. Des indices montrent qu'elle a aussi gagné en hauteur en rétrécissant (Simon et al., Astronomical Journal 2018 ; NASA). En 1879, elle s'étendait sur environ 39 000 km dans sa plus grande longueur ; une étude de 2024 l'estime à environ 14 000 km. Selon cette étude, ce n'est probablement pas la « Tache permanente » notée par Cassini en 1665 et perdue de vue après 1713 (Sánchez-Lavega et al., Geophysical Research Letters 2024). De décembre 2023 à mars 2024, Hubble a vu sa taille et sa forme osciller selon un cycle d'environ 90 jours, sans cause connue. L'équipe de Hubble prévoit qu'elle rétrécira encore avant de prendre une forme plus ronde et plus stable (NASA 2024). Images de Jupiter : NASA. Certaines scènes sont des illustrations faites par IA. #jupiter #espace #astronomie"
+    },
+    "hi": {
+      "title": "बृहस्पति का ग्रेट रेड स्पॉट सिकुड़ रहा है 😳",
+      "description": "बृहस्पति का ग्रेट रेड स्पॉट कभी करीब तीन पृथ्वियों जितना चौड़ा था, अब एक पृथ्वी से थोड़ा ही ज़्यादा चौड़ा है। संकेत हैं कि सिकुड़ते हुए इसकी ऊँचाई भी बढ़ी (Simon et al., Astronomical Journal 2018; NASA)। 1879 में इसकी सबसे ज़्यादा लंबाई करीब 39,000 किमी थी, और 2024 के एक शोध ने इसे करीब 14,000 किमी आँका। इस शोध के अनुसार यह शायद वह 'परमानेंट स्पॉट' नहीं है जिसे कैसिनी ने 1665 में दर्ज किया था और जो 1713 के बाद ओझल हो गया (Sánchez-Lavega et al., Geophysical Research Letters 2024)। दिसंबर 2023 से मार्च 2024 तक हबल ने इसके आकार और आकृति दोनों में करीब 90 दिन के चक्र में बदलाव देखे, जिसका कारण अज्ञात है। हबल टीम का अनुमान है कि यह और सिकुड़कर ज़्यादा गोल और स्थिर आकृति ले लेगा (NASA 2024)। बृहस्पति की तस्वीरें: NASA। कुछ दृश्य AI चित्र हैं। #बृहस्पति #अंतरिक्ष #खगोलविज्ञान"
+    }
+  },
+  "captions": {
+    "ko": [
+      "목성의 대적점은 한때 지구 세 개쯤의 너비였습니다. 지금은 지구 하나보다 겨우 조금 넓습니다.",
+      "1879년 이 폭풍은 끝에서 끝까지 약 39,000킬로미터였습니다. 2024년 연구에서는 약 14,000킬로미터. 거의 3분의 2가 사라진 셈입니다.",
+      "모양도 바뀌고 있습니다. 길쭉하던 타원이 점점 둥글어지고, NASA 연구진은 폭풍이 물레 위의 점토처럼 줄어들면서 키가 커졌다는 징후를 찾았습니다.",
+      "그 뒤 허블이 90일 동안 지켜보다가 폭풍 전체가 젤리처럼 움츠렸다 부풀었다 흔들리는 모습을 포착했습니다. 이유는 아무도 모릅니다.",
+      "생각보다 젊은 폭풍일 수도 있습니다. 천문학자들은 1665년 같은 위도에서 반점을 기록했지만, 1713년 이후에는 보지 못했습니다. 2024년 연구는 그것이 아마 다른 폭풍이었을 거라고 말합니다.",
+      "그럼 이 폭풍도 사라질까요? 허블 연구진은 조금 더 줄어든 뒤, 더 둥글고 안정된 모양이 될 것으로 예상합니다."
+    ],
+    "ja": [
+      "木星の大赤斑は、かつて地球およそ3個分の幅がありました。今は1個分をわずかに超えるだけです。",
+      "1879年、この嵐は端から端まで約39,000キロメートル。2024年の研究では約14,000キロメートルです。3分の2近くが消えたことになります。",
+      "形も変わっています。細長い楕円は丸くなりつつあり、NASAのチームは、ろくろの上の粘土のように、縮みながら背が高くなった兆候を見つけました。",
+      "その後ハッブルが90日間にわたって観測すると、嵐全体がゼリーのように縮んだり膨らんだりして揺れていました。理由は誰にも分かりません。",
+      "思われていたより若い嵐かもしれません。1665年に同じ緯度で斑点が記録されましたが、1713年以降は見失われました。2024年の研究は、それはおそらく別の嵐だったとしています。",
+      "では、この嵐も消えるのでしょうか？ ハッブルの研究者は、もう少し縮んだあと、より丸く安定した形になると予想しています。"
+    ],
+    "es": [
+      "La Gran Mancha Roja de Júpiter llegó a medir unas tres Tierras de ancho. Ahora apenas supera una.",
+      "En 1879, esta tormenta medía unos 39.000 kilómetros de punta a punta. Un estudio de 2024 la sitúa en unos 14.000. Ha perdido casi dos tercios.",
+      "Su forma también cambia. El óvalo alargado se está redondeando, y un equipo de la NASA halló indicios de que ganó altura al encogerse, como la arcilla en un torno.",
+      "Después, el Hubble la observó durante 90 días y captó toda la tormenta temblando, encogiéndose y ensanchándose como un tazón de gelatina. Nadie sabe por qué.",
+      "También podría ser más joven de lo que se pensaba. En 1665 se registró una mancha en esa misma latitud, pero se perdió de vista después de 1713. El estudio de 2024 dice que probablemente era otra tormenta.",
+      "¿Desaparecerá también esta? El equipo del Hubble espera que se encoja un poco más y luego adopte una forma más redondeada y estable."
+    ],
+    "pt": [
+      "A Grande Mancha Vermelha de Júpiter já teve a largura de umas três Terras. Agora mal passa de uma.",
+      "Em 1879, essa tempestade media cerca de 39.000 quilômetros de ponta a ponta. Um estudo de 2024 aponta cerca de 14.000. Quase dois terços sumiram.",
+      "A forma também está mudando. O oval comprido está ficando mais redondo, e uma equipe da NASA achou sinais de que a tempestade ficou mais alta ao encolher, como argila no torno.",
+      "Depois, o Hubble a observou por 90 dias e flagrou a tempestade inteira balançando, encolhendo e alargando como uma tigela de gelatina. Ninguém sabe por quê.",
+      "Ela também pode ser mais jovem do que se pensava. Em 1665, foi registrada uma mancha na mesma latitude, mas ela sumiu de vista depois de 1713. O estudo de 2024 diz que provavelmente era outra tempestade.",
+      "Será que esta também vai sumir? A equipe do Hubble espera que ela encolha mais um pouco e depois assuma uma forma mais arredondada e estável."
+    ],
+    "de": [
+      "Jupiters Großer Roter Fleck war einmal etwa drei Erden breit. Heute ist er kaum breiter als eine.",
+      "1879 maß dieser Sturm von einem Ende zum anderen rund 39.000 Kilometer. Eine Studie von 2024 kommt auf rund 14.000. Fast zwei Drittel sind weg.",
+      "Auch seine Form ändert sich. Das lange Oval wird runder, und ein NASA-Team fand Hinweise, dass der Sturm beim Schrumpfen höher wurde, wie Ton auf einer Töpferscheibe.",
+      "Dann beobachtete Hubble ihn 90 Tage lang und ertappte den ganzen Sturm beim Wabbeln: Er zog sich zusammen und dehnte sich aus wie eine Schüssel Wackelpudding. Niemand weiß, warum.",
+      "Vielleicht ist er auch jünger als gedacht. 1665 wurde auf derselben Breite ein Fleck beschrieben, nach 1713 verlor man ihn aus den Augen. Laut der Studie von 2024 war das wahrscheinlich ein anderer Sturm.",
+      "Verschwindet dieser hier auch? Das Hubble-Team erwartet, dass er noch etwas schrumpft und dann eine rundere, stabilere Form annimmt."
+    ],
+    "fr": [
+      "La Grande Tache rouge de Jupiter mesurait autrefois environ trois Terres de large. Aujourd'hui, elle en dépasse à peine une.",
+      "En 1879, cette tempête s'étendait sur environ 39 000 kilomètres d'un bout à l'autre. Une étude de 2024 l'estime à environ 14 000. Près des deux tiers ont disparu.",
+      "Sa forme change aussi. Le long ovale s'arrondit, et une équipe de la NASA a trouvé des signes que la tempête a gagné en hauteur en rétrécissant, comme l'argile sur un tour de potier.",
+      "Puis Hubble l'a observée pendant 90 jours et a surpris toute la tempête en train de trembler, se resserrant et s'élargissant comme un bol de gelée. Personne ne sait pourquoi.",
+      "Elle est peut-être aussi plus jeune qu'on le pensait. Une tache a été notée à la même latitude en 1665, puis perdue de vue après 1713. Selon l'étude de 2024, c'était probablement une autre tempête.",
+      "Celle-ci va-t-elle disparaître aussi ? L'équipe de Hubble s'attend à ce qu'elle rétrécisse encore un peu, puis prenne une forme plus ronde et plus stable."
+    ],
+    "hi": [
+      "बृहस्पति का ग्रेट रेड स्पॉट कभी करीब तीन पृथ्वियों जितना चौड़ा था। अब यह एक पृथ्वी से बस ज़रा-सा ज़्यादा चौड़ा है।",
+      "1879 में यह तूफ़ान एक सिरे से दूसरे सिरे तक करीब 39,000 किलोमीटर का था। 2024 के एक शोध में यह करीब 14,000 निकला। यानी लगभग दो-तिहाई गायब।",
+      "इसकी शक्ल भी बदल रही है। इसका लंबा अंडाकार रूप गोल होता जा रहा है, और NASA की एक टीम को संकेत मिले कि सिकुड़ते हुए तूफ़ान ऊँचा हुआ, जैसे कुम्हार के चाक पर मिट्टी।",
+      "फिर हबल ने 90 दिन तक इस पर नज़र रखी और पाया कि पूरा तूफ़ान जेली के कटोरे की तरह डोल रहा था, कभी सिकुड़ता, कभी फैलता। क्यों, कोई नहीं जानता।",
+      "इसकी उम्र भी अनुमान से कम हो सकती है। 1665 में उसी अक्षांश पर एक धब्बा दर्ज हुआ था, पर 1713 के बाद वह ओझल हो गया। 2024 का शोध कहता है कि वह शायद कोई दूसरा तूफ़ान था।",
+      "तो क्या यह भी गायब हो जाएगा? हबल टीम का अनुमान है कि यह थोड़ा और सिकुड़ेगा, फिर ज़्यादा गोल और स्थिर आकृति ले लेगा।"
+    ]
+  }
+}

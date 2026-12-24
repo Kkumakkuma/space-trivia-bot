@@ -1,0 +1,182 @@
+{
+  "author": "claude",
+  "animal_key": "moon_dinosaur_volcanoes",
+  "display": "Moon",
+  "single": "Moon",
+  "category": "moon",
+  "angle": "recent_discovery",
+  "format": "classic_trivia",
+  "hook_line": "When dinosaurs walked the Earth, volcanoes may still have been erupting on the Moon.",
+  "hook": "DINOSAUR-ERA VOLCANOES ON THE MOON?",
+  "intro": "When dinosaurs walked the Earth, volcanoes may still have been erupting on the Moon.",
+  "facts": [
+    "The clue is three tiny glass beads. In 2020, China's Chang'e-5 mission brought back soil from the Moon, and scientists sorted through about 3,000 beads from it.",
+    "Most were made by meteorite impacts, which can melt rock into glass. But the chemistry of three beads pointed to something else: a volcano.",
+    "Those three turned out to be only about 120 million years old. On Earth, that was the Cretaceous, in the age of dinosaurs.",
+    "That's a real puzzle. The youngest lava rocks ever brought back from the Moon are about two billion years old. So what could have melted rock so much later? One idea is heat from radioactive elements."
+  ],
+  "outro": "Three beads aren't final proof, and scientists want more evidence. But some dinosaurs may have lived under a Moon that was still erupting.",
+  "title_en": "The Moon May Have Erupted While Dinosaurs Lived 🌋",
+  "title_ko": "공룡이 살던 때 달에서 화산이 터졌을지도 모른다 🌋",
+  "description_en": "Scientists led by the Chinese Academy of Sciences examined about 3,000 glass beads in soil returned by Chang'e-5 in 2020. Based on texture, chemistry and sulfur isotopes, they identified three as volcanic and dated them to about 123 million years ago, give or take 15 million (Wang et al., Science 2024). Most lunar glass beads come from impacts, and other researchers say more evidence is needed to confirm these three are volcanic (Physics Today, November 2024). The youngest lunar lava rocks dated in the lab are about 2 billion years old, also from Chang'e-5. What could have melted rock so late is unknown; heat from radioactive elements is one proposed answer. Some scenes are AI illustrations. #moon #dinosaurs #space",
+  "description_ko": "중국과학원이 이끈 연구진은 2020년 창어 5호가 가져온 흙에서 유리구슬 약 3,000개를 조사했습니다. 조직, 화학 성분, 황 동위원소를 근거로 3개를 화산 기원으로 판단했고, 나이는 약 1억 2,300만 년(오차 1,500만 년)으로 나왔습니다(Wang 외, Science 2024). 달의 유리구슬은 대부분 충돌로 생기며, 다른 연구자들은 이 3개가 화산에서 나왔는지 확인하려면 증거가 더 필요하다고 말합니다(Physics Today 2024년 11월). 실험실에서 나이를 잰 가장 젊은 달 용암 암석은 약 20억 년 된 것으로, 역시 창어 5호 시료입니다. 그렇게 늦은 시기에 무엇이 암석을 녹였는지는 알 수 없으며, 방사성 원소의 열이 한 가지 가설입니다. 일부 장면은 AI 그림입니다. #달 #공룡 #우주",
+  "comment": "Dinosaurs under an erupting Moon: do you buy it? 🦖🌋",
+  "tags": [
+    "shorts",
+    "space",
+    "moon",
+    "volcano",
+    "dinosaurs",
+    "change 5",
+    "cretaceous",
+    "lunar",
+    "astronomy",
+    "science"
+  ],
+  "pexels_keywords": [
+    "lava eruption",
+    "full moon",
+    "volcano night",
+    "glass beads",
+    "moon surface",
+    "jungle mist"
+  ],
+  "fact_keywords": [
+    "moon surface close up",
+    "volcano eruption lava",
+    "misty jungle",
+    "lava flow"
+  ],
+  "clips": [
+    [
+      41167696,
+      36961921
+    ],
+    [
+      39904534,
+      40375656
+    ],
+    [
+      35835269,
+      40837594
+    ],
+    [
+      41528833,
+      18202294
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/042_dino_moon.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 0,
+      "cut_index": 1,
+      "path": "queue/assets/042_beads.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 1,
+      "cut_index": 2,
+      "path": "queue/assets/042_moon_fountain.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/042_lava_plain.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "공룡이 살던 때 달에서 화산이 터졌을지도 모른다 🌋",
+      "description": "중국과학원이 이끈 연구진은 2020년 창어 5호가 가져온 흙에서 유리구슬 약 3,000개를 조사했습니다. 조직, 화학 성분, 황 동위원소를 근거로 3개를 화산 기원으로 판단했고, 나이는 약 1억 2,300만 년(오차 1,500만 년)으로 나왔습니다(Wang 외, Science 2024). 달의 유리구슬은 대부분 충돌로 생기며, 다른 연구자들은 이 3개가 화산에서 나왔는지 확인하려면 증거가 더 필요하다고 말합니다(Physics Today 2024년 11월). 실험실에서 나이를 잰 가장 젊은 달 용암 암석은 약 20억 년 된 것으로, 역시 창어 5호 시료입니다. 그렇게 늦은 시기에 무엇이 암석을 녹였는지는 알 수 없으며, 방사성 원소의 열이 한 가지 가설입니다. 일부 장면은 AI 그림입니다. #달 #공룡 #우주"
+    },
+    "ja": {
+      "title": "恐竜の時代、月で噴火があったかもしれない 🌋",
+      "description": "中国科学院が率いるチームは、2020年に嫦娥5号が持ち帰った土に含まれるガラスビーズ約3,000個を調べました。組織、化学組成、硫黄同位体から3個を火山起源と判断し、年代は約1億2300万年前(誤差1500万年)でした(Wang ほか, Science 2024)。月のガラスビーズの多くは衝突でできるため、この3個が火山由来と確認するにはさらに証拠が必要だとする研究者もいます(Physics Today 2024年11月)。実験室で年代が測られた最も若い月の溶岩は約20億年前のもので、これも嫦娥5号の試料です。それほど遅い時期に何が岩を溶かしたのかは不明で、放射性元素の熱が一つの説です。一部の場面はAIイラストです。#月 #恐竜 #宇宙"
+    },
+    "es": {
+      "title": "La Luna quizá tuvo erupciones cuando vivían los dinosaurios 🌋",
+      "description": "Un equipo dirigido por la Academia China de Ciencias examinó unas 3.000 perlas de vidrio del suelo que trajo la Chang'e-5 en 2020. Por su textura, su química y sus isótopos de azufre, identificó tres como volcánicas y las dató en unos 123 millones de años, con un margen de 15 millones (Wang et al., Science 2024). La mayoría de las perlas lunares se forma en impactos, y hay especialistas que piden más pruebas para confirmar que estas tres son volcánicas (Physics Today, noviembre de 2024). Las rocas de lava lunares más jóvenes datadas en laboratorio tienen unos 2.000 millones de años, también de la Chang'e-5. No se sabe qué pudo fundir roca tan tarde; el calor de elementos radiactivos es una de las respuestas propuestas. Algunas escenas son ilustraciones hechas con IA. #luna #dinosaurios #espacio"
+    },
+    "pt": {
+      "title": "A Lua pode ter tido erupções na época dos dinossauros 🌋",
+      "description": "Uma equipe liderada pela Academia Chinesa de Ciências examinou cerca de 3.000 contas de vidro do solo trazido pela Chang'e-5 em 2020. Pela textura, pela química e pelos isótopos de enxofre, identificou três como vulcânicas e as datou em cerca de 123 milhões de anos, com margem de 15 milhões (Wang et al., Science 2024). A maioria das contas de vidro lunares vem de impactos, e há especialistas que pedem mais evidências para confirmar que essas três são vulcânicas (Physics Today, novembro de 2024). As rochas de lava lunares mais jovens datadas em laboratório têm cerca de 2 bilhões de anos, também da Chang'e-5. Não se sabe o que teria derretido rocha tão tarde; o calor de elementos radioativos é uma das respostas propostas. Algumas cenas são ilustrações feitas com IA. #lua #dinossauros #espaço"
+    },
+    "de": {
+      "title": "Vielleicht brachen auf dem Mond Vulkane aus, als Dinosaurier lebten 🌋",
+      "description": "Ein Team unter Leitung der Chinesischen Akademie der Wissenschaften untersuchte rund 3.000 Glasperlen aus dem Boden, den Chang'e-5 im Jahr 2020 zurückbrachte. Anhand von Struktur, Chemie und Schwefelisotopen stufte es drei als vulkanisch ein und datierte sie auf rund 123 Millionen Jahre, plus/minus 15 Millionen (Wang et al., Science 2024). Die meisten Glasperlen auf dem Mond entstehen durch Einschläge, und andere Fachleute fordern mehr Belege dafür, dass diese drei vulkanisch sind (Physics Today, November 2024). Die jüngsten im Labor datierten Lavagesteine des Mondes sind rund 2 Milliarden Jahre alt und stammen ebenfalls von Chang'e-5. Was so spät noch Gestein geschmolzen haben könnte, ist unbekannt; Wärme aus radioaktiven Elementen ist ein Erklärungsansatz. Einige Szenen sind KI-Illustrationen. #Mond #Dinosaurier #Weltraum"
+    },
+    "fr": {
+      "title": "La Lune était peut-être en éruption au temps des dinosaures 🌋",
+      "description": "Une équipe menée par l'Académie chinoise des sciences a examiné environ 3 000 billes de verre du sol rapporté par Chang'e-5 en 2020. D'après leur texture, leur chimie et leurs isotopes du soufre, elle en a identifié trois comme volcaniques et les a datées d'environ 123 millions d'années, à 15 millions près (Wang et al., Science 2024). La plupart des billes de verre lunaires viennent d'impacts, et d'autres spécialistes demandent plus de preuves pour confirmer que ces trois-là sont volcaniques (Physics Today, novembre 2024). Les plus jeunes laves lunaires datées en laboratoire ont environ 2 milliards d'années et viennent aussi de Chang'e-5. On ignore ce qui aurait pu faire fondre de la roche si tard ; la chaleur d'éléments radioactifs est une des réponses proposées. Certaines scènes sont des illustrations faites par IA. #lune #dinosaures #espace"
+    },
+    "hi": {
+      "title": "जब डायनासोर थे, तब शायद चाँद पर ज्वालामुखी फट रहे थे 🌋",
+      "description": "चीनी विज्ञान अकादमी के नेतृत्व वाली टीम ने 2020 में चांग'ए-5 द्वारा लाई गई मिट्टी में मौजूद काँच के करीब 3,000 मोतियों की जाँच की। बनावट, रासायनिक संरचना और गंधक के आइसोटोप के आधार पर तीन को ज्वालामुखीय माना गया और उनकी उम्र करीब 12.3 करोड़ साल निकली, 1.5 करोड़ साल की घट-बढ़ के साथ (Wang et al., Science 2024)। चाँद के ज़्यादातर काँच के मोती टक्करों से बनते हैं, और अन्य शोधकर्ताओं का कहना है कि इन तीनों के ज्वालामुखीय होने की पुष्टि के लिए और सबूत चाहिए (Physics Today, नवंबर 2024)। प्रयोगशाला में जिन लावा चट्टानों की उम्र तय हुई है, उनमें चाँद की सबसे नई करीब 2 अरब साल पुरानी हैं, और वे भी चांग'ए-5 की हैं। इतने बाद में चट्टान किस चीज़ से पिघली होगी, यह पता नहीं; रेडियोधर्मी तत्वों की गर्मी एक संभावित जवाब है। कुछ दृश्य AI चित्र हैं। #चाँद #डायनासोर #अंतरिक्ष"
+    }
+  },
+  "captions": {
+    "ko": [
+      "공룡이 지구를 걷던 시절, 달에서는 아직 화산이 폭발하고 있었을지도 모릅니다.",
+      "단서는 아주 작은 유리구슬 세 개입니다. 2020년 중국의 창어 5호가 달의 흙을 가져왔고, 과학자들은 거기서 나온 구슬 약 3,000개를 살폈습니다.",
+      "대부분은 운석 충돌로 생긴 것이었습니다. 충돌은 암석을 녹여 유리로 만들 수 있습니다. 하지만 구슬 세 개는 화학 성분이 다른 것을 가리켰습니다. 바로 화산입니다.",
+      "그 세 개의 나이는 약 1억 2천만 년밖에 되지 않았습니다. 지구로 치면 공룡 시대인 백악기입니다.",
+      "정말 수수께끼입니다. 달에서 가져온 용암 암석 중 가장 젊은 것도 약 20억 년 됐습니다. 그럼 훨씬 뒤에 무엇이 암석을 녹였을까요? 방사성 원소의 열이라는 설명이 있습니다.",
+      "구슬 세 개가 최종 증거는 아니며, 과학자들은 증거를 더 원합니다. 하지만 어떤 공룡은 아직 화산이 터지는 달 아래에서 살았을지도 모릅니다."
+    ],
+    "ja": [
+      "恐竜が地球を歩いていたころ、月ではまだ火山が噴火していたかもしれません。",
+      "手がかりは3つの小さなガラスビーズです。2020年、中国の嫦娥5号が月の土を持ち帰り、科学者はそこに含まれる約3,000個のビーズを調べました。",
+      "ほとんどは隕石の衝突でできたものでした。衝突の熱で岩が溶けてガラスになることがあります。しかし3個のビーズの化学組成は、別のもの、火山を指していました。",
+      "その3個は、わずか約1億2000万年前のものでした。地球では恐竜の時代、白亜紀です。",
+      "これは大きな謎です。月から持ち帰られた最も若い溶岩でも約20億年前のもの。では、ずっと後になって何が岩を溶かしたのでしょう？ 放射性元素の熱という説があります。",
+      "ビーズ3個は決定的な証拠ではなく、科学者はさらに証拠を求めています。でも、まだ噴火している月の下で生きた恐竜がいたのかもしれません。"
+    ],
+    "es": [
+      "Cuando los dinosaurios caminaban por la Tierra, quizá todavía había volcanes en erupción en la Luna.",
+      "La pista son tres diminutas perlas de vidrio. En 2020, la misión china Chang'e-5 trajo suelo de la Luna, y el equipo científico revisó unas 3.000 perlas que contenía.",
+      "La mayoría se formó por impactos de meteoritos, que pueden fundir la roca y convertirla en vidrio. Pero la química de tres perlas apuntaba a otra cosa: un volcán.",
+      "Esas tres resultaron tener solo unos 120 millones de años. En la Tierra era el Cretácico, en plena era de los dinosaurios.",
+      "Es todo un enigma. Las rocas de lava más jóvenes traídas de la Luna tienen unos dos mil millones de años. ¿Qué pudo fundir roca tanto tiempo después? Una idea es el calor de elementos radiactivos.",
+      "Tres perlas no son la prueba definitiva, y hacen falta más evidencias. Pero quizá algunos dinosaurios vivieron bajo una Luna que aún tenía erupciones."
+    ],
+    "pt": [
+      "Quando os dinossauros andavam pela Terra, talvez ainda houvesse vulcões em erupção na Lua.",
+      "A pista são três minúsculas contas de vidro. Em 2020, a missão chinesa Chang'e-5 trouxe solo da Lua, e a equipe científica analisou cerca de 3.000 contas que havia nele.",
+      "A maioria foi feita por impactos de meteoritos, que podem derreter rocha e transformá-la em vidro. Mas a química de três contas apontava para outra coisa: um vulcão.",
+      "Essas três tinham só cerca de 120 milhões de anos. Na Terra, era o Cretáceo, na era dos dinossauros.",
+      "É um verdadeiro enigma. As rochas de lava mais jovens já trazidas da Lua têm cerca de dois bilhões de anos. Então o que teria derretido rocha tanto tempo depois? Uma ideia é o calor de elementos radioativos.",
+      "Três contas não são a prova final, e ainda são necessárias mais evidências. Mas alguns dinossauros podem ter vivido sob uma Lua que ainda entrava em erupção."
+    ],
+    "de": [
+      "Als Dinosaurier über die Erde liefen, brachen auf dem Mond vielleicht noch Vulkane aus.",
+      "Der Hinweis sind drei winzige Glasperlen. 2020 brachte Chinas Mission Chang'e-5 Boden vom Mond zurück, und das Forschungsteam sichtete rund 3.000 Perlen daraus.",
+      "Die meisten entstanden durch Meteoriteneinschläge, die Gestein zu Glas schmelzen können. Aber die Chemie von drei Perlen deutete auf etwas anderes hin: einen Vulkan.",
+      "Diese drei waren nur rund 120 Millionen Jahre alt. Auf der Erde war das die Kreidezeit, mitten im Zeitalter der Dinosaurier.",
+      "Das ist ein echtes Rätsel. Die jüngsten Lavagesteine, die je vom Mond zurückgebracht wurden, sind rund zwei Milliarden Jahre alt. Was könnte so viel später Gestein geschmolzen haben? Eine Idee ist Wärme aus radioaktiven Elementen.",
+      "Drei Perlen sind kein endgültiger Beweis, und es braucht weitere Belege. Aber manche Dinosaurier lebten vielleicht unter einem Mond, auf dem noch Vulkane ausbrachen."
+    ],
+    "fr": [
+      "Quand les dinosaures marchaient sur Terre, des volcans étaient peut-être encore en éruption sur la Lune.",
+      "L'indice, ce sont trois minuscules billes de verre. En 2020, la mission chinoise Chang'e-5 a rapporté du sol lunaire, et l'équipe scientifique y a trié environ 3 000 billes.",
+      "La plupart sont nées d'impacts de météorites, qui peuvent faire fondre la roche et la transformer en verre. Mais la chimie de trois billes désignait autre chose : un volcan.",
+      "Ces trois-là n'avaient qu'environ 120 millions d'années. Sur Terre, c'était le Crétacé, au temps des dinosaures.",
+      "C'est une vraie énigme. Les plus jeunes laves jamais rapportées de la Lune ont environ deux milliards d'années. Alors, qu'est-ce qui a pu faire fondre de la roche si longtemps après ? Une idée : la chaleur d'éléments radioactifs.",
+      "Trois billes ne sont pas une preuve définitive, et il en faut davantage. Mais certains dinosaures ont peut-être vécu sous une Lune encore en éruption."
+    ],
+    "hi": [
+      "जब डायनासोर धरती पर चलते थे, शायद तब भी चाँद पर ज्वालामुखी फट रहे थे।",
+      "सुराग हैं काँच के तीन नन्हे मोती। 2020 में चीन का चांग'ए-5 मिशन चाँद से मिट्टी लाया, और वैज्ञानिकों ने उसमें से करीब 3,000 मोती छाँटे।",
+      "ज़्यादातर उल्कापिंडों की टक्कर से बने थे, जो चट्टान को पिघलाकर काँच बना सकती है। पर तीन मोतियों की रासायनिक संरचना कुछ और बता रही थी: ज्वालामुखी।",
+      "वे तीनों बस करीब 12 करोड़ साल पुराने निकले। धरती पर वह क्रिटेशियस काल था, यानी डायनासोरों का युग।",
+      "यह सचमुच एक पहेली है। चाँद से लाई गई सबसे नई लावा चट्टानें करीब दो अरब साल पुरानी हैं। तो इतने समय बाद चट्टान किस चीज़ ने पिघलाई होगी? एक विचार है रेडियोधर्मी तत्वों की गर्मी।",
+      "तीन मोती अंतिम सबूत नहीं हैं, और वैज्ञानिक और सबूत चाहते हैं। पर हो सकता है कुछ डायनासोर ऐसे चाँद के नीचे रहे हों जिस पर तब भी ज्वालामुखी फट रहे थे।"
+    ]
+  }
+}

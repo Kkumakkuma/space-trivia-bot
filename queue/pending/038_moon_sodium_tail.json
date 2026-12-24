@@ -1,0 +1,183 @@
+{
+  "author": "claude",
+  "animal_key": "moon_sodium_tail",
+  "display": "Moon",
+  "single": "Moon",
+  "category": "moon",
+  "angle": "hidden_feature",
+  "format": "classic_trivia",
+  "hook_line": "The Moon has a tail like a comet's, and Earth passes through it about once a month.",
+  "hook": "THE MOON HAS A TAIL",
+  "intro": "The Moon has a tail like a comet's, and Earth passes through it about once a month.",
+  "facts": [
+    "The tail is made of sodium atoms. Tiny space rocks keep hitting the Moon, and sunlight beats down on it too. Both knock sodium loose, and some atoms escape into space.",
+    "Then sunlight pushes those atoms away from the Sun, stretching them into a stream hundreds of thousands of kilometers long.",
+    "Around new moon, the Moon sits between us and the Sun, so the tail streams right past Earth. Our gravity focuses some of it into a beam behind the planet.",
+    "Special cameras see that beam as a faint spot in the night sky. It's about five times as wide as the full Moon, but fifty times dimmer than your eyes can see."
+  ],
+  "outro": "Even when you can't see the Moon at all, a bit of it is still glowing in the dark.",
+  "title_en": "The Moon Has a Tail, and Earth Flies Through It 🌙",
+  "title_ko": "달에는 꼬리가 있고, 지구가 그 속을 지난다 🌙",
+  "description_en": "The Moon constantly loses sodium atoms from its surface. Meteoroid impacts are an important source, along with sunlight and the solar wind. Sunlight pushes the atoms away from the Sun into a long, faint tail. Around new moon, Earth's gravity focuses part of that tail into a beam on the night side of Earth, seen by sensitive cameras as the 'sodium moon spot': roughly five full Moons across and about 50 times dimmer than the human eye can see. Boston University researchers first noticed it in 1998, and a study of images taken from 2006 to 2019 linked its brightness to the rate of sporadic meteors (Baumgardner et al., JGR Planets 2021; Boston University Center for Space Physics). Some scenes are AI illustrations. #moon #space #astronomy",
+  "description_ko": "달 표면에서는 나트륨 원자가 끊임없이 빠져나옵니다. 작은 우주 암석의 충돌이 중요한 원인이고, 햇빛과 태양풍도 한몫합니다. 햇빛은 이 원자들을 태양 반대쪽으로 밀어 길고 희미한 꼬리를 만듭니다. 삭 무렵 지구의 중력이 그 일부를 밤 쪽으로 모으면, 고감도 카메라에 보름달 약 5배 너비의 '나트륨 달 점'으로 잡힙니다. 밝기는 사람 눈이 볼 수 있는 한계의 약 50분의 1입니다. 보스턴대 연구진이 1998년에 처음 알아챘고, 2006~2019년 사진을 분석한 연구는 이 밝기가 산발 유성의 출현 빈도와 관련 있음을 보였습니다(Baumgardner 외, JGR Planets 2021). 일부 장면은 AI 그림입니다. #달 #우주 #천문학",
+  "comment": "Did you know the Moon had a tail? Be honest 🌙",
+  "tags": [
+    "shorts",
+    "space",
+    "moon",
+    "moon tail",
+    "new moon",
+    "sodium",
+    "comet",
+    "astronomy",
+    "earth",
+    "science"
+  ],
+  "pexels_keywords": [
+    "full moon",
+    "moon surface",
+    "night sky stars",
+    "sunlight",
+    "meteor shower",
+    "star trails time lapse"
+  ],
+  "fact_keywords": [
+    "moon surface close up",
+    "sun rays",
+    "crescent moon",
+    "night sky stars"
+  ],
+  "clips": [
+    [
+      37000508,
+      36963635
+    ],
+    [
+      15365455,
+      32496535
+    ],
+    [
+      39660819,
+      40974027
+    ],
+    [
+      36362323,
+      35150246,
+      16998437
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 0,
+      "path": "queue/assets/038_moon_tail.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 0,
+      "cut_index": 1,
+      "path": "queue/assets/038_meteor_hit.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 1,
+      "path": "queue/assets/038_beam.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 0,
+      "path": "queue/assets/038_spot.jpg",
+      "required": false
+    }
+  ],
+  "localizations": {
+    "ko": {
+      "title": "달에는 꼬리가 있고, 지구가 그 속을 지난다 🌙",
+      "description": "달 표면에서는 나트륨 원자가 끊임없이 빠져나옵니다. 작은 우주 암석의 충돌이 중요한 원인이고, 햇빛과 태양풍도 한몫합니다. 햇빛은 이 원자들을 태양 반대쪽으로 밀어 길고 희미한 꼬리를 만듭니다. 삭 무렵 지구의 중력이 그 일부를 밤 쪽으로 모으면, 고감도 카메라에 보름달 약 5배 너비의 '나트륨 달 점'으로 잡힙니다. 밝기는 사람 눈이 볼 수 있는 한계의 약 50분의 1입니다. 보스턴대 연구진이 1998년에 처음 알아챘고, 2006~2019년 사진을 분석한 연구는 이 밝기가 산발 유성의 출현 빈도와 관련 있음을 보였습니다(Baumgardner 외, JGR Planets 2021). 일부 장면은 AI 그림입니다. #달 #우주 #천문학"
+    },
+    "ja": {
+      "title": "月には尾があり、地球はその中を通る 🌙",
+      "description": "月の表面からはナトリウム原子が絶えず失われています。小さな宇宙の岩の衝突が重要な原因で、太陽光や太陽風も関わっています。太陽光は原子を太陽と反対側へ押し、長くかすかな尾を作ります。新月のころ、地球の重力がその一部を夜側に集めると、高感度カメラには満月の約5倍の幅の淡い光の斑点(sodium moon spot)として写ります。明るさは人の目で見える限界の約50分の1です。ボストン大学の研究者が1998年に初めて気づき、2006〜2019年の画像を使った研究は、その明るさが散在流星の出現頻度と関係していることを示しました(Baumgardner ほか, JGR Planets 2021)。一部の場面はAIイラストです。#月 #宇宙 #天文学"
+    },
+    "es": {
+      "title": "La Luna tiene cola y la Tierra la atraviesa 🌙",
+      "description": "La superficie de la Luna pierde átomos de sodio sin parar. Los impactos de pequeñas rocas espaciales son una causa importante, junto con la luz solar y el viento solar. La luz empuja esos átomos lejos del Sol y forma una cola larga y tenue. Cerca de la luna nueva, la gravedad de la Tierra concentra una parte en el lado nocturno, y las cámaras sensibles la captan como la «mancha lunar de sodio»: unas cinco lunas llenas de ancho y unas 50 veces más tenue de lo que puede ver el ojo humano. Un equipo de la Universidad de Boston la notó por primera vez en 1998, y un estudio con imágenes de 2006 a 2019 relacionó su brillo con la frecuencia de los meteoros esporádicos (Baumgardner et al., JGR Planets 2021). Algunas escenas son ilustraciones hechas con IA. #luna #espacio #astronomía"
+    },
+    "pt": {
+      "title": "A Lua tem cauda, e a Terra passa por ela 🌙",
+      "description": "A superfície da Lua perde átomos de sódio o tempo todo. Os impactos de pequenas rochas espaciais são uma causa importante, junto com a luz do Sol e o vento solar. A luz empurra esses átomos para longe do Sol e forma uma cauda longa e fraca. Perto da lua nova, a gravidade da Terra concentra uma parte no lado noturno, e câmeras sensíveis a registram como a \"mancha lunar de sódio\": cerca de cinco luas cheias de largura e umas 50 vezes mais fraca do que o olho humano consegue ver. Uma equipe da Universidade de Boston a notou em 1998, e um estudo com imagens de 2006 a 2019 ligou seu brilho à frequência dos meteoros esporádicos (Baumgardner et al., JGR Planets 2021). Algumas cenas são ilustrações feitas com IA. #lua #espaço #astronomia"
+    },
+    "de": {
+      "title": "Der Mond hat einen Schweif, und die Erde fliegt hindurch 🌙",
+      "description": "Von der Mondoberfläche lösen sich ständig Natriumatome. Einschläge kleiner Gesteinsbrocken sind eine wichtige Ursache, dazu kommen Sonnenlicht und Sonnenwind. Das Sonnenlicht drückt die Atome von der Sonne weg und formt einen langen, schwachen Schweif. Um Neumond bündelt die Schwerkraft der Erde einen Teil davon auf der Nachtseite. Empfindliche Kameras sehen ihn als „Natrium-Mondfleck“: etwa fünf Vollmonde breit und rund 50-mal schwächer, als das menschliche Auge wahrnehmen kann. Ein Team der Boston University bemerkte ihn erstmals 1998, und eine Studie mit Bildern von 2006 bis 2019 brachte seine Helligkeit mit der Häufigkeit sporadischer Meteore in Verbindung (Baumgardner et al., JGR Planets 2021). Einige Szenen sind KI-Illustrationen. #Mond #Weltraum #Astronomie"
+    },
+    "fr": {
+      "title": "La Lune a une queue, et la Terre la traverse 🌙",
+      "description": "La surface de la Lune perd sans cesse des atomes de sodium. Les impacts de petites roches spatiales en sont une cause importante, avec la lumière du Soleil et le vent solaire. La lumière pousse ces atomes loin du Soleil et forme une longue queue très pâle. Autour de la nouvelle lune, la gravité terrestre en concentre une partie du côté nuit : les caméras sensibles y voient la « tache lunaire de sodium », large d'environ cinq pleines lunes et environ 50 fois moins lumineuse que ce que l'œil humain peut voir. Une équipe de l'université de Boston l'a remarquée en 1998, et une étude d'images de 2006 à 2019 a relié son éclat à la fréquence des météores sporadiques (Baumgardner et al., JGR Planets 2021). Certaines scènes sont des illustrations faites par IA. #lune #espace #astronomie"
+    },
+    "hi": {
+      "title": "चाँद की एक पूँछ है, और धरती उसमें से गुज़रती है 🌙",
+      "description": "चाँद की सतह से सोडियम के परमाणु लगातार निकलते रहते हैं। छोटी अंतरिक्ष चट्टानों की टक्कर इसकी एक बड़ी वजह है, साथ में सूरज की रोशनी और सौर हवा भी। रोशनी इन परमाणुओं को सूरज से दूर धकेलकर एक लंबी, धुंधली पूँछ बनाती है। अमावस के आसपास धरती का गुरुत्व इसका कुछ हिस्सा रात वाली तरफ़ समेट देता है, जो संवेदनशील कैमरों में 'सोडियम मून स्पॉट' के रूप में दिखता है: पूर्णिमा के चाँद से करीब पाँच गुना चौड़ा, और इंसानी आँख जितना देख सकती है, उससे लगभग 50 गुना कम चमकीला। बोस्टन यूनिवर्सिटी की टीम ने इसे पहली बार 1998 में देखा, और 2006 से 2019 की तस्वीरों पर हुए शोध ने इसकी चमक को छिटपुट उल्काओं के दिखने की दर से जोड़ा (Baumgardner et al., JGR Planets 2021)। कुछ दृश्य AI चित्र हैं। #चाँद #अंतरिक्ष #खगोलविज्ञान"
+    }
+  },
+  "captions": {
+    "ko": [
+      "달에는 혜성처럼 꼬리가 있고, 지구는 한 달에 한 번쯤 그 속을 지나갑니다.",
+      "꼬리는 나트륨 원자로 되어 있습니다. 작은 우주 암석이 계속 달에 부딪히고, 햇빛도 내리쬡니다. 둘 다 나트륨을 떼어 내고, 그중 일부 원자는 우주로 빠져나갑니다.",
+      "그다음 햇빛이 이 원자들을 태양 반대쪽으로 밀어, 수십만 킬로미터 길이의 흐름으로 늘여 놓습니다.",
+      "삭 무렵에는 달이 우리와 태양 사이에 있어서 꼬리가 지구 곁을 스쳐 흐릅니다. 지구의 중력은 그 일부를 지구 뒤쪽의 한 줄기로 모읍니다.",
+      "특수 카메라에는 그 줄기가 밤하늘의 희미한 점으로 보입니다. 너비는 보름달의 약 5배지만, 밝기는 맨눈으로 볼 수 있는 한계의 약 50분의 1입니다.",
+      "그러니 달이 전혀 보이지 않을 때도, 달의 일부는 어둠 속에서 여전히 빛나고 있습니다."
+    ],
+    "ja": [
+      "月には彗星のような尾があり、地球はおよそ月に一度、その中を通り抜けます。",
+      "尾の正体はナトリウム原子です。小さな宇宙の岩が月にぶつかり続け、太陽の光も照りつけます。どちらもナトリウムをはじき出し、一部の原子は宇宙へ逃げていきます。",
+      "すると太陽の光が原子を太陽と反対側へ押し、長さ数十万キロメートルの流れに引き伸ばします。",
+      "新月のころ、月は私たちと太陽の間にあるので、尾は地球のすぐそばを流れます。地球の重力はその一部を、地球の後ろ側で一筋に集めます。",
+      "特別なカメラには、その筋が夜空のかすかな斑点として写ります。幅は満月の約5倍ですが、明るさは肉眼で見える限界の約50分の1です。",
+      "つまり月がまったく見えないときでも、月の一部は暗闇の中で光り続けているのです。"
+    ],
+    "es": [
+      "La Luna tiene una cola como la de un cometa, y la Tierra la atraviesa más o menos una vez al mes.",
+      "La cola está hecha de átomos de sodio. Pequeñas rocas espaciales golpean la Luna sin parar, y además le da de lleno la luz del Sol. Ambas cosas arrancan sodio, y algunos átomos escapan al espacio.",
+      "Luego la luz solar empuja esos átomos lejos del Sol y los estira en una corriente de cientos de miles de kilómetros.",
+      "Cerca de la luna nueva, la Luna queda entre nosotros y el Sol, así que la cola pasa justo junto a la Tierra. Nuestra gravedad concentra una parte en un haz detrás del planeta.",
+      "Cámaras especiales ven ese haz como una mancha tenue en el cielo nocturno. Es unas cinco veces más ancha que la luna llena, pero cincuenta veces más tenue de lo que pueden ver tus ojos.",
+      "Así que, incluso cuando no se ve la Luna en absoluto, un poco de ella sigue brillando en la oscuridad."
+    ],
+    "pt": [
+      "A Lua tem uma cauda como a de um cometa, e a Terra passa por ela mais ou menos uma vez por mês.",
+      "A cauda é feita de átomos de sódio. Pequenas rochas espaciais atingem a Lua sem parar, e a luz do Sol também bate nela. As duas coisas soltam sódio, e alguns átomos escapam para o espaço.",
+      "Depois, a luz do Sol empurra esses átomos para longe dele, esticando-os em um fluxo de centenas de milhares de quilômetros.",
+      "Perto da lua nova, a Lua fica entre nós e o Sol, então a cauda passa bem ao lado da Terra. Nossa gravidade concentra uma parte em um feixe atrás do planeta.",
+      "Câmeras especiais veem esse feixe como uma mancha fraca no céu noturno. Ela é umas cinco vezes mais larga que a lua cheia, mas cinquenta vezes mais fraca do que os seus olhos conseguem ver.",
+      "Então, mesmo quando não dá para ver a Lua de jeito nenhum, um pouquinho dela continua brilhando no escuro."
+    ],
+    "de": [
+      "Der Mond hat einen Schweif wie ein Komet, und die Erde fliegt etwa einmal im Monat hindurch.",
+      "Der Schweif besteht aus Natriumatomen. Kleine Gesteinsbrocken schlagen ständig auf dem Mond ein, und auch das Sonnenlicht trifft ihn ungebremst. Beides löst Natrium heraus, und manche Atome entkommen ins All.",
+      "Dann drückt das Sonnenlicht diese Atome von der Sonne weg und zieht sie zu einem Strom von Hunderttausenden Kilometern Länge auseinander.",
+      "Um Neumond steht der Mond zwischen uns und der Sonne, also strömt der Schweif direkt an der Erde vorbei. Unsere Schwerkraft bündelt einen Teil davon zu einem Strahl hinter dem Planeten.",
+      "Spezialkameras sehen diesen Strahl als schwachen Fleck am Nachthimmel. Er ist etwa fünfmal so breit wie der Vollmond, aber fünfzigmal schwächer, als deine Augen sehen können.",
+      "Selbst wenn du den Mond also gar nicht sehen kannst, leuchtet ein bisschen von ihm noch immer im Dunkeln."
+    ],
+    "fr": [
+      "La Lune a une queue, comme une comète, et la Terre la traverse environ une fois par mois.",
+      "Cette queue est faite d'atomes de sodium. De petites roches spatiales frappent sans cesse la Lune, et la lumière du Soleil tape dessus aussi. Les deux arrachent du sodium, et certains atomes s'échappent dans l'espace.",
+      "Puis la lumière pousse ces atomes loin du Soleil et les étire en un flux de centaines de milliers de kilomètres.",
+      "Autour de la nouvelle lune, la Lune se trouve entre nous et le Soleil : sa queue passe donc tout près de la Terre. Notre gravité en concentre une partie en un faisceau derrière la planète.",
+      "Des caméras spéciales voient ce faisceau comme une tache pâle dans le ciel nocturne. Elle est environ cinq fois plus large que la pleine lune, mais cinquante fois moins lumineuse que ce que tes yeux peuvent voir.",
+      "Alors, même quand la Lune est totalement invisible, une petite partie d'elle continue de briller dans le noir."
+    ],
+    "hi": [
+      "चाँद की धूमकेतु जैसी एक पूँछ है, और धरती महीने में करीब एक बार उसमें से गुज़रती है।",
+      "यह पूँछ सोडियम के परमाणुओं से बनी है। छोटी अंतरिक्ष चट्टानें लगातार चाँद से टकराती हैं, और उस पर सूरज की तेज़ रोशनी भी पड़ती है। दोनों सतह से सोडियम को अलग कर देते हैं, और कुछ परमाणु अंतरिक्ष में निकल जाते हैं।",
+      "फिर सूरज की रोशनी इन परमाणुओं को सूरज से दूर धकेलती है और लाखों किलोमीटर लंबी धारा में खींच देती है।",
+      "अमावस के आसपास चाँद हमारे और सूरज के बीच होता है, इसलिए पूँछ धरती के ठीक पास से गुज़रती है। हमारा गुरुत्व उसका कुछ हिस्सा ग्रह के पीछे एक पतली धारा में समेट देता है।",
+      "खास कैमरों में यह धारा रात के आसमान में एक हल्के चमकते धब्बे जैसी दिखती है। यह धब्बा पूर्णिमा के चाँद से करीब पाँच गुना चौड़ा है, पर आँखें जितना देख सकती हैं, उससे पचास गुना कम चमकीला।",
+      "यानी जब चाँद बिल्कुल नज़र नहीं आता, तब भी उसका थोड़ा-सा हिस्सा अँधेरे में चमक रहा होता है।"
+    ]
+  }
+}
